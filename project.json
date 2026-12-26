@@ -1,0 +1,54 @@
+{
+ "name": "Bekle",
+ "package": "bekle",
+ "summary": "which local language model, and how many notes it should read, for the seconds that you are willing to wait",
+ "version": "0.1.0",
+ "year": 2026,
+ "license": "MIT",
+ "license_texts": "CC-BY-4.0",
+ "authors": [
+  {
+   "family": "Aydar",
+   "given": "Ilkim",
+   "affiliation": "University of the District of Columbia"
+  }
+ ],
+ "keywords": [
+  "local language models",
+  "retrieval-augmented generation",
+  "latency",
+  "personal assistants",
+  "llama.cpp"
+ ],
+ "python": ">=3.10",
+ "needs": [
+  "numpy>=1.24"
+ ],
+ "dev": [
+  "matplotlib>=3.7",
+  "pytest>=7",
+  "hypothesis>=6",
+  "scipy>=1.10"
+ ],
+ "packages": [
+  "bekle"
+ ],
+ "package_data": {
+  "bekle": [
+   "models.json",
+   "answers.csv"
+  ]
+ },
+ "notebooks": [
+  "Quickstart",
+  "Benchmarks"
+ ],
+ "addresses": {
+  "github": "https://github.com/ilkimaydar/Bekle",
+  "pypi": "",
+  "arxiv": "",
+  "doi_preprint": "",
+  "doi_software": "",
+  "space": "https://huggingface.co/spaces/ilkimaydar/Bekle-demo"
+ }
+}

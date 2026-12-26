@@ -1,0 +1,695 @@
+{
+ "questions": 448,
+ "waits": 400,
+ "first wait": 1.3135576766340997,
+ "last wait": 16.671379201414574,
+ "limits": [
+  2.569609259269607,
+  6.757419082733438
+ ],
+ "share of the waits|below": 0.265,
+ "region|several|below|rule": {
+  "level": [
+   19.359277,
+   15.11586,
+   23.684713
+  ],
+  "rule ahead": null
+ },
+ "region|several|below|small": {
+  "level": [
+   19.031709,
+   14.438388,
+   23.864644
+  ],
+  "rule ahead": [
+   0.327568,
+   -1.722015,
+   2.465945
+  ]
+ },
+ "region|several|below|largest": {
+  "level": [
+   16.774764,
+   13.042743,
+   20.70518
+  ],
+  "rule ahead": [
+   2.584513,
+   -0.238504,
+   5.430574
+  ]
+ },
+ "region|several|below|middle": {
+  "level": [
+   16.689596,
+   12.970465,
+   20.61668
+  ],
+  "rule ahead": [
+   2.66968,
+   -0.171196,
+   5.514226
+  ]
+ },
+ "region|several|below|files": [
+  57.822327,
+  38.911819,
+  0.0
+ ],
+ "share of the waits|between": 0.38,
+ "region|several|between|rule": {
+  "level": [
+   23.110837,
+   18.126212,
+   28.191187
+  ],
+  "rule ahead": null
+ },
+ "region|several|between|small": {
+  "level": [
+   20.778509,
+   15.639802,
+   26.066288
+  ],
+  "rule ahead": [
+   2.332328,
+   -2.326432,
+   6.985733
+  ]
+ },
+ "region|several|between|largest": {
+  "level": [
+   17.118969,
+   13.264929,
+   21.027187
+  ],
+  "rule ahead": [
+   5.991868,
+   3.322168,
+   8.612307
+  ]
+ },
+ "region|several|between|middle": {
+  "level": [
+   22.155976,
+   17.257414,
+   27.103987
+  ],
+  "rule ahead": [
+   0.954861,
+   -0.40089,
+   2.322316
+  ]
+ },
+ "region|several|between|files": [
+  5.905062,
+  71.086897,
+  22.574013
+ ],
+ "share of the waits|above": 0.355,
+ "region|several|above|rule": {
+  "level": [
+   26.589397,
+   21.106496,
+   32.071568
+  ],
+  "rule ahead": null
+ },
+ "region|several|above|small": {
+  "level": [
+   19.040982,
+   13.760017,
+   24.648579
+  ],
+  "rule ahead": [
+   7.548415,
+   2.11522,
+   12.718074
+  ]
+ },
+ "region|several|above|largest": {
+  "level": [
+   26.229949,
+   20.77752,
+   31.72023
+  ],
+  "rule ahead": [
+   0.359448,
+   -0.732291,
+   1.467588
+  ]
+ },
+ "region|several|above|middle": {
+  "level": [
+   24.471831,
+   19.306249,
+   29.839124
+  ],
+  "rule ahead": [
+   2.117567,
+   -2.586953,
+   6.640345
+  ]
+ },
+ "region|several|above|files": [
+  0.789808,
+  7.475059,
+  91.735133
+ ],
+ "region|one|below|rule": {
+  "level": [
+   43.089623,
+   35.529863,
+   50.389277
+  ],
+  "rule ahead": null
+ },
+ "region|one|below|small": {
+  "level": [
+   39.410377,
+   31.887173,
+   46.895519
+  ],
+  "rule ahead": [
+   3.679245,
+   0.258206,
+   7.135763
+  ]
+ },
+ "region|one|below|largest": {
+  "level": [
+   42.352594,
+   34.820318,
+   49.785453
+  ],
+  "rule ahead": [
+   0.737028,
+   -4.223081,
+   5.236483
+  ]
+ },
+ "region|one|below|middle": {
+  "level": [
+   41.751179,
+   34.324652,
+   49.160848
+  ],
+  "rule ahead": [
+   1.338443,
+   -3.647235,
+   5.804672
+  ]
+ },
+ "region|one|below|files": [
+  60.277123,
+  38.53184,
+  0.0
+ ],
+ "region|one|between|rule": {
+  "level": [
+   49.169408,
+   41.535566,
+   56.635476
+  ],
+  "rule ahead": null
+ },
+ "region|one|between|small": {
+  "level": [
+   42.245066,
+   34.406829,
+   50.514321
+  ],
+  "rule ahead": [
+   6.924342,
+   -0.368158,
+   14.011853
+  ]
+ },
+ "region|one|between|largest": {
+  "level": [
+   43.569079,
+   36.22396,
+   50.541329
+  ],
+  "rule ahead": [
+   5.600329,
+   1.000552,
+   10.093272
+  ]
+ },
+ "region|one|between|middle": {
+  "level": [
+   51.324013,
+   43.64435,
+   58.96416
+  ],
+  "rule ahead": [
+   -2.154605,
+   -5.315147,
+   0.578212
+  ]
+ },
+ "region|one|between|files": [
+  5.768914,
+  71.936678,
+  22.294408
+ ],
+ "region|one|above|rule": {
+  "level": [
+   57.112676,
+   48.860209,
+   65.228011
+  ],
+  "rule ahead": null
+ },
+ "region|one|above|small": {
+  "level": [
+   45.479754,
+   36.753184,
+   54.594532
+  ],
+  "rule ahead": [
+   11.632923,
+   2.288872,
+   20.457132
+  ]
+ },
+ "region|one|above|largest": {
+  "level": [
+   57.491197,
+   49.250433,
+   65.56642
+  ],
+  "rule ahead": [
+   -0.378521,
+   -2.148914,
+   1.048123
+  ]
+ },
+ "region|one|above|middle": {
+  "level": [
+   53.763204,
+   45.370608,
+   62.332031
+  ],
+  "rule ahead": [
+   3.349472,
+   -2.790915,
+   9.078378
+  ]
+ },
+ "region|one|above|files": [
+  0.616197,
+  6.993838,
+  92.389965
+ ],
+ "worst wait|several|rule": {
+  "seconds": 2.344929,
+  "behind the best": 2.083333,
+  "level": 20.833333,
+  "best": 22.916667
+ },
+ "worst wait|several|small": {
+  "seconds": 16.252069,
+  "behind the best": 9.722222,
+  "level": 18.75,
+  "best": 28.472222
+ },
+ "worst wait|several|largest": {
+  "seconds": 3.638852,
+  "behind the best": 14.583333,
+  "level": 7.638889,
+  "best": 22.222222
+ },
+ "worst wait|several|middle": {
+  "seconds": 1.347448,
+  "behind the best": 6.597222,
+  "level": 8.680556,
+  "best": 15.277778
+ },
+ "dip|several": {
+  "seconds": 3.615752,
+  "largest": [
+   7.638889,
+   4.555872,
+   10.963198
+  ],
+  "rule": [
+   21.875,
+   16.426888,
+   27.284591
+  ],
+  "rule ahead": [
+   14.236111,
+   8.976642,
+   19.234369
+  ],
+  "largest reads, mean notes": 1.45,
+  "largest is the 4B file, percent": 92.013889
+ },
+ "before the dip|several": {
+  "seconds": 2.547323,
+  "largest": 23.611111,
+  "rule": 22.222222
+ },
+ "worst wait|one|rule": {
+  "seconds": 5.719137,
+  "behind the best": 4.375,
+  "level": 48.75,
+  "best": 53.125
+ },
+ "worst wait|one|small": {
+  "seconds": 11.895655,
+  "behind the best": 13.75,
+  "level": 45.625,
+  "best": 59.375
+ },
+ "worst wait|one|largest": {
+  "seconds": 3.547329,
+  "behind the best": 16.875,
+  "level": 34.375,
+  "best": 51.25
+ },
+ "worst wait|one|middle": {
+  "seconds": 1.32195,
+  "behind the best": 8.125,
+  "level": 27.5,
+  "best": 35.625
+ },
+ "dip|one": {
+  "seconds": 3.064008,
+  "largest": [
+   34.375,
+   26.205647,
+   42.736425
+  ],
+  "rule": [
+   47.5,
+   39.03137,
+   55.853339
+  ],
+  "rule ahead": [
+   13.125,
+   6.553433,
+   19.593989
+  ],
+  "largest reads, mean notes": 2.86,
+  "largest is the 4B file, percent": 45.0
+ },
+ "before the dip|one": {
+  "seconds": 2.613045,
+  "largest": 51.25,
+  "rule": 50.625
+ },
+ "same plan|several|small": 18.877604,
+ "same plan|several|largest": 59.993056,
+ "same plan|several|middle": 41.008681,
+ "largest reads fewer than four notes|several": 42.443576,
+ "rule reads fewer than four notes|several": 6.291667,
+ "same plan|one|small": 18.7,
+ "same plan|one|largest": 59.645313,
+ "same plan|one|middle": 40.345313,
+ "largest reads fewer than four notes|one": 42.970312,
+ "rule reads fewer than four notes|one": 5.99375,
+ "files of the rule|third|several": [
+  25.260417,
+  35.876736,
+  2.806424
+ ],
+ "no time for a note|third|several": {
+  "rule": 36.056424,
+  "small": 36.407986,
+  "largest": 36.056424,
+  "middle": 39.881944
+ },
+ "files of the rule|third|one": [
+  25.685938,
+  36.14375,
+  2.651563
+ ],
+ "no time for a note|third|one": {
+  "rule": 35.51875,
+  "small": 36.254687,
+  "largest": 35.51875,
+  "middle": 39.984375
+ },
+ "files of the rule|this|several": [
+  17.847222,
+  39.978299,
+  41.144097
+ ],
+ "no time for a note|this|several": {
+  "rule": 1.030382,
+  "small": 1.286458,
+  "largest": 1.030382,
+  "middle": 1.559896
+ },
+ "files of the rule|this|one": [
+  18.384375,
+  40.029688,
+  41.270313
+ ],
+ "no time for a note|this|one": {
+  "rule": 0.315625,
+  "small": 0.903125,
+  "largest": 0.315625,
+  "middle": 0.85
+ },
+ "files of the rule|three|several": [
+  1.188368,
+  14.834201,
+  83.919271
+ ],
+ "no time for a note|three|several": {
+  "rule": 0.05816,
+  "small": 0.072049,
+  "largest": 0.05816,
+  "middle": 0.05816
+ },
+ "files of the rule|three|one": [
+  0.995313,
+  14.884375,
+  84.120313
+ ],
+ "no time for a note|three|one": {
+  "rule": 0.0,
+  "small": 0.0,
+  "largest": 0.0,
+  "middle": 0.0
+ },
+ "answers|several|rule": {
+  "correct": [
+   23.351562,
+   18.700018,
+   27.999854
+  ],
+  "refused": [
+   30.886285,
+   25.96927,
+   35.993648
+  ],
+  "wrong": [
+   44.731771,
+   39.413237,
+   50.015615
+  ],
+  "no time": 1.030382
+ },
+ "answers|several|small": {
+  "correct": [
+   19.698785,
+   14.904862,
+   24.725183
+  ],
+  "refused": [
+   31.503472,
+   26.306344,
+   36.861749
+  ],
+  "wrong": [
+   47.511285,
+   41.69386,
+   53.4184
+  ],
+  "no time": 1.286458,
+  "wrong, more than the rule": [
+   2.779514,
+   -1.622017,
+   7.082138
+  ]
+ },
+ "answers|several|largest": {
+  "correct": [
+   20.262153,
+   16.182968,
+   24.365176
+  ],
+  "refused": [
+   37.935764,
+   32.857953,
+   43.262697
+  ],
+  "wrong": [
+   40.771701,
+   35.946183,
+   45.57548
+  ],
+  "no time": 1.030382,
+  "wrong, more than the rule": [
+   -3.960069,
+   -5.869069,
+   -2.064865
+  ]
+ },
+ "answers|several|middle": {
+  "correct": [
+   21.529514,
+   17.328218,
+   25.780725
+  ],
+  "refused": [
+   24.400174,
+   19.979618,
+   29.077698
+  ],
+  "wrong": [
+   52.510417,
+   47.363713,
+   57.642658
+  ],
+  "no time": 1.559896,
+  "wrong, more than the rule": [
+   7.778646,
+   5.489031,
+   10.164143
+  ]
+ },
+ "any fitting plan|several": [
+  38.604167,
+  33.285396,
+  43.887726
+ ],
+ "refused by plan|several": {
+  "0.6B 2": 43.055556,
+  "0.6B 4": 34.722222,
+  "0.6B 8": 31.25,
+  "0.6B 16": 32.291667,
+  "1.7B 1": 43.055556,
+  "1.7B 2": 30.902778,
+  "1.7B 4": 23.958333,
+  "1.7B 8": 22.916667,
+  "1.7B 16": 24.305556,
+  "4B 1": 62.5,
+  "4B 2": 48.611111,
+  "4B 4": 39.583333,
+  "4B 8": 36.805556
+ },
+ "answers|one|rule": {
+  "correct": [
+   50.378125,
+   43.124197,
+   57.531464
+  ],
+  "refused": [
+   25.554688,
+   20.454741,
+   30.993121
+  ],
+  "wrong": [
+   23.751562,
+   17.876101,
+   29.648926
+  ],
+  "no time": 0.315625
+ },
+ "answers|one|small": {
+  "correct": [
+   42.642187,
+   35.227592,
+   50.282836
+  ],
+  "refused": [
+   29.726562,
+   22.922643,
+   37.341794
+  ],
+  "wrong": [
+   26.728125,
+   19.925705,
+   33.535994
+  ],
+  "no time": 0.903125,
+  "wrong, more than the rule": [
+   2.976563,
+   -2.403469,
+   8.262043
+  ]
+ },
+ "answers|one|largest": {
+  "correct": [
+   48.189062,
+   40.830868,
+   55.214381
+  ],
+  "refused": [
+   29.142187,
+   23.825487,
+   34.796081
+  ],
+  "wrong": [
+   22.353125,
+   17.179545,
+   27.625637
+  ],
+  "no time": 0.315625,
+  "wrong, more than the rule": [
+   -1.398438,
+   -3.631876,
+   0.869515
+  ]
+ },
+ "answers|one|middle": {
+  "correct": [
+   49.653125,
+   42.440036,
+   56.917008
+  ],
+  "refused": [
+   20.182813,
+   15.749201,
+   24.763762
+  ],
+  "wrong": [
+   29.314063,
+   23.260596,
+   35.476405
+  ],
+  "no time": 0.85,
+  "wrong, more than the rule": [
+   5.5625,
+   2.743034,
+   8.405777
+  ]
+ },
+ "any fitting plan|one": [
+  66.498437,
+  58.786474,
+  73.924874
+ ],
+ "refused by plan|one": {
+  "0.6B 2": 38.75,
+  "0.6B 4": 33.75,
+  "0.6B 8": 31.25,
+  "0.6B 16": 27.5,
+  "1.7B 1": 29.375,
+  "1.7B 2": 22.5,
+  "1.7B 4": 20.0,
+  "1.7B 8": 19.375,
+  "1.7B 16": 21.25,
+  "4B 1": 52.5,
+  "4B 2": 36.25,
+  "4B 4": 31.875,
+  "4B 8": 25.0
+ }
+}

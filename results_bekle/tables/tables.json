@@ -1,0 +1,591 @@
+[
+ {
+  "name": "ways",
+  "title": "Right answers in the test, percent of the questions, averaged over all waits from 1.3 to 16.7 seconds, with 95 percent intervals; and how many points each way lies behind the rule. The test asked for clear leads over the largest file with time for one note and over always the 0.6B file, both on several-day questions; it was not passed. Three notes: made after the test, the mean of two and four",
+  "source": "ways.csv",
+  "rules_after": [
+   1
+  ],
+  "columns": [
+   {
+    "field": "way",
+    "head": "What the seconds are spent on"
+   },
+   {
+    "field": "several_right",
+    "head": "Several-day questions",
+    "format": ".1f",
+    "interval": [
+     "several_low",
+     "several_high"
+    ]
+   },
+   {
+    "field": "several_behind",
+    "head": "Behind the rule",
+    "format": ".1f",
+    "interval": [
+     "several_behind_low",
+     "several_behind_high"
+    ]
+   },
+   {
+    "field": "one_right",
+    "head": "One-day questions",
+    "format": ".1f",
+    "interval": [
+     "one_low",
+     "one_high"
+    ]
+   },
+   {
+    "field": "one_behind",
+    "head": "Behind the rule",
+    "format": ".1f",
+    "interval": [
+     "one_behind_low",
+     "one_behind_high"
+    ]
+   },
+   {
+    "field": "both_right",
+    "head": "Both, as they occur",
+    "format": ".1f",
+    "interval": [
+     "both_low",
+     "both_high"
+    ]
+   },
+   {
+    "field": "both_behind",
+    "head": "Behind the rule",
+    "format": ".1f",
+    "interval": [
+     "both_behind_low",
+     "both_behind_high"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "waits",
+  "title": "Wait by wait on the measured server: what the rule takes for a question of mean length, and right answers of four ways, percent",
+  "source": "waits.csv",
+  "columns": [
+   {
+    "field": "wait",
+    "head": "Wait (s)",
+    "format": ".1f"
+   },
+   {
+    "field": "takes",
+    "head": "The rule takes"
+   },
+   {
+    "field": "seconds",
+    "head": "Seconds",
+    "format": ".1f"
+   },
+   {
+    "field": "several_rule",
+    "head": "Several-day: rule",
+    "format": ".0f"
+   },
+   {
+    "field": "several_largest",
+    "head": "Several-day: largest",
+    "format": ".0f"
+   },
+   {
+    "field": "several_small",
+    "head": "Several-day: always 0.6B",
+    "format": ".0f"
+   },
+   {
+    "field": "several_middle",
+    "head": "Several-day: always 1.7B",
+    "format": ".0f"
+   },
+   {
+    "field": "one_rule",
+    "head": "One-day: rule",
+    "format": ".0f"
+   },
+   {
+    "field": "one_largest",
+    "head": "One-day: largest",
+    "format": ".0f"
+   },
+   {
+    "field": "one_small",
+    "head": "One-day: always 0.6B",
+    "format": ".0f"
+   },
+   {
+    "field": "one_middle",
+    "head": "One-day: always 1.7B",
+    "format": ".0f"
+   }
+  ]
+ },
+ {
+  "name": "plans",
+  "title": "The thirteen combinations: seconds for a question of mean length, right answers with 95 percent intervals, and what had been forecast before the test (without the common factor)",
+  "source": "plans.csv",
+  "rules_after": {
+   "field": "model"
+  },
+  "columns": [
+   {
+    "field": "model",
+    "head": "File",
+    "merge": true
+   },
+   {
+    "field": "notes",
+    "head": "Notes",
+    "format": "d"
+   },
+   {
+    "field": "seconds",
+    "head": "Seconds",
+    "format": ".1f"
+   },
+   {
+    "field": "several",
+    "head": "Several-day questions",
+    "format": ".0f",
+    "interval": [
+     "several_low",
+     "several_high"
+    ]
+   },
+   {
+    "field": "one",
+    "head": "One-day questions",
+    "format": ".0f",
+    "interval": [
+     "one_low",
+     "one_high"
+    ]
+   },
+   {
+    "field": "several_forecast",
+    "head": "Forecast, several-day",
+    "format": ".0f"
+   },
+   {
+    "field": "one_forecast",
+    "head": "Forecast, one-day",
+    "format": ".0f"
+   }
+  ]
+ },
+ {
+  "name": "ranges",
+  "title": "Lead of the rule in three ranges of the wait, points with 95 percent intervals (counted after the test)",
+  "source": "ranges.csv",
+  "rules_after": {
+   "field": "kind"
+  },
+  "columns": [
+   {
+    "field": "kind",
+    "head": "Questions",
+    "merge": true
+   },
+   {
+    "field": "waits",
+    "head": "Wait"
+   },
+   {
+    "field": "rule",
+    "head": "Rule, right (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "largest",
+    "head": "over the largest file with time for a note",
+    "format": "+.1f",
+    "interval": [
+     "largest_low",
+     "largest_high"
+    ]
+   },
+   {
+    "field": "small",
+    "head": "over always 0.6B",
+    "format": "+.1f",
+    "interval": [
+     "small_low",
+     "small_high"
+    ]
+   },
+   {
+    "field": "middle",
+    "head": "over always 1.7B",
+    "format": "+.1f",
+    "interval": [
+     "middle_low",
+     "middle_high"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "machines",
+  "title": "Lead of the rule on three machines, points with 95 percent intervals (two of them calculated: every speed a third, or three times as high)",
+  "source": "machines.csv",
+  "rules_after": {
+   "field": "machine"
+  },
+  "columns": [
+   {
+    "field": "machine",
+    "head": "Machine",
+    "merge": true
+   },
+   {
+    "field": "kind",
+    "head": "Questions"
+   },
+   {
+    "field": "rule",
+    "head": "Rule, right (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "largest",
+    "head": "over the largest file with time for a note",
+    "format": "+.1f",
+    "interval": [
+     "largest_low",
+     "largest_high"
+    ]
+   },
+   {
+    "field": "small",
+    "head": "over always 0.6B",
+    "format": "+.1f",
+    "interval": [
+     "small_low",
+     "small_high"
+    ]
+   },
+   {
+    "field": "middle",
+    "head": "over always 1.7B",
+    "format": "+.1f",
+    "interval": [
+     "middle_low",
+     "middle_high"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "answers",
+  "title": "What the other answers are: right, refused (the model says that it does not know), wrong, and no time for a note, percent, mean over all waits (counted after the test)",
+  "source": "answers.csv",
+  "rules_after": {
+   "field": "kind"
+  },
+  "columns": [
+   {
+    "field": "kind",
+    "head": "Questions",
+    "merge": true
+   },
+   {
+    "field": "way",
+    "head": "Way"
+   },
+   {
+    "field": "right",
+    "head": "Right",
+    "format": ".1f"
+   },
+   {
+    "field": "refused",
+    "head": "Refused",
+    "format": ".1f"
+   },
+   {
+    "field": "wrong",
+    "head": "Wrong",
+    "format": ".1f"
+   },
+   {
+    "field": "none",
+    "head": "No time",
+    "format": ".1f"
+   }
+  ]
+ },
+ {
+  "name": "cost",
+  "title": "How many points the rule is ahead if a right answer brings one point, a refusal nothing, and a wrong answer takes a part of a point away, with 95 percent intervals; where the lead is clear, and at which cost it is gone (counted after the test)",
+  "source": "cost.csv",
+  "rules_after": {
+   "field": "kind"
+  },
+  "columns": [
+   {
+    "field": "kind",
+    "head": "Questions",
+    "merge": true
+   },
+   {
+    "field": "way",
+    "head": "Ahead of"
+   },
+   {
+    "field": "cost0",
+    "head": "Costs nothing",
+    "format": ".1f",
+    "interval": [
+     "cost0_low",
+     "cost0_high"
+    ]
+   },
+   {
+    "field": "cost25",
+    "head": "A quarter",
+    "format": ".1f",
+    "interval": [
+     "cost25_low",
+     "cost25_high"
+    ]
+   },
+   {
+    "field": "cost50",
+    "head": "One half",
+    "format": ".1f",
+    "interval": [
+     "cost50_low",
+     "cost50_high"
+    ]
+   },
+   {
+    "field": "cost100",
+    "head": "One point",
+    "format": ".1f",
+    "interval": [
+     "cost100_low",
+     "cost100_high"
+    ]
+   },
+   {
+    "field": "clear",
+    "head": "Clear"
+   },
+   {
+    "field": "gone",
+    "head": "Gone at",
+    "format": ".2f"
+   }
+  ]
+ },
+ {
+  "name": "found",
+  "title": "How often everything that a question needs is among the first notes of a search, percent (test: a note of every needed day; development: every needed note)",
+  "source": "found.csv",
+  "columns": [
+   {
+    "field": "notes",
+    "head": "First notes",
+    "format": "d"
+   },
+   {
+    "field": "test_several",
+    "head": "Test, several-day",
+    "format": ".0f"
+   },
+   {
+    "field": "test_one",
+    "head": "Test, one-day",
+    "format": ".0f"
+   },
+   {
+    "field": "development_several_words",
+    "head": "Development, several-day: by words",
+    "format": ".0f"
+   },
+   {
+    "field": "development_several_embedding",
+    "head": "Development, several-day: by a small embedding model",
+    "format": ".0f"
+   },
+   {
+    "field": "development_several_both",
+    "head": "Development, several-day: both joined",
+    "format": ".0f"
+   },
+   {
+    "field": "development_one_words",
+    "head": "Development, one-day: by words",
+    "format": ".0f"
+   },
+   {
+    "field": "development_one_embedding",
+    "head": "Development, one-day: by a small embedding model",
+    "format": ".0f"
+   },
+   {
+    "field": "development_one_both",
+    "head": "Development, one-day: both joined",
+    "format": ".0f"
+   }
+  ]
+ },
+ {
+  "name": "reading",
+  "title": "Development questions with three notes that hold everything: how often a model then answers rightly, percent with 95 percent intervals",
+  "source": "reading.csv",
+  "rules_after": [
+   3
+  ],
+  "columns": [
+   {
+    "field": "model",
+    "head": "Model"
+   },
+   {
+    "field": "several_right",
+    "head": "Several-day questions",
+    "format": ".0f",
+    "interval": [
+     "several_low",
+     "several_high"
+    ]
+   },
+   {
+    "field": "several_questions",
+    "head": "Questions",
+    "format": "d"
+   },
+   {
+    "field": "one_right",
+    "head": "One-day questions",
+    "format": ".0f",
+    "interval": [
+     "one_low",
+     "one_high"
+    ]
+   },
+   {
+    "field": "one_questions",
+    "head": "Questions",
+    "format": "d"
+   }
+  ]
+ },
+ {
+  "name": "files",
+  "title": "The three files (1.7B and 4B compressed to 4 bits, 0.6B to 8 bits) on the measured server, and the wait from which each has time for four notes of mean length, also on a machine a third and three times as fast",
+  "source": "files.csv",
+  "columns": [
+   {
+    "field": "model",
+    "head": "File"
+   },
+   {
+    "field": "gigabytes",
+    "head": "GB",
+    "format": ".1f"
+   },
+   {
+    "field": "read",
+    "head": "Tokens read per second",
+    "format": ".0f"
+   },
+   {
+    "field": "write",
+    "head": "Tokens written per second",
+    "format": ".0f"
+   },
+   {
+    "field": "four_notes",
+    "head": "Four notes from (s)",
+    "format": ".1f"
+   },
+   {
+    "field": "four_notes_slow",
+    "head": "A third as fast",
+    "format": ".1f"
+   },
+   {
+    "field": "four_notes_fast",
+    "head": "Three times as fast",
+    "format": ".1f"
+   }
+  ]
+ },
+ {
+  "name": "forecast",
+  "title": "How far forecasts written down before the test missed the 26 measured shares, points (each with one common factor), and how much had been allowed: two thirds of the error of size alone. The forecast narrowly missed its mark",
+  "source": "forecast.csv",
+  "columns": [
+   {
+    "field": "used",
+    "head": "Forecast from"
+   },
+   {
+    "field": "error",
+    "head": "Mean error",
+    "format": ".1f"
+   },
+   {
+    "field": "asked",
+    "head": "At most, asked for",
+    "format": ".1f"
+   }
+  ]
+ },
+ {
+  "name": "seconds",
+  "title": "Lead of the rule on several-day questions if the seconds of one file are 15 percent lower or higher than measured, points with 95 percent intervals",
+  "source": "slower_or_faster_by_15_percent.csv",
+  "rules_after": {
+   "field": "model"
+  },
+  "columns": [
+   {
+    "field": "model",
+    "head": "File",
+    "merge": true
+   },
+   {
+    "field": "seconds",
+    "head": "Its seconds"
+   },
+   {
+    "field": "largest",
+    "head": "over the largest file with time for a note",
+    "format": "+.1f",
+    "interval": [
+     "largest_low",
+     "largest_high"
+    ]
+   },
+   {
+    "field": "small",
+    "head": "over always 0.6B",
+    "format": "+.1f",
+    "interval": [
+     "small_low",
+     "small_high"
+    ]
+   },
+   {
+    "field": "middle",
+    "head": "over always 1.7B",
+    "format": "+.1f",
+    "interval": [
+     "middle_low",
+     "middle_high"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,5135 @@
+[
+{
+"key": "development / check of the time rule on whole questions / 0.6B / questions",
+"value": 40,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 0.6B / line_median_error",
+"value": 0.076,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 0.6B / median_error",
+"value": 0.097,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 0.6B / ninety_percent_below",
+"value": 0.173,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 0.6B / bias",
+"value": 0.016,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 0.6B / median_error_with_mean_parts",
+"value": 0.131,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 0.6B / bias_with_mean_parts",
+"value": -0.028,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 1.7B / questions",
+"value": 40,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 1.7B / line_median_error",
+"value": 0.116,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 1.7B / median_error",
+"value": 0.055,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 1.7B / ninety_percent_below",
+"value": 0.113,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 1.7B / bias",
+"value": -0.029,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 1.7B / median_error_with_mean_parts",
+"value": 0.053,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 1.7B / bias_with_mean_parts",
+"value": -0.029,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 4B / questions",
+"value": 40,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 4B / line_median_error",
+"value": 0.126,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 4B / median_error",
+"value": 0.089,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 4B / ninety_percent_below",
+"value": 0.22,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 4B / bias",
+"value": -0.036,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 4B / median_error_with_mean_parts",
+"value": 0.107,
+"file": "results/development.json"
+},
+{
+"key": "development / check of the time rule on whole questions / 4B / bias_with_mean_parts",
+"value": -0.038,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 0.6B / start",
+"value": 0.0,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 0.6B / read",
+"value": 180.35,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 0.6B / write",
+"value": 0.03325,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 0.6B / written",
+"value": 12.21,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 1.7B / start",
+"value": 0.0572,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 1.7B / read",
+"value": 100.22,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 1.7B / write",
+"value": 0.05134,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 1.7B / written",
+"value": 4.43,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 4B / start",
+"value": 0.1744,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 4B / read",
+"value": 38.34,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 4B / write",
+"value": 0.13742,
+"file": "results/development.json"
+},
+{
+"key": "development / speeds / 4B / written",
+"value": 4.44,
+"file": "results/development.json"
+},
+{
+"key": "development / ends of the waiting times, seconds",
+"value": [
+1.3093817597685091,
+16.724548029420973
+],
+"file": "results/development.json"
+},
+{
+"key": "development / mean note and rest, word parts",
+"value": [
+42.1,
+60.6
+],
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / one-day / 1",
+"value": 0.5858585858585859,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / one-day / 2",
+"value": 0.7070707070707071,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / one-day / 4",
+"value": 0.7777777777777778,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / one-day / 8",
+"value": 0.8585858585858586,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / one-day / 16",
+"value": 0.8585858585858586,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / one-day / 3",
+"value": 0.7373737373737373,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / one-day / 32",
+"value": 0.8888888888888888,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / several-day / 1",
+"value": 0.0,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / several-day / 2",
+"value": 0.30158730158730157,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / several-day / 4",
+"value": 0.6349206349206349,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / several-day / 8",
+"value": 0.8174603174603174,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / several-day / 16",
+"value": 0.873015873015873,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / several-day / 3",
+"value": 0.5357142857142857,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by notes / several-day / 32",
+"value": 0.9087301587301587,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / one-day / 1",
+"value": 0.7676767676767676,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / one-day / 2",
+"value": 0.8383838383838383,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / one-day / 4",
+"value": 0.8585858585858586,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / one-day / 8",
+"value": 0.9292929292929293,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / one-day / 16",
+"value": 0.9292929292929293,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / several-day / 1",
+"value": 0.0,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / several-day / 2",
+"value": 0.5,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / several-day / 4",
+"value": 0.8015873015873016,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / several-day / 8",
+"value": 0.9007936507936508,
+"file": "results/development.json"
+},
+{
+"key": "development / first curve, by days / several-day / 16",
+"value": 0.9404761904761905,
+"file": "results/development.json"
+},
+{
+"key": "development / questions of the first curve / one-day",
+"value": 99,
+"file": "results/development.json"
+},
+{
+"key": "development / questions of the first curve / several-day",
+"value": 252,
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|one-day / 0.6B",
+"value": [
+0.5945945945945946,
+0.4839140524112539,
+0.7052751367779353,
+74
+],
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|one-day / 1.7B",
+"value": [
+0.7297297297297297,
+0.619049187546389,
+0.8265752041401528,
+74
+],
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|one-day / 4B",
+"value": [
+0.7432432432432432,
+0.6325627010599024,
+0.8400887176536663,
+74
+],
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|one-day / granite 1B",
+"value": [
+0.8260869565217391,
+0.6379306353818175,
+0.9672041973766804,
+23
+],
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|one-day / granite 3B",
+"value": [
+0.782608695652174,
+0.5944523745122523,
+0.9707650167920956,
+23
+],
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|several-day / 0.6B",
+"value": [
+0.3013698630136986,
+0.20316554750499982,
+0.4136033664522115,
+73
+],
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|several-day / 1.7B",
+"value": [
+0.4931506849315068,
+0.3809171814929939,
+0.6053841883700197,
+73
+],
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|several-day / 4B",
+"value": [
+0.6027397260273972,
+0.4905062225888843,
+0.7149732294659101,
+73
+],
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|several-day / granite 1B",
+"value": [
+0.5652173913043478,
+0.33002198987944575,
+0.8004127927292499,
+23
+],
+"file": "results/development.json"
+},
+{
+"key": "development / second curve|several-day / granite 3B",
+"value": [
+0.4782608695652174,
+0.2430654681403153,
+0.7134562709901194,
+23
+],
+"file": "results/development.json"
+},
+{
+"key": "development / H2 on development data",
+"value": [
+0.09607552758237689,
+-0.06957547964316738,
+0.2621171202439144
+],
+"file": "results/development.json"
+},
+{
+"key": "development / step from 1.7B to 4B / one-day",
+"value": [
+0.013513513513513514,
+-0.06949689312399203,
+0.11035898792393666
+],
+"file": "results/development.json"
+},
+{
+"key": "development / step from 1.7B to 4B / several-day",
+"value": [
+0.1095890410958904,
+-0.0307028382022507,
+0.2498809203940315
+],
+"file": "results/development.json"
+},
+{
+"key": "development / loss with every doubling beyond three notes / used",
+"value": 0.08763124986325176,
+"file": "results/development.json"
+},
+{
+"key": "development / loss with every doubling beyond three notes / raw",
+"value": 0.08763124986325176,
+"file": "results/development.json"
+},
+{
+"key": "development / loss with every doubling beyond three notes / right_and_expected / 4",
+"value": [
+0.577,
+0.535,
+78
+],
+"file": "results/development.json"
+},
+{
+"key": "development / loss with every doubling beyond three notes / right_and_expected / 8",
+"value": [
+0.47,
+0.523,
+117
+],
+"file": "results/development.json"
+},
+{
+"key": "development / loss with every doubling beyond three notes / right_and_expected / 16",
+"value": [
+0.375,
+0.463,
+80
+],
+"file": "results/development.json"
+},
+{
+"key": "development / right although a needed note is missing / one-day",
+"value": [
+0.14583333333333334,
+48
+],
+"file": "results/development.json"
+},
+{
+"key": "development / right although a needed note is missing / several-day",
+"value": [
+0.17410714285714285,
+224
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / questions / one-day",
+"value": 12,
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / questions / several-day",
+"value": 35,
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / questions / writers",
+"value": 47,
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / questions / dialogues",
+"value": 47,
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|one-day|rule of four",
+"value": [
+0.535625,
+0.28280207841120447,
+0.7793698701485134
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|one-day|more notes (always 0.6B)",
+"value": [
+0.38354166666666667,
+0.13223265478798368,
+0.6586406882756897
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|one-day|largest model that can answer",
+"value": [
+0.49562500000000004,
+0.24885771725165465,
+0.7406621002225026
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|one-day|always 1.7B",
+"value": [
+0.5020833333333333,
+0.2637506903984722,
+0.7391183393738123
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|one-day|always 1.7B, at most four notes",
+"value": [
+0.47645833333333326,
+0.21693095445689659,
+0.7413925326030291
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|one-day|rule with two notes",
+"value": [
+0.5087499999999999,
+0.2587386250156992,
+0.758766781804694
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|one-day|rule with eight notes",
+"value": [
+0.4885416666666667,
+0.2571297538351772,
+0.7277502145052356
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|one-day|measured at home",
+"value": [
+0.5008333333333334,
+0.24714532048161636,
+0.7482494345288697
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|one-day|chosen by the two curves",
+"value": [
+0.5347916666666667,
+0.2819687450778712,
+0.7826619407752365
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|one-day|more notes (always 0.6B)",
+"value": [
+0.15208333333333332,
+-0.03780419887792627,
+0.3724653325625742
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|one-day|largest model that can answer",
+"value": [
+0.03999999999999999,
+-0.014933295195512473,
+0.10142147966742338
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|one-day|always 1.7B",
+"value": [
+0.03354166666666666,
+-0.04518163825918584,
+0.1217917891254415
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|one-day|always 1.7B, at most four notes",
+"value": [
+0.05916666666666667,
+-0.054376561591774425,
+0.20125790660151582
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|one-day|rule with two notes",
+"value": [
+0.026875,
+-0.004484558280902783,
+0.07164347285618536
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|one-day|rule with eight notes",
+"value": [
+0.04708333333333333,
+-0.01044523565094349,
+0.11672317999851053
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|one-day|measured at home",
+"value": [
+0.03479166666666666,
+-0.04306654699626437,
+0.10854069683072079
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|one-day|chosen by the two curves",
+"value": [
+0.0008333333333333248,
+-0.03182386184195164,
+0.03781598482322556
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|0.6B|2",
+"value": [
+0.4166666666666667,
+0.1571392877902299,
+0.6761940455431035
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|0.6B|4",
+"value": [
+0.4166666666666667,
+0.1571392877902299,
+0.6761940455431035
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|0.6B|8",
+"value": [
+0.3333333333333333,
+0.07380595445689653,
+0.5928607122097702
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|0.6B|16",
+"value": [
+0.4166666666666667,
+0.1571392877902299,
+0.6761940455431035
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|1.7B|1",
+"value": [
+0.4166666666666667,
+0.1571392877902299,
+0.6761940455431035
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|1.7B|2",
+"value": [
+0.4166666666666667,
+0.1571392877902299,
+0.6761940455431035
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|1.7B|4",
+"value": [
+0.5,
+0.2404726211235632,
+0.7595273788764367
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|1.7B|8",
+"value": [
+0.5833333333333334,
+0.3238059544568965,
+0.8428607122097702
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|1.7B|16",
+"value": [
+0.5,
+0.2404726211235632,
+0.7595273788764367
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|4B|1",
+"value": [
+0.4166666666666667,
+0.1571392877902299,
+0.6761940455431035
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|4B|2",
+"value": [
+0.4166666666666667,
+0.1571392877902299,
+0.6761940455431035
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|4B|4",
+"value": [
+0.6666666666666666,
+0.4071392877902299,
+0.9261940455431035
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|one-day|4B|8",
+"value": [
+0.5833333333333334,
+0.3238059544568965,
+0.8428607122097702
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|several-day|rule of four",
+"value": [
+0.37378571428571433,
+0.24209225340885043,
+0.5151947679675167
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|several-day|more notes (always 0.6B)",
+"value": [
+0.2837857142857143,
+0.16136108836872315,
+0.41318235785952173
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|several-day|largest model that can answer",
+"value": [
+0.3020714285714286,
+0.18446288929958732,
+0.4299813510176723
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|several-day|always 1.7B",
+"value": [
+0.32228571428571434,
+0.20519808353861785,
+0.4474557691178197
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|several-day|always 1.7B, at most four notes",
+"value": [
+0.3658571428571429,
+0.2303097004039639,
+0.5114927852806472
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|several-day|rule with two notes",
+"value": [
+0.35000000000000003,
+0.21993414654208981,
+0.4925917570226823
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|several-day|rule with eight notes",
+"value": [
+0.3425714285714286,
+0.21606851527209342,
+0.4788622315883893
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|several-day|measured at home",
+"value": [
+0.3525714285714286,
+0.22414245136743183,
+0.49041754209465604
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|several-day|chosen by the two curves",
+"value": [
+0.36150000000000004,
+0.2321793608728635,
+0.5002488980483188
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.08999999999999998,
+0.0014603809293116526,
+0.18350586084218815
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|several-day|largest model that can answer",
+"value": [
+0.07171428571428573,
+0.0138767555646798,
+0.13052133600069424
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|several-day|always 1.7B",
+"value": [
+0.051500000000000004,
+-0.004485616924623334,
+0.1081548268087261
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|several-day|always 1.7B, at most four notes",
+"value": [
+0.00792857142857143,
+-0.052355931150440904,
+0.06465384138299261
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|several-day|rule with two notes",
+"value": [
+0.023785714285714285,
+-0.013734529631850567,
+0.06256651975782185
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|several-day|rule with eight notes",
+"value": [
+0.031214285714285722,
+-0.020027541477874715,
+0.08467877952982364
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|several-day|measured at home",
+"value": [
+0.02121428571428572,
+-0.024983441492711984,
+0.0665203509981437
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|several-day|chosen by the two curves",
+"value": [
+0.01228571428571429,
+-0.006845161071463051,
+0.032528849838076364
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|0.6B|2",
+"value": [
+0.2857142857142857,
+0.13741292635632182,
+0.43401564507224955
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|0.6B|4",
+"value": [
+0.34285714285714286,
+0.19455578349917899,
+0.5208187740866994
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|0.6B|8",
+"value": [
+0.3142857142857143,
+0.1659843549277504,
+0.49224734551527094
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|0.6B|16",
+"value": [
+0.2571428571428571,
+0.10884149778489324,
+0.4054442165008211
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|1.7B|1",
+"value": [
+0.22857142857142856,
+0.08027006921346469,
+0.3768727879293925
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|1.7B|2",
+"value": [
+0.2571428571428571,
+0.10884149778489324,
+0.4054442165008211
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|1.7B|4",
+"value": [
+0.42857142857142855,
+0.2506097973418719,
+0.6065330598009853
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|1.7B|8",
+"value": [
+0.37142857142857144,
+0.19346694019901478,
+0.5493902026581281
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|1.7B|16",
+"value": [
+0.3142857142857143,
+0.1659843549277504,
+0.49224734551527094
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|4B|1",
+"value": [
+0.14285714285714285,
+0.024216055370771747,
+0.26149823034351394
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|4B|2",
+"value": [
+0.34285714285714286,
+0.19455578349917899,
+0.5208187740866994
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|4B|4",
+"value": [
+0.4,
+0.22203836877044333,
+0.5779616312295566
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|several-day|4B|8",
+"value": [
+0.42857142857142855,
+0.2506097973418719,
+0.6065330598009853
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|both|rule of four",
+"value": [
+0.4653412210387614,
+0.30708925764481965,
+0.6183250508720699
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|both|more notes (always 0.6B)",
+"value": [
+0.3402195197833169,
+0.18250701469804104,
+0.5059550771394187
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|both|largest model that can answer",
+"value": [
+0.41156829911057435,
+0.25649942683959004,
+0.5625355749920637
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|both|always 1.7B",
+"value": [
+0.42400058563010146,
+0.2736265924377548,
+0.5717060254006107
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|both|always 1.7B, at most four notes",
+"value": [
+0.42842630211192856,
+0.253450631244655,
+0.6025776490215464
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|both|rule with two notes",
+"value": [
+0.4398078401229823,
+0.2797916880080059,
+0.5978070497066403
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|both|rule with eight notes",
+"value": [
+0.4251495186852605,
+0.27538647052544807,
+0.5737125610842827
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|both|measured at home",
+"value": [
+0.43644595732220637,
+0.2782329442649397,
+0.5911309828472494
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / level|both|chosen by the two curves",
+"value": [
+0.4595343325646939,
+0.2998105329696824,
+0.6151742268995131
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|both|more notes (always 0.6B)",
+"value": [
+0.12512170125544453,
+0.005140034706587665,
+0.2636941697852117
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|both|largest model that can answer",
+"value": [
+0.05377292192818711,
+0.014636466654771113,
+0.09720194728743127
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|both|always 1.7B",
+"value": [
+0.04134063540866,
+-0.011929741210379423,
+0.09921470963663134
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|both|always 1.7B, at most four notes",
+"value": [
+0.036914918926832845,
+-0.03259019272704148,
+0.12424402340561069
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|both|rule with two notes",
+"value": [
+0.025533380915779072,
+-0.00048479256350208305,
+0.055719369765723975
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|both|rule with eight notes",
+"value": [
+0.040191702353500974,
+-0.001462864102110703,
+0.08846001830862704
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|both|measured at home",
+"value": [
+0.02889526371655503,
+-0.0170590526935064,
+0.07691155313897538
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / rule ahead of|both|chosen by the two curves",
+"value": [
+0.005806888474067565,
+-0.014547433954369117,
+0.028565626283118442
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|0.6B|2",
+"value": [
+0.35979649353976795,
+0.17904713235810843,
+0.5410220465650841
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|0.6B|4",
+"value": [
+0.38461256908605107,
+0.20289460554324093,
+0.5678018638204255
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|0.6B|8",
+"value": [
+0.32506130815123896,
+0.15599902178437397,
+0.5070374504249975
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|0.6B|16",
+"value": [
+0.3473884557666264,
+0.1673353595623211,
+0.5340997492488968
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|1.7B|1",
+"value": [
+0.3349804179934849,
+0.15714302413820938,
+0.516013529379834
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|1.7B|2",
+"value": [
+0.3473884557666264,
+0.16867759748923375,
+0.5325201508472972
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|1.7B|4",
+"value": [
+0.4689799055671462,
+0.2845221837152446,
+0.6544420974775284
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|1.7B|8",
+"value": [
+0.49130705318253365,
+0.298377375044913,
+0.6746693483225286
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|1.7B|16",
+"value": [
+0.41934775447458,
+0.2331649573191728,
+0.6068864360595718
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|4B|1",
+"value": [
+0.2977563046740603,
+0.12508968878426555,
+0.47548097428313946
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|4B|2",
+"value": [
+0.38461256908605107,
+0.20448892213846512,
+0.5700747609964333
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|4B|4",
+"value": [
+0.5508583141173456,
+0.36459019090147293,
+0.725788782499537
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / plan|both|4B|8",
+"value": [
+0.5161231287288167,
+0.32929449112688947,
+0.6987698181976422
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / H3 mean error in points / forecast",
+"value": 5.1975261199365095,
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / H3 mean error in points / size only",
+"value": 7.223739637307933,
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / H3 mean error in points / notes only",
+"value": 9.760619829739998,
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / H3 mean error in points / product without the floor",
+"value": 7.5718138851432455,
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / H3",
+"value": "open",
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / right when every day is there|several-day|0.6B",
+"value": [
+0.39285714285714285,
+0.2313594760986822,
+0.5577784821431544
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / right when every day is there|several-day|1.7B",
+"value": [
+0.4642857142857143,
+0.29744668500800486,
+0.6311797281775916
+],
+"file": "results/development.json"
+},
+{
+"key": "development / development, 13 plans / right when every day is there|several-day|4B",
+"value": [
+0.5,
+0.3210156007748712,
+0.678992534879639
+],
+"file": "results/development.json"
+},
+{
+"key": "development / gate / more notes (always 0.6B)",
+"value": [
+0.08999999999999998,
+0.0014603809293116526,
+0.18350586084218815
+],
+"file": "results/development.json"
+},
+{
+"key": "development / gate / largest model that can answer",
+"value": [
+0.07171428571428573,
+0.0138767555646798,
+0.13052133600069424
+],
+"file": "results/development.json"
+},
+{
+"key": "development / gate / open",
+"value": true,
+"file": "results/development.json"
+},
+{
+"key": "seal / speeds / 0.6B / start",
+"value": 0.0,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 0.6B / read",
+"value": 180.35,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 0.6B / write",
+"value": 0.03325,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 0.6B / written",
+"value": 12.21,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 1.7B / start",
+"value": 0.0572,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 1.7B / read",
+"value": 100.22,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 1.7B / write",
+"value": 0.05134,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 1.7B / written",
+"value": 4.43,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 4B / start",
+"value": 0.1744,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 4B / read",
+"value": 38.34,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 4B / write",
+"value": 0.13742,
+"file": "results/seal.json"
+},
+{
+"key": "seal / speeds / 4B / written",
+"value": 4.44,
+"file": "results/seal.json"
+},
+{
+"key": "seal / ends",
+"value": [
+1.3093817597685091,
+16.724548029420973
+],
+"file": "results/seal.json"
+},
+{
+"key": "seal / shares / one-day",
+"value": 0.5657186779400462,
+"file": "results/seal.json"
+},
+{
+"key": "seal / shares / several-day",
+"value": 0.4342813220599539,
+"file": "results/seal.json"
+},
+{
+"key": "seal / writers",
+"value": 26,
+"file": "results/seal.json"
+},
+{
+"key": "seal / H2 is a claim",
+"value": false,
+"file": "results/seal.json"
+},
+{
+"key": "seal / loss",
+"value": 0.08763124986325176,
+"file": "results/seal.json"
+},
+{
+"key": "seal / floor / one-day",
+"value": 0.14583333333333334,
+"file": "results/seal.json"
+},
+{
+"key": "seal / floor / several-day",
+"value": 0.17410714285714285,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 0.6B|2",
+"value": 0.46313927563927565,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 0.6B|4",
+"value": 0.4780499922737851,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 0.6B|8",
+"value": 0.46782933468271615,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 0.6B|16",
+"value": 0.42309266057835326,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 1.7B|1",
+"value": 0.4879140504140504,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 1.7B|2",
+"value": 0.5586893711893711,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 1.7B|4",
+"value": 0.5793323979252346,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 1.7B|8",
+"value": 0.5694671617417663,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 1.7B|16",
+"value": 0.5145630617045936,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 4B|1",
+"value": 0.4958310583310583,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 4B|2",
+"value": 0.5682443807443807,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 4B|4",
+"value": 0.5894606384903796,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / one-day / 4B|8",
+"value": 0.5796309444476712,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 0.6B|2",
+"value": 0.2124879632218184,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 0.6B|4",
+"value": 0.24794956917404873,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 0.6B|8",
+"value": 0.2475906157083992,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 0.6B|16",
+"value": 0.2295287972274787,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 1.7B|1",
+"value": 0.17410714285714285,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 1.7B|2",
+"value": 0.270326623800205,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 1.7B|4",
+"value": 0.3652865244493092,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 1.7B|8",
+"value": 0.38492371315054064,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 1.7B|16",
+"value": 0.36152331321206477,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 4B|1",
+"value": 0.17410714285714285,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 4B|2",
+"value": 0.3033772869878545,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 4B|4",
+"value": 0.4323362131780294,
+"file": "results/seal.json"
+},
+{
+"key": "seal / forecast / several-day / 4B|8",
+"value": 0.4633997688317643,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 0.6B|2",
+"value": 0.42042042042042044,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 0.6B|4",
+"value": 0.4456425848663777,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 0.6B|8",
+"value": 0.4472064390598205,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 0.6B|16",
+"value": 0.40246976495545767,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 1.7B|1",
+"value": 0.4275184275184275,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 1.7B|2",
+"value": 0.5159705159705159,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 1.7B|4",
+"value": 0.5469249905178272,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 1.7B|8",
+"value": 0.5488442661188706,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 1.7B|16",
+"value": 0.493940166081698,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 4B|1",
+"value": 0.4354354354354354,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 4B|2",
+"value": 0.5255255255255254,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 4B|4",
+"value": 0.5570532310829721,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / one-day / 4B|8",
+"value": 0.5590080488247755,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 0.6B|2",
+"value": 0.09088932376603609,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 0.6B|4",
+"value": 0.1843866440039807,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 0.6B|8",
+"value": 0.21580915312336515,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 0.6B|16",
+"value": 0.20741995369006375,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 1.7B|1",
+"value": 0.0,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 1.7B|2",
+"value": 0.1487279843444227,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 1.7B|4",
+"value": 0.30172359927924114,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 1.7B|8",
+"value": 0.35314225056550663,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 1.7B|16",
+"value": 0.3394144696746498,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 4B|1",
+"value": 0.0,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 4B|2",
+"value": 0.18177864753207218,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 4B|4",
+"value": 0.3687732880079614,
+"file": "results/seal.json"
+},
+{
+"key": "seal / product without the floor / several-day / 4B|8",
+"value": 0.4316183062467303,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 0.6B|2",
+"value": 0.5945945945945946,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 0.6B|4",
+"value": 0.5945945945945946,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 0.6B|8",
+"value": 0.5945945945945946,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 0.6B|16",
+"value": 0.5945945945945946,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 1.7B|1",
+"value": 0.7297297297297297,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 1.7B|2",
+"value": 0.7297297297297297,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 1.7B|4",
+"value": 0.7297297297297297,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 1.7B|8",
+"value": 0.7297297297297297,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 1.7B|16",
+"value": 0.7297297297297297,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 4B|1",
+"value": 0.7432432432432432,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 4B|2",
+"value": 0.7432432432432432,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 4B|4",
+"value": 0.7432432432432432,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / one-day / 4B|8",
+"value": 0.7432432432432432,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 0.6B|2",
+"value": 0.3013698630136986,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 0.6B|4",
+"value": 0.3013698630136986,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 0.6B|8",
+"value": 0.3013698630136986,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 0.6B|16",
+"value": 0.3013698630136986,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 1.7B|1",
+"value": 0.4931506849315068,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 1.7B|2",
+"value": 0.4931506849315068,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 1.7B|4",
+"value": 0.4931506849315068,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 1.7B|8",
+"value": 0.4931506849315068,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 1.7B|16",
+"value": 0.4931506849315068,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 4B|1",
+"value": 0.6027397260273972,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 4B|2",
+"value": 0.6027397260273972,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 4B|4",
+"value": 0.6027397260273972,
+"file": "results/seal.json"
+},
+{
+"key": "seal / size only / several-day / 4B|8",
+"value": 0.6027397260273972,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 0.6B|2",
+"value": 0.7070707070707071,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 0.6B|4",
+"value": 0.7777777777777778,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 0.6B|8",
+"value": 0.8585858585858586,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 0.6B|16",
+"value": 0.8585858585858586,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 1.7B|1",
+"value": 0.5858585858585859,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 1.7B|2",
+"value": 0.7070707070707071,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 1.7B|4",
+"value": 0.7777777777777778,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 1.7B|8",
+"value": 0.8585858585858586,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 1.7B|16",
+"value": 0.8585858585858586,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 4B|1",
+"value": 0.5858585858585859,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 4B|2",
+"value": 0.7070707070707071,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 4B|4",
+"value": 0.7777777777777778,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / one-day / 4B|8",
+"value": 0.8585858585858586,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 0.6B|2",
+"value": 0.30158730158730157,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 0.6B|4",
+"value": 0.6349206349206349,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 0.6B|8",
+"value": 0.8174603174603174,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 0.6B|16",
+"value": 0.873015873015873,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 1.7B|1",
+"value": 0.0,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 1.7B|2",
+"value": 0.30158730158730157,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 1.7B|4",
+"value": 0.6349206349206349,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 1.7B|8",
+"value": 0.8174603174603174,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 1.7B|16",
+"value": 0.873015873015873,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 4B|1",
+"value": 0.0,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 4B|2",
+"value": 0.30158730158730157,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 4B|4",
+"value": 0.6349206349206349,
+"file": "results/seal.json"
+},
+{
+"key": "seal / notes only / several-day / 4B|8",
+"value": 0.8174603174603174,
+"file": "results/seal.json"
+},
+{
+"key": "timing / processor",
+"value": "AMD EPYC 7B12",
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "timing / threads",
+"value": 8,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "timing / started",
+"value": "2026-12-25T17:29:40Z",
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "timing / minutes",
+"value": 38.4,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "timing / processors_used_by_others",
+"value": 0.57,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "timing / seconds_of_a_search",
+"value": 0.0073,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "timing / notes_of_the_middle_person",
+"value": 243,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "timing / rows",
+"value": 308,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "timing / peak_GB",
+"value": 7.91,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "timing / complete",
+"value": true,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 0.6B / tokens",
+"value": 14389,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 0.6B / read_s",
+"value": 311.12003075900066,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 0.6B / save_s",
+"value": 8.162242810998578,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 0.6B / load_s",
+"value": 0.6203204650009866,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 0.6B / answer_s",
+"value": 7.730668020998564,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 0.6B / bytes",
+"value": 1650476564,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 1.7B / tokens",
+"value": 14389,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 1.7B / read_s",
+"value": 428.8727842620028,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 1.7B / save_s",
+"value": 8.0057975790005,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 1.7B / load_s",
+"value": 0.6970570669982408,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 1.7B / answer_s",
+"value": 9.000170585000888,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "stored state / 1.7B / bytes",
+"value": 1650476564,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "search / BM25 / one-day / 1",
+"value": 0.586,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / one-day / 2",
+"value": 0.707,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / one-day / 4",
+"value": 0.778,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / one-day / 8",
+"value": 0.859,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / one-day / 16",
+"value": 0.859,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / one-day / 32",
+"value": 0.889,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / several-day / 1",
+"value": 0.0,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / several-day / 2",
+"value": 0.302,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / several-day / 4",
+"value": 0.635,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / several-day / 8",
+"value": 0.817,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / several-day / 16",
+"value": 0.873,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / BM25 / several-day / 32",
+"value": 0.909,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / one-day / 1",
+"value": 0.465,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / one-day / 2",
+"value": 0.606,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / one-day / 4",
+"value": 0.727,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / one-day / 8",
+"value": 0.788,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / one-day / 16",
+"value": 0.879,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / one-day / 32",
+"value": 0.929,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / several-day / 1",
+"value": 0.0,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / several-day / 2",
+"value": 0.198,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / several-day / 4",
+"value": 0.528,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / several-day / 8",
+"value": 0.813,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / several-day / 16",
+"value": 0.917,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / embedding / several-day / 32",
+"value": 0.968,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / one-day / 1",
+"value": 0.475,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / one-day / 2",
+"value": 0.646,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / one-day / 4",
+"value": 0.747,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / one-day / 8",
+"value": 0.838,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / one-day / 16",
+"value": 0.899,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / one-day / 32",
+"value": 0.929,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / several-day / 1",
+"value": 0.0,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / several-day / 2",
+"value": 0.306,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / several-day / 4",
+"value": 0.655,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / several-day / 8",
+"value": 0.857,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / several-day / 16",
+"value": 0.921,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "search / both / several-day / 32",
+"value": 0.976,
+"file": "results/rows/development_ranks.csv"
+},
+{
+"key": "LoCoMo / counts / questions in the file",
+"value": 1986,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / counts / on the list of errors",
+"value": 156,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / counts / evidence not named, or an unknown turn",
+"value": 4,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / counts / no answer in the notes",
+"value": 446,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / questions / one-day",
+"value": 1106,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / questions / several-day",
+"value": 274,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / one-day / 1",
+"value": 0.3544,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / one-day / 2",
+"value": 0.462,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / one-day / 4",
+"value": 0.5515,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / one-day / 8",
+"value": 0.6184,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / one-day / 16",
+"value": 0.6944,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / one-day / 32",
+"value": 0.7495,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / several-day / 1",
+"value": 0.0,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / several-day / 2",
+"value": 0.0255,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / several-day / 4",
+"value": 0.062,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / several-day / 8",
+"value": 0.1131,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / several-day / 16",
+"value": 0.1861,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by notes / several-day / 32",
+"value": 0.2555,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / one-day / 1",
+"value": 0.6953,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / one-day / 2",
+"value": 0.8029,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / one-day / 4",
+"value": 0.8662,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / one-day / 8",
+"value": 0.9141,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / one-day / 16",
+"value": 0.9467,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / one-day / 32",
+"value": 0.972,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / several-day / 1",
+"value": 0.0,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / several-day / 2",
+"value": 0.1022,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / several-day / 4",
+"value": 0.1971,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / several-day / 8",
+"value": 0.3175,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / several-day / 16",
+"value": 0.5292,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "LoCoMo / by days / several-day / 32",
+"value": 0.7226,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / counts / questions in the file",
+"value": 1543,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / counts / kept: one-day",
+"value": 407,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / counts / kept: several-day",
+"value": 430,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / counts / left out: the right answer is that there is none",
+"value": 242,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / counts / left out: the answer is a yes or a no",
+"value": 157,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / counts / left out: answer not found in the notes of its day (one-day)",
+"value": 164,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / counts / left out: answer longer than eight words, or without a number or content word",
+"value": 79,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / counts / left out: answer not found in the notes of its day (several-day)",
+"value": 11,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / counts / left out: asks for a reply of the assistant",
+"value": 53,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / word_parts_of_the_instruction",
+"value": 43,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of a note, mean of the sixteen best / n",
+"value": 837,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of a note, mean of the sixteen best / mean",
+"value": 42.1,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of a note, mean of the sixteen best / tenth",
+"value": 23.0,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of a note, mean of the sixteen best / quarter",
+"value": 26.5,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of a note, mean of the sixteen best / median",
+"value": 31.875,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of a note, mean of the sixteen best / three_quarters",
+"value": 44.125,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of a note, mean of the sixteen best / nine_tenths",
+"value": 78.9375,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of question and closing words / n",
+"value": 837,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of question and closing words / mean",
+"value": 60.6,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of question and closing words / tenth",
+"value": 56,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of question and closing words / quarter",
+"value": 57,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of question and closing words / median",
+"value": 60,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of question and closing words / three_quarters",
+"value": 63,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts of question and closing words / nine_tenths",
+"value": 66,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts with eight notes / n",
+"value": 837,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts with eight notes / mean",
+"value": 397.4,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts with eight notes / tenth",
+"value": 241,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts with eight notes / quarter",
+"value": 267,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts with eight notes / median",
+"value": 303,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts with eight notes / three_quarters",
+"value": 384,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / word parts with eight notes / nine_tenths",
+"value": 666,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / notes of a person / n",
+"value": 837,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / notes of a person / mean",
+"value": 217.2,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / notes of a person / tenth",
+"value": 132,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / notes of a person / quarter",
+"value": 168,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / notes of a person / median",
+"value": 204,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / notes of a person / three_quarters",
+"value": 248,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / lengths / notes of a person / nine_tenths",
+"value": 308,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / stay / one-day",
+"value": 407,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / stay / several-day",
+"value": 430,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / dialogues / all",
+"value": 85,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / dialogues / one-day",
+"value": 85,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / dialogues / several-day",
+"value": 85,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / questions with an answer in the whole file / one-day",
+"value": 736,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "count / questions with an answer in the whole file / several-day",
+"value": 565,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / 0.6B / read_twice",
+"value": 48,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / 0.6B / same_verdict",
+"value": 48,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / 0.6B / same_words",
+"value": 46,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / 1.7B / read_twice",
+"value": 48,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / 1.7B / same_verdict",
+"value": 44,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / 1.7B / same_words",
+"value": 34,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / 4B / read_twice",
+"value": 48,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / 4B / same_verdict",
+"value": 48,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / 4B / same_words",
+"value": 44,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / together / read_twice",
+"value": 144,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / together / same_verdict",
+"value": 140,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "read twice / together / same_words",
+"value": 124,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "model file / 0.6B / GB",
+"value": 0.64,
+"file": "programs/models.json"
+},
+{
+"key": "model file / 1.7B / GB",
+"value": 1.11,
+"file": "programs/models.json"
+},
+{
+"key": "model file / 4B / GB",
+"value": 2.5,
+"file": "programs/models.json"
+},
+{
+"key": "model file / granite 1B / GB",
+"value": 1.02,
+"file": "programs/models.json"
+},
+{
+"key": "model file / granite 3B / GB",
+"value": 2.1,
+"file": "programs/models.json"
+},
+{
+"key": "seconds of a plan, average question / this machine / 0.6B with 2 notes",
+"value": 1.2089,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 0.6B with 4 notes",
+"value": 1.6757,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 0.6B with 8 notes",
+"value": 2.6095,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 0.6B with 16 notes",
+"value": 4.477,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "reading speed, tokens per second / this machine / 0.6B",
+"value": 180.3,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 1.7B with 1 notes",
+"value": 1.3094,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 1.7B with 2 notes",
+"value": 1.7295,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 1.7B with 4 notes",
+"value": 2.5696,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 1.7B with 8 notes",
+"value": 4.2499,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 1.7B with 16 notes",
+"value": 7.6105,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "reading speed, tokens per second / this machine / 1.7B",
+"value": 100.2,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 4B with 1 notes",
+"value": 3.4632,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 4B with 2 notes",
+"value": 4.5613,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 4B with 4 notes",
+"value": 6.7574,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / this machine / 4B with 8 notes",
+"value": 11.1497,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "reading speed, tokens per second / this machine / 4B",
+"value": 38.3,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 0.6B with 2 notes",
+"value": 3.6266,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 0.6B with 4 notes",
+"value": 5.0272,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 0.6B with 8 notes",
+"value": 7.8284,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 0.6B with 16 notes",
+"value": 13.4309,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "reading speed, tokens per second / a third as fast / 0.6B",
+"value": 60.1,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 1.7B with 1 notes",
+"value": 3.9281,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 1.7B with 2 notes",
+"value": 5.1884,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 1.7B with 4 notes",
+"value": 7.7088,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 1.7B with 8 notes",
+"value": 12.7497,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 1.7B with 16 notes",
+"value": 22.8316,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "reading speed, tokens per second / a third as fast / 1.7B",
+"value": 33.4,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 4B with 1 notes",
+"value": 10.3896,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 4B with 2 notes",
+"value": 13.6838,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 4B with 4 notes",
+"value": 20.2723,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / a third as fast / 4B with 8 notes",
+"value": 33.4491,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "reading speed, tokens per second / a third as fast / 4B",
+"value": 12.8,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 0.6B with 2 notes",
+"value": 0.403,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 0.6B with 4 notes",
+"value": 0.5586,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 0.6B with 8 notes",
+"value": 0.8698,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 0.6B with 16 notes",
+"value": 1.4923,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "reading speed, tokens per second / three times as fast / 0.6B",
+"value": 541.0,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 1.7B with 1 notes",
+"value": 0.4365,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 1.7B with 2 notes",
+"value": 0.5765,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 1.7B with 4 notes",
+"value": 0.8565,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 1.7B with 8 notes",
+"value": 1.4166,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 1.7B with 16 notes",
+"value": 2.5368,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "reading speed, tokens per second / three times as fast / 1.7B",
+"value": 300.7,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 4B with 1 notes",
+"value": 1.1544,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 4B with 2 notes",
+"value": 1.5204,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 4B with 4 notes",
+"value": 2.2525,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "seconds of a plan, average question / three times as fast / 4B with 8 notes",
+"value": 3.7166,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "reading speed, tokens per second / three times as fast / 4B",
+"value": 115.0,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "share of the wait that is reading / 0.6B with 4 notes",
+"value": 0.758,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "share of the wait that is reading / 0.6B with 8 notes",
+"value": 0.844,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "share of the wait that is reading / 1.7B with 4 notes",
+"value": 0.889,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "share of the wait that is reading / 1.7B with 8 notes",
+"value": 0.933,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "share of the wait that is reading / 4B with 4 notes",
+"value": 0.884,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "share of the wait that is reading / 4B with 8 notes",
+"value": 0.93,
+"file": "computed from results/seal.json and the mean lengths of the test collection"
+},
+{
+"key": "machine hours / trials and look-ups",
+"value": 1.74,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "machine hours / development, timing, counts",
+"value": 2.94,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "machine hours / closed run",
+"value": 6.08,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "machine hours / together",
+"value": 10.75,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "closed / questions / one-day",
+"value": 160,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / questions / several-day",
+"value": 288,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / questions / writers",
+"value": 85,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / questions / dialogues",
+"value": 85,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|one-day|rule of four",
+"value": [
+0.50378125,
+0.43124197111943086,
+0.5753146378172616
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|one-day|more notes (always 0.6B)",
+"value": [
+0.42642187499999995,
+0.3522759218560448,
+0.5028283575286515
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|one-day|largest model that can answer",
+"value": [
+0.481890625,
+0.4083086835843678,
+0.5521438061547657
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|one-day|always 1.7B",
+"value": [
+0.49653125000000004,
+0.4244003586526472,
+0.5691700758154503
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|one-day|always 1.7B, at most four notes",
+"value": [
+0.47893749999999996,
+0.3978315075838169,
+0.5557246864544643
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|one-day|rule with two notes",
+"value": [
+0.4924375,
+0.4195884912306138,
+0.5625817968777127
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|one-day|rule with eight notes",
+"value": [
+0.49859375000000006,
+0.43096021363554105,
+0.5669799330237348
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|one-day|measured at home",
+"value": [
+0.497,
+0.4244509325753225,
+0.5697897741968518
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|one-day|chosen by the two curves",
+"value": [
+0.5055625000000001,
+0.4324811002073496,
+0.5769921454443613
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|one-day|more notes (always 0.6B)",
+"value": [
+0.07735937500000001,
+0.015411123678907429,
+0.1362095415488504
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|one-day|largest model that can answer",
+"value": [
+0.021890625000000004,
+-0.0046577396310998435,
+0.04715084780037723
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|one-day|always 1.7B",
+"value": [
+0.007249999999999998,
+-0.028644558804412794,
+0.04030817824067421
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|one-day|always 1.7B, at most four notes",
+"value": [
+0.024843749999999998,
+-0.0072334214132020735,
+0.05747963243904003
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|one-day|rule with two notes",
+"value": [
+0.011343750000000003,
+-0.007235283352593571,
+0.028924232438659717
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|one-day|rule with eight notes",
+"value": [
+0.005187499999999999,
+-0.019192584130441906,
+0.027542942883246428
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|one-day|measured at home",
+"value": [
+0.006781250000000001,
+-0.008692815226771013,
+0.02087973627583393
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|one-day|chosen by the two curves",
+"value": [
+-0.0017812499999999985,
+-0.015351841921599147,
+0.010659570780347054
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|one-day|1",
+"value": [
+0.6875,
+0.6122554767458008,
+0.7611734837576828
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|one-day|2",
+"value": [
+0.74375,
+0.6726691315065171,
+0.811172400287334
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|one-day|4",
+"value": [
+0.79375,
+0.7327666856934012,
+0.85141461145557
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|one-day|8",
+"value": [
+0.85625,
+0.7999162876565626,
+0.9096059641368942
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|one-day|16",
+"value": [
+0.88125,
+0.8331462819163141,
+0.9293917334377537
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|0.6B|2",
+"value": [
+0.3125,
+0.22976507171597116,
+0.39786143394383927
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|0.6B|4",
+"value": [
+0.40625,
+0.32184190861802053,
+0.48986455989651256
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|0.6B|8",
+"value": [
+0.43125,
+0.34770116951300606,
+0.5172444702518233
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|0.6B|16",
+"value": [
+0.45625,
+0.3676416616456709,
+0.5480717906070828
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|1.7B|1",
+"value": [
+0.35,
+0.26896431469437887,
+0.4305314944939723
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|1.7B|2",
+"value": [
+0.40625,
+0.32110744152781157,
+0.49331866262271606
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|1.7B|4",
+"value": [
+0.5,
+0.4135794911933339,
+0.5818616151521417
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|1.7B|8",
+"value": [
+0.5125,
+0.42951849353769483,
+0.5968306543641401
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|1.7B|16",
+"value": [
+0.5375,
+0.45030424384347684,
+0.6261794752710428
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|4B|1",
+"value": [
+0.3375,
+0.2548303458211262,
+0.4183104205673063
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|4B|2",
+"value": [
+0.41875,
+0.33797068278293796,
+0.4985780253983738
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|4B|4",
+"value": [
+0.525,
+0.43707728234897647,
+0.6089656569233898
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|one-day|4B|8",
+"value": [
+0.6,
+0.5155629759469031,
+0.6819469765860857
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|several-day|rule of four",
+"value": [
+0.233515625,
+0.18700017991810192,
+0.27999854315954376
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|several-day|more notes (always 0.6B)",
+"value": [
+0.19698784722222223,
+0.14904862215451462,
+0.24725183429328024
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|several-day|largest model that can answer",
+"value": [
+0.20262152777777778,
+0.161829675363574,
+0.2436517613835455
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|several-day|always 1.7B",
+"value": [
+0.21529513888888888,
+0.17328218281685287,
+0.257807250996053
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|several-day|always 1.7B, at most four notes",
+"value": [
+0.21159722222222221,
+0.16585852693311126,
+0.2590374457644864
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|several-day|rule with two notes",
+"value": [
+0.2228732638888889,
+0.1792515519024082,
+0.2663623406406237
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|several-day|rule with eight notes",
+"value": [
+0.22499131944444445,
+0.1799570933947574,
+0.27017455525254375
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|several-day|measured at home",
+"value": [
+0.22966145833333332,
+0.18467367213857963,
+0.27503406389724455
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|several-day|chosen by the two curves",
+"value": [
+0.23000000000000004,
+0.1842465340566682,
+0.27566709723973004
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.03652777777777778,
+-0.000800823268105072,
+0.07273896572831759
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|several-day|largest model that can answer",
+"value": [
+0.030894097222222226,
+0.016559784590301215,
+0.045194116382760205
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|several-day|always 1.7B",
+"value": [
+0.01822048611111111,
+-0.0031844911449778815,
+0.040187884203757386
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|several-day|always 1.7B, at most four notes",
+"value": [
+0.021918402777777783,
+-0.002934055573745705,
+0.04524581445380361
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|several-day|rule with two notes",
+"value": [
+0.010642361111111113,
+0.000501654558413207,
+0.02082771104382972
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|several-day|rule with eight notes",
+"value": [
+0.008524305555555556,
+-0.007646380188684528,
+0.02440330430766845
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|several-day|measured at home",
+"value": [
+0.0038541666666666663,
+-0.006023811507932638,
+0.01391377910999075
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|several-day|chosen by the two curves",
+"value": [
+0.0035156249999999992,
+-0.0027060872077249933,
+0.009571511444998154
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|several-day|1",
+"value": [
+0.0,
+0.0,
+0.0
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|several-day|2",
+"value": [
+0.2569444444444444,
+0.2027863962455655,
+0.31161251719067007
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|several-day|4",
+"value": [
+0.4513888888888889,
+0.38420262661923843,
+0.5163723129411348
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|several-day|8",
+"value": [
+0.5381944444444444,
+0.476287071133955,
+0.5969093031731333
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|several-day|16",
+"value": [
+0.6076388888888888,
+0.5447390527789665,
+0.6696227088446229
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|0.6B|2",
+"value": [
+0.14930555555555555,
+0.10752838145593133,
+0.19223787024571837
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|0.6B|4",
+"value": [
+0.2048611111111111,
+0.15125312880281172,
+0.2611140577008746
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|0.6B|8",
+"value": [
+0.2048611111111111,
+0.1513524947073248,
+0.2604746362545805
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|0.6B|16",
+"value": [
+0.1875,
+0.13507317635221072,
+0.242994312440852
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|1.7B|1",
+"value": [
+0.09027777777777778,
+0.05736137690950557,
+0.12602634843396768
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|1.7B|2",
+"value": [
+0.16666666666666666,
+0.1247113235732786,
+0.2101432085700025
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|1.7B|4",
+"value": [
+0.2326388888888889,
+0.17949963412581446,
+0.2878632174231886
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|1.7B|8",
+"value": [
+0.22916666666666666,
+0.17045351612538812,
+0.28976390438943606
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|1.7B|16",
+"value": [
+0.2569444444444444,
+0.20546070954174503,
+0.30956646976042124
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|4B|1",
+"value": [
+0.059027777777777776,
+0.03377327388921038,
+0.08665346508518805
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|4B|2",
+"value": [
+0.1875,
+0.14019534736474276,
+0.23578494707163145
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|4B|4",
+"value": [
+0.23958333333333334,
+0.18788052201011538,
+0.29225217042002505
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|several-day|4B|8",
+"value": [
+0.28125,
+0.22160311768011293,
+0.3420417089606474
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|both|rule of four",
+"value": [
+0.38640993706764026,
+0.3394437904674529,
+0.43371111596157286
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|both|more notes (always 0.6B)",
+"value": [
+0.32678296209112645,
+0.2820959827126974,
+0.37286420108487134
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|both|largest model that can answer",
+"value": [
+0.36060927224784356,
+0.3150009570647353,
+0.4060243447757046
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|both|always 1.7B",
+"value": [
+0.37439565985566664,
+0.327092196293143,
+0.42173680271940744
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|both|always 1.7B, at most four notes",
+"value": [
+0.36283661072679135,
+0.3131783881580097,
+0.4119835012935512
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|both|rule with two notes",
+"value": [
+0.3753707871615851,
+0.32924655414379367,
+0.42086054374196574
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|both|rule with eight notes",
+"value": [
+0.37977332473951664,
+0.33509545695837356,
+0.423793257992024
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|both|measured at home",
+"value": [
+0.38089986468741993,
+0.33365154212716613,
+0.42815173080072383
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / level|both|chosen by the two curves",
+"value": [
+0.38589085318985406,
+0.33868119556167975,
+0.4332834281193018
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|both|more notes (always 0.6B)",
+"value": [
+0.0596269749765138,
+0.022813673945050413,
+0.09670333436755386
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|both|largest model that can answer",
+"value": [
+0.025800664819796742,
+0.010143350279722362,
+0.0413692713658353
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|both|always 1.7B",
+"value": [
+0.012014277211973696,
+-0.010602609782087546,
+0.03304459344038937
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|both|always 1.7B, at most four notes",
+"value": [
+0.023573326340848924,
+0.002007195571717014,
+0.04617494820895541
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|both|rule with two notes",
+"value": [
+0.011039149906055173,
+-0.00026248491441913796,
+0.022349791331957688
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|both|rule with eight notes",
+"value": [
+0.0066366123281236655,
+-0.007364664313778047,
+0.019776009012412887
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|both|measured at home",
+"value": [
+0.005510072380220344,
+-0.003435708484680923,
+0.014287755073579237
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / rule ahead of|both|chosen by the two curves",
+"value": [
+0.0005190838777863187,
+-0.007560574341147903,
+0.008325333929787234
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|both|1",
+"value": [
+0.3889315910837817,
+0.345212920632068,
+0.4308121702557641
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|both|2",
+"value": [
+0.5323394397472031,
+0.4836966821670524,
+0.5791167341083605
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|both|4",
+"value": [
+0.6450689640447519,
+0.5996699814065674,
+0.6885540287791126
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|both|8",
+"value": [
+0.7181244128448203,
+0.6754930907143532,
+0.7601736716656657
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / everything needed among the first (days)|both|16",
+"value": [
+0.7624258049363737,
+0.724274245255162,
+0.8016980669198014
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|0.6B|2",
+"value": [
+0.241627700913827,
+0.19083692241312772,
+0.2933513299637119
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|0.6B|4",
+"value": [
+0.3187905670851482,
+0.267491123904962,
+0.36937231802998194
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|0.6B|8",
+"value": [
+0.33293353403364934,
+0.28255814813368674,
+0.3855024057143104
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|0.6B|16",
+"value": [
+0.3395368946963874,
+0.28465726114088485,
+0.3964711195441828
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|1.7B|1",
+"value": [
+0.2372074899649842,
+0.19205921698824147,
+0.2834892727132795
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|1.7B|2",
+"value": [
+0.30220343325646937,
+0.25283298834461665,
+0.3512614781808486
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|1.7B|4",
+"value": [
+0.38389006319924845,
+0.3295013430715157,
+0.43734630922484385
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|1.7B|8",
+"value": [
+0.3894536254163464,
+0.33484973316475736,
+0.44395279725510467
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|1.7B|16",
+"value": [
+0.4156599624220685,
+0.35921418258263355,
+0.472743497556367
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|4B|1",
+"value": [
+0.2165647151763601,
+0.17043428149425943,
+0.2638248589092319
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|4B|2",
+"value": [
+0.31832244427363565,
+0.2687250622003126,
+0.36684865499180475
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|4B|4",
+"value": [
+0.40104887266205486,
+0.3454209928622485,
+0.4568706644356597
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / plan|both|4B|8",
+"value": [
+0.46157282859338966,
+0.4045810810032059,
+0.5179164048264004
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H1",
+"value": "open",
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H2 difference of the steps",
+"value": [
+-0.01597222222222222,
+-0.062429432073713535,
+0.031058869202306424
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H2 step / one-day",
+"value": [
+0.028125,
+-0.011447931894727034,
+0.06624153603792103
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H2 step / several-day",
+"value": [
+0.012152777777777778,
+-0.01349010669206952,
+0.03713676911533738
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H2",
+"value": "no claim (the development questions did not show it)",
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H3 mean error in points / forecast",
+"value": 5.688218834143635,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H3 mean error in points / size only",
+"value": 8.350915674528881,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H3 mean error in points / notes only",
+"value": 9.263134911720533,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H3 mean error in points / product without the floor",
+"value": 5.185399015600263,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / H3",
+"value": "open",
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / right when every day is there|one-day|0.6B",
+"value": [
+0.49242424242424243,
+0.4050699292642072,
+0.5804269357008329
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / right when every day is there|one-day|1.7B",
+"value": [
+0.6060606060606061,
+0.5239168594088319,
+0.685295118619833
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / right when every day is there|one-day|4B",
+"value": [
+0.6742424242424242,
+0.5827715532771627,
+0.7573274629649747
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / right when every day is there|several-day|0.6B",
+"value": [
+0.3263157894736842,
+0.24451244632790395,
+0.4074138541662762
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / right when every day is there|several-day|1.7B",
+"value": [
+0.38596491228070173,
+0.29698490402605454,
+0.4759911175362601
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / right when every day is there|several-day|4B",
+"value": [
+0.45614035087719296,
+0.3650013474911335,
+0.5456147933012645
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine a third as fast|rule ahead of|one-day|more notes (always 0.6B)",
+"value": [
+0.03175,
+0.0038046001783676037,
+0.05897267183446951
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine a third as fast|rule ahead of|one-day|largest model that can answer",
+"value": [
+0.026343750000000006,
+0.0023688994009484488,
+0.049656169737567854
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine a third as fast|rule ahead of|one-day|always 1.7B",
+"value": [
+0.012234374999999997,
+-0.007358917102460413,
+0.0310026844564687
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine a third as fast|rule ahead of|one-day|measured at home",
+"value": [
+0.006562499999999999,
+-0.006149719309760392,
+0.019316652695723996
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine a third as fast|rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.0064409722222222255,
+-0.011802700209596225,
+0.02485578174503993
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine a third as fast|rule ahead of|several-day|largest model that can answer",
+"value": [
+0.031154513888888888,
+0.017423631987584082,
+0.04462710392123975
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine a third as fast|rule ahead of|several-day|always 1.7B",
+"value": [
+0.016961805555555556,
+0.006801250991781024,
+0.027423402987587712
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine a third as fast|rule ahead of|several-day|measured at home",
+"value": [
+0.004166666666666666,
+-0.0035927581637954153,
+0.011785126787886908
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine three times as fast|rule ahead of|one-day|more notes (always 0.6B)",
+"value": [
+0.11659375000000001,
+0.029916041208778513,
+0.19915040917573534
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine three times as fast|rule ahead of|one-day|largest model that can answer",
+"value": [
+0.005546874999999999,
+-0.008483970217631889,
+0.018187794535683758
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine three times as fast|rule ahead of|one-day|always 1.7B",
+"value": [
+0.031406250000000004,
+-0.023229335795754327,
+0.08154071013842264
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine three times as fast|rule ahead of|one-day|measured at home",
+"value": [
+-6.250000000000006e-05,
+-0.011577720366620182,
+0.010676725855606509
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine three times as fast|rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.07517361111111111,
+0.02576336693507228,
+0.12381203091178647
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine three times as fast|rule ahead of|several-day|largest model that can answer",
+"value": [
+0.011484374999999998,
+0.0030482490662700965,
+0.020117445962371187
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine three times as fast|rule ahead of|several-day|always 1.7B",
+"value": [
+0.023524305555555555,
+-0.015990342730139315,
+0.06158365145720972
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / machine three times as fast|rule ahead of|several-day|measured at home",
+"value": [
+0.0021006944444444445,
+-0.005878773162691383,
+0.010949754780775561
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 0.6B times 0.85|rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.03813368055555555,
+-0.0008707344932450331,
+0.07543879140314663
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 0.6B times 0.85|rule ahead of|several-day|largest model that can answer",
+"value": [
+0.03342013888888889,
+0.018421913288730947,
+0.04831121001995996
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 0.6B times 0.85|rule ahead of|several-day|always 1.7B",
+"value": [
+0.020972222222222222,
+-0.000274190667801006,
+0.04246302518968585
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 0.6B times 1.15|rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.03676215277777777,
+0.0004413619458151913,
+0.07221857763884948
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 0.6B times 1.15|rule ahead of|several-day|largest model that can answer",
+"value": [
+0.028845486111111113,
+0.015406788349251079,
+0.04233688724766739
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 0.6B times 1.15|rule ahead of|several-day|always 1.7B",
+"value": [
+0.015868055555555552,
+-0.005220053381726469,
+0.037156739739002784
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 1.7B times 0.85|rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.03855902777777778,
+-0.0005766794741394812,
+0.07689736018706692
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 1.7B times 0.85|rule ahead of|several-day|largest model that can answer",
+"value": [
+0.02611111111111111,
+0.013413653325992566,
+0.038958738361689636
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 1.7B times 0.85|rule ahead of|several-day|always 1.7B",
+"value": [
+0.011710069444444445,
+-0.009429712937520872,
+0.03256657960021288
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 1.7B times 1.15|rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.03560763888888888,
+-0.00016779442694152963,
+0.07003485789197836
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 1.7B times 1.15|rule ahead of|several-day|largest model that can answer",
+"value": [
+0.036076388888888894,
+0.020971783323222887,
+0.051221627388334995
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 1.7B times 1.15|rule ahead of|several-day|always 1.7B",
+"value": [
+0.027560763888888888,
+0.005902406577049289,
+0.05000343484951736
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 4B times 0.85|rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.040364583333333336,
+0.0033721276118662408,
+0.0761733257894828
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 4B times 0.85|rule ahead of|several-day|largest model that can answer",
+"value": [
+0.030920138888888893,
+0.017190564252858163,
+0.04445627284684532
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 4B times 0.85|rule ahead of|several-day|always 1.7B",
+"value": [
+0.022057291666666666,
+-0.0014416115448739157,
+0.046013215390335566
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 4B times 1.15|rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.033515625,
+-0.004000148793933032,
+0.07018829833254396
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 4B times 1.15|rule ahead of|several-day|largest model that can answer",
+"value": [
+0.03068576388888889,
+0.016196647517513117,
+0.04492749650659082
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / seconds of 4B times 1.15|rule ahead of|several-day|always 1.7B",
+"value": [
+0.015208333333333332,
+-0.0045974587431218805,
+0.03513848146135661
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / verdicts used",
+"value": 2060,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / answers cut at the limit",
+"value": 14,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 0.6B|2",
+"value": 0.41517857142857145,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 0.6B|4",
+"value": 0.34375,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 0.6B|8",
+"value": 0.3125,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 0.6B|16",
+"value": 0.30580357142857145,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 1.7B|1",
+"value": 0.38169642857142855,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 1.7B|2",
+"value": 0.27901785714285715,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 1.7B|4",
+"value": 0.22544642857142858,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 1.7B|8",
+"value": 0.21651785714285715,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 1.7B|16",
+"value": 0.23214285714285715,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 4B|1",
+"value": 0.5892857142857143,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 4B|2",
+"value": 0.4419642857142857,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 4B|4",
+"value": 0.36830357142857145,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed / refusals / 4B|8",
+"value": 0.32589285714285715,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|one-day|rule of four",
+"value": [
+0.50121875,
+0.4293873572000645,
+0.5714259946384179
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|one-day|more notes (always 0.6B)",
+"value": [
+0.44303124999999993,
+0.3658976730306942,
+0.522683980229933
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|one-day|largest model that can answer",
+"value": [
+0.47218749999999987,
+0.4004349686114309,
+0.5422110288938418
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|one-day|always 1.7B",
+"value": [
+0.5116875000000001,
+0.4414777307772546,
+0.5814263394452325
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|one-day|always 1.7B, at most four notes",
+"value": [
+0.485953125,
+0.40494947603546744,
+0.5628899711996564
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|one-day|rule with two notes",
+"value": [
+0.48782812500000006,
+0.4149713729676242,
+0.5592865562953822
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|one-day|rule with eight notes",
+"value": [
+0.5022031250000001,
+0.435266672512474,
+0.5681006369750293
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|one-day|measured at home",
+"value": [
+0.49615624999999997,
+0.4286403898862712,
+0.564410491272687
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|one-day|chosen by the two curves",
+"value": [
+0.5039843750000002,
+0.4311765777199089,
+0.5744878212162722
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|one-day|more notes (always 0.6B)",
+"value": [
+0.05818749999999999,
+-0.006053310928758951,
+0.11766003682808132
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|one-day|largest model that can answer",
+"value": [
+0.02903125,
+0.0008982976196572831,
+0.05531425438677977
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|one-day|always 1.7B",
+"value": [
+-0.010468750000000002,
+-0.04573692715601613,
+0.02194616454032414
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|one-day|always 1.7B, at most four notes",
+"value": [
+0.015265625,
+-0.01703765790496173,
+0.048655604043547865
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|one-day|rule with two notes",
+"value": [
+0.013390625000000003,
+-0.005811709202785391,
+0.0318838287960559
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|one-day|rule with eight notes",
+"value": [
+-0.000984375000000002,
+-0.027372980087879785,
+0.023090469145956638
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|one-day|measured at home",
+"value": [
+0.005062500000000002,
+-0.019346687835871727,
+0.028255217474750835
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|one-day|chosen by the two curves",
+"value": [
+-0.0027656249999999973,
+-0.016402795030376074,
+0.00974230526493763
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|several-day|rule of four",
+"value": [
+0.26315104166666664,
+0.21601945763784253,
+0.309266177977227
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|several-day|more notes (always 0.6B)",
+"value": [
+0.2303559027777778,
+0.17866428324754,
+0.2820603722394127
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|several-day|largest model that can answer",
+"value": [
+0.22645833333333332,
+0.1836221658370345,
+0.26912854946382825
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|several-day|always 1.7B",
+"value": [
+0.2601996527777778,
+0.2149559596669309,
+0.3052584716693113
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|several-day|always 1.7B, at most four notes",
+"value": [
+0.238828125,
+0.18961038084195542,
+0.28744284777336004
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|several-day|rule with two notes",
+"value": [
+0.2469097222222222,
+0.2012122453374341,
+0.29221520681524205
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|several-day|rule with eight notes",
+"value": [
+0.26613715277777783,
+0.21866038273384375,
+0.3132198675833622
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|several-day|measured at home",
+"value": [
+0.26453125,
+0.21743954095228046,
+0.31051456815444056
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|several-day|chosen by the two curves",
+"value": [
+0.25921875,
+0.2130006305006915,
+0.3054951807105405
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|several-day|more notes (always 0.6B)",
+"value": [
+0.03279513888888889,
+-7.389003034997954e-05,
+0.06469246530516709
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|several-day|largest model that can answer",
+"value": [
+0.03669270833333334,
+0.022621864862050027,
+0.05066028874997526
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|several-day|always 1.7B",
+"value": [
+0.0029513888888888875,
+-0.017834772364465908,
+0.023042562761296567
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|several-day|always 1.7B, at most four notes",
+"value": [
+0.02432291666666667,
+0.0011010045968240546,
+0.045582015731719425
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|several-day|rule with two notes",
+"value": [
+0.016241319444444444,
+0.006395190581443092,
+0.02658621730234021
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|several-day|rule with eight notes",
+"value": [
+-0.0029861111111111104,
+-0.016041579191868414,
+0.009918161513460935
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|several-day|measured at home",
+"value": [
+-0.0013802083333333342,
+-0.015095043688631349,
+0.012168313716018665
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|several-day|chosen by the two curves",
+"value": [
+0.003932291666666666,
+-0.0020798802054294843,
+0.009974226290295785
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|both|rule of four",
+"value": [
+0.39783039088521654,
+0.349324006232024,
+0.4456513720426097
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|both|more notes (always 0.6B)",
+"value": [
+0.3506703190387736,
+0.3028080860063956,
+0.40017070593583
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|both|largest model that can answer",
+"value": [
+0.3654719126313092,
+0.3183437432854892,
+0.4119091928521466
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|both|always 1.7B",
+"value": [
+0.4024710252263217,
+0.35510747333939285,
+0.4498319484570967
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|both|always 1.7B, at most four notes",
+"value": [
+0.3786313532859339,
+0.3262480934722815,
+0.42965007992141
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|both|rule with two notes",
+"value": [
+0.3832017625330943,
+0.3351748588389242,
+0.4304571049183748
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|both|rule with eight notes",
+"value": [
+0.39968408248996506,
+0.3540932283109579,
+0.44485230340396786
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|both|measured at home",
+"value": [
+0.39556583877786317,
+0.3486954058709363,
+0.4422710732666167
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / level|both|chosen by the two curves",
+"value": [
+0.39768723578016923,
+0.34899675205674674,
+0.44580281802301785
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|both|more notes (always 0.6B)",
+"value": [
+0.04716007184644291,
+0.010679227772811738,
+0.08292544777422577
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|both|largest model that can answer",
+"value": [
+0.03235847825390725,
+0.01639277490091373,
+0.04802956535135632
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|both|always 1.7B",
+"value": [
+-0.004640634341105135,
+-0.026243598203132604,
+0.015113689704417788
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|both|always 1.7B, at most four notes",
+"value": [
+0.019199037599282605,
+-0.0013991104573926189,
+0.04075395253524826
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|both|rule with two notes",
+"value": [
+0.014628628352122301,
+0.0033214699445573113,
+0.026075690642391517
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|both|rule with eight notes",
+"value": [
+-0.001853691604748485,
+-0.01658723030411715,
+0.012051702480588747
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|both|measured at home",
+"value": [
+0.002264552107353319,
+-0.012180676522591402,
+0.016033591222790557
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / rule ahead of|both|chosen by the two curves",
+"value": [
+0.00014315510504740096,
+-0.007737724876704257,
+0.0076144154865786596
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H1",
+"value": "open",
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H2 difference of the steps",
+"value": [
+-0.003125,
+-0.04402041365600059,
+0.04041639108411961
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H2 step / one-day",
+"value": [
+0.003125,
+-0.03216007653657753,
+0.03927480962935253
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H2 step / several-day",
+"value": [
+0.0,
+-0.024273142909791778,
+0.023920373254903027
+],
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H2",
+"value": "no claim (the development questions did not show it)",
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H3 mean error in points / forecast",
+"value": 5.30494734270431,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H3 mean error in points / size only",
+"value": 8.088690847242965,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H3 mean error in points / notes only",
+"value": 8.460971296239876,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H3 mean error in points / product without the floor",
+"value": 5.391466858541275,
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "closed, scored by the rule alone / H3",
+"value": "holds",
+"file": "results/rows/test_*.csv"
+},
+{
+"key": "readers / judged",
+"value": 2060,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "readers / readers_agree",
+"value": 0.998,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "readers / kappa",
+"value": 0.994,
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "readers / called_wrong_but_right",
+"value": [
+78,
+1341
+],
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "readers / called_right_but_wrong",
+"value": [
+150,
+719
+],
+"file": "stored only: it needs a text, a model or somebody else's file"
+},
+{
+"key": "closed ranks / one-day / questions",
+"value": 407,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / one-day / everything needed among the first 1 (days)",
+"value": 0.687961,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / one-day / everything needed among the first 2 (days)",
+"value": 0.771499,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / one-day / everything needed among the first 4 (days)",
+"value": 0.832924,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / one-day / everything needed among the first 8 (days)",
+"value": 0.874693,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / one-day / everything needed among the first 16 (days)",
+"value": 0.894349,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / several-day / questions",
+"value": 430,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / several-day / everything needed among the first 1 (days)",
+"value": 0.0,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / several-day / everything needed among the first 2 (days)",
+"value": 0.248837,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / several-day / everything needed among the first 4 (days)",
+"value": 0.439535,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / several-day / everything needed among the first 8 (days)",
+"value": 0.551163,
+"file": "results/rows/test_ranks.csv"
+},
+{
+"key": "closed ranks / several-day / everything needed among the first 16 (days)",
+"value": 0.625581,
+"file": "results/rows/test_ranks.csv"
+}
+]

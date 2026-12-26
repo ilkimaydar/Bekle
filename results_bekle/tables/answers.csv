@@ -1,0 +1,9 @@
+kind,way,right,refused,wrong,none
+several-day,the rule,23.352,30.886,44.732,1.03
+several-day,the largest file that has time for one note,20.262,37.936,40.772,1.03
+several-day,always the 0.6B file,19.699,31.503,47.511,1.286
+several-day,always the 1.7B file,21.53,24.4,52.51,1.56
+one-day,the rule,50.378,25.555,23.752,0.316
+one-day,the largest file that has time for one note,48.189,29.142,22.353,0.316
+one-day,always the 0.6B file,42.642,29.727,26.728,0.903
+one-day,always the 1.7B file,49.653,20.183,29.314,0.85

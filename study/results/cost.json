@@ -1,0 +1,1863 @@
+{
+ "questions": 448,
+ "stretch of the intervals": 1.0716143092026593,
+ "share|several|rule|correct": [
+  23.351562,
+  18.700018,
+  27.999854
+ ],
+ "share|several|rule|refused": [
+  30.886285,
+  25.96927,
+  35.993648
+ ],
+ "share|several|rule|wrong": [
+  44.731771,
+  39.413237,
+  50.015615
+ ],
+ "share|several|rule|no time": [
+  1.030382,
+  0.294099,
+  1.895642
+ ],
+ "below zero|several|rule": 0.5220352797345288,
+ "share|several|size|correct": [
+  20.262153,
+  16.182968,
+  24.365176
+ ],
+ "share|several|size|refused": [
+  37.935764,
+  32.857953,
+  43.262697
+ ],
+ "share|several|size|wrong": [
+  40.771701,
+  35.946183,
+  45.57548
+ ],
+ "share|several|size|no time": [
+  1.030382,
+  0.294099,
+  1.895642
+ ],
+ "below zero|several|size": 0.4969660840128596,
+ "share|several|size two|correct": [
+  22.287326,
+  17.925155,
+  26.636234
+ ],
+ "share|several|size two|refused": [
+  34.217014,
+  29.092299,
+  39.631133
+ ],
+ "share|several|size two|wrong": [
+  42.465278,
+  37.337685,
+  47.581412
+ ],
+ "share|several|size two|no time": [
+  1.030382,
+  0.294099,
+  1.895642
+ ],
+ "below zero|several|size two": 0.5248364677023714,
+ "share|several|size three|correct": [
+  23.404948,
+  18.797735,
+  27.976582
+ ],
+ "share|several|size three|refused": [
+  31.740017,
+  26.777521,
+  36.919773
+ ],
+ "share|several|size three|wrong": [
+  43.824653,
+  38.582176,
+  49.107736
+ ],
+ "share|several|size three|no time": [
+  1.030382,
+  0.294099,
+  1.895642
+ ],
+ "below zero|several|size three": 0.5340589470348215,
+ "share|several|size three, as two|correct": [
+  22.895833,
+  18.417321,
+  27.363622
+ ],
+ "share|several|size three, as two|refused": [
+  32.476562,
+  27.556113,
+  37.660297
+ ],
+ "share|several|size three, as two|wrong": [
+  43.597222,
+  38.462058,
+  48.809045
+ ],
+ "share|several|size three, as two|no time": [
+  1.030382,
+  0.294099,
+  1.895642
+ ],
+ "below zero|several|size three, as two": 0.5251672507167888,
+ "share|several|size three, as four|correct": [
+  23.914062,
+  19.212563,
+  28.615761
+ ],
+ "share|several|size three, as four|refused": [
+  31.003472,
+  25.980766,
+  36.192072
+ ],
+ "share|several|size three, as four|wrong": [
+  44.052083,
+  38.691359,
+  49.434264
+ ],
+ "share|several|size three, as four|no time": [
+  1.030382,
+  0.294099,
+  1.895642
+ ],
+ "below zero|several|size three, as four": 0.5428588318751477,
+ "share|several|notes|correct": [
+  19.698785,
+  14.904862,
+  24.725183
+ ],
+ "share|several|notes|refused": [
+  31.503472,
+  26.306344,
+  36.861749
+ ],
+ "share|several|notes|wrong": [
+  47.511285,
+  41.69386,
+  53.4184
+ ],
+ "share|several|notes|no time": [
+  1.286458,
+  0.498584,
+  2.223272
+ ],
+ "below zero|several|notes": 0.4146127564723293,
+ "share|several|middle|correct": [
+  21.529514,
+  17.328218,
+  25.780725
+ ],
+ "share|several|middle|refused": [
+  24.400174,
+  19.979618,
+  29.077698
+ ],
+ "share|several|middle|wrong": [
+  52.510417,
+  47.363713,
+  57.642658
+ ],
+ "share|several|middle|no time": [
+  1.559896,
+  0.59164,
+  2.675472
+ ],
+ "below zero|several|middle": 0.41000462871123455,
+ "share|several|size eight|correct": [
+  22.499132,
+  17.995709,
+  27.017456
+ ],
+ "share|several|size eight|refused": [
+  29.315104,
+  24.76301,
+  34.168664
+ ],
+ "share|several|size eight|wrong": [
+  47.155382,
+  41.928961,
+  52.464821
+ ],
+ "share|several|size eight|no time": [
+  1.030382,
+  0.294099,
+  1.895642
+ ],
+ "below zero|several|size eight": 0.4771275518656922,
+ "several|size": {
+  "lead at 0": [
+   3.08941,
+   1.655978,
+   4.519412
+  ],
+  "lead at 0.25": [
+   2.099392,
+   0.330145,
+   3.858385
+  ],
+  "lead at 0.5": [
+   1.109375,
+   -1.032706,
+   3.253171
+  ],
+  "lead at 1": [
+   -0.87066,
+   -3.845467,
+   2.148317
+  ],
+  "more wrong than the rule": [
+   -3.9600694444444438,
+   -5.869069,
+   -2.064865
+  ],
+  "lead is gone at": 0.7801402893467779,
+  "low end crosses zero at": 0.3115,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|several|size": {
+  "lead at 0": [
+   3.08941,
+   1.655978,
+   4.519412
+  ],
+  "lead at 0.25": [
+   2.205295,
+   0.437481,
+   3.959134
+  ],
+  "lead at 0.5": [
+   1.321181,
+   -0.831362,
+   3.466257
+  ],
+  "lead at 1": [
+   -0.447049,
+   -3.4401,
+   2.576205
+  ],
+  "more wrong than the rule": [
+   -3.536458333333333,
+   -5.49514,
+   -1.62825
+  ],
+  "lead is gone at": 0.8735886107020129,
+  "low end crosses zero at": 0.3355,
+  "high end crosses zero at": null
+ },
+ "several|size two": {
+  "lead at 0": [
+   1.064236,
+   0.050165,
+   2.082771
+  ],
+  "lead at 0.25": [
+   0.497613,
+   -0.749059,
+   1.705972
+  ],
+  "lead at 0.5": [
+   -0.06901,
+   -1.559069,
+   1.375466
+  ],
+  "lead at 1": [
+   -1.202257,
+   -3.251218,
+   0.798317
+  ],
+  "more wrong than the rule": [
+   -2.266493055555556,
+   -3.606706,
+   -0.995755
+  ],
+  "lead is gone at": 0.46955189582535434,
+  "low end crosses zero at": 0.018000000000000002,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|several|size two": {
+  "lead at 0": [
+   1.064236,
+   0.050165,
+   2.082771
+  ],
+  "lead at 0.25": [
+   0.57487,
+   -0.663231,
+   1.783872
+  ],
+  "lead at 0.5": [
+   0.085503,
+   -1.401256,
+   1.527565
+  ],
+  "lead at 1": [
+   -0.893229,
+   -2.96225,
+   1.111065
+  ],
+  "more wrong than the rule": [
+   -1.9574652777777777,
+   -3.315271,
+   -0.662632
+  ],
+  "lead is gone at": 0.5436807095343682,
+  "low end crosses zero at": 0.0195,
+  "high end crosses zero at": null
+ },
+ "several|size three": {
+  "lead at 0": [
+   -0.053385,
+   -0.427297,
+   0.317748
+  ],
+  "lead at 0.25": [
+   -0.280165,
+   -0.726685,
+   0.164565
+  ],
+  "lead at 0.5": [
+   -0.506944,
+   -1.041598,
+   0.025232
+  ],
+  "lead at 1": [
+   -0.960503,
+   -1.695136,
+   -0.237668
+  ],
+  "more wrong than the rule": [
+   -0.9071180555555556,
+   -1.370168,
+   -0.463122
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": 0.5445
+ },
+ "late refusals counted as refused|several|size three": {
+  "lead at 0": [
+   -0.053385,
+   -0.427297,
+   0.317748
+  ],
+  "lead at 0.25": [
+   -0.244358,
+   -0.694723,
+   0.205159
+  ],
+  "lead at 0.5": [
+   -0.43533,
+   -0.97282,
+   0.100759
+  ],
+  "lead at 1": [
+   -0.817274,
+   -1.555034,
+   -0.085927
+  ],
+  "more wrong than the rule": [
+   -0.763888888888889,
+   -1.226716,
+   -0.30936
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": 0.769
+ },
+ "several|size three, as two": {
+  "lead at 0": [
+   0.455729,
+   -0.022845,
+   0.925945
+  ],
+  "lead at 0.25": [
+   0.172092,
+   -0.411474,
+   0.736664
+  ],
+  "lead at 0.5": [
+   -0.111545,
+   -0.828985,
+   0.574063
+  ],
+  "lead at 1": [
+   -0.678819,
+   -1.67996,
+   0.26345
+  ],
+  "more wrong than the rule": [
+   -1.1345486111111112,
+   -1.784642,
+   -0.512478
+  ],
+  "lead is gone at": 0.4016832440703903,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|several|size three, as two": {
+  "lead at 0": [
+   0.455729,
+   -0.022845,
+   0.925945
+  ],
+  "lead at 0.25": [
+   0.204644,
+   -0.378454,
+   0.768411
+  ],
+  "lead at 0.5": [
+   -0.046441,
+   -0.753835,
+   0.637174
+  ],
+  "lead at 1": [
+   -0.548611,
+   -1.554569,
+   0.396831
+  ],
+  "more wrong than the rule": [
+   -1.0043402777777777,
+   -1.664572,
+   -0.379971
+  ],
+  "lead is gone at": 0.45375972342264487,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "several|size three, as four": {
+  "lead at 0": [
+   -0.5625,
+   -0.986839,
+   -0.129415
+  ],
+  "lead at 0.25": [
+   -0.732422,
+   -1.22665,
+   -0.237683
+  ],
+  "lead at 0.5": [
+   -0.902344,
+   -1.484321,
+   -0.320123
+  ],
+  "lead at 1": [
+   -1.242188,
+   -2.022103,
+   -0.464154
+  ],
+  "more wrong than the rule": [
+   -0.6796875,
+   -1.158374,
+   -0.206217
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|several|size three, as four": {
+  "lead at 0": [
+   -0.5625,
+   -0.986839,
+   -0.129415
+  ],
+  "lead at 0.25": [
+   -0.693359,
+   -1.187568,
+   -0.187023
+  ],
+  "lead at 0.5": [
+   -0.824219,
+   -1.409219,
+   -0.232023
+  ],
+  "lead at 1": [
+   -1.085938,
+   -1.866525,
+   -0.292098
+  ],
+  "more wrong than the rule": [
+   -0.5234375000000003,
+   -0.995578,
+   -0.053977
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "several|notes": {
+  "lead at 0": [
+   3.652778,
+   -0.080082,
+   7.273897
+  ],
+  "lead at 0.25": [
+   4.347656,
+   -0.03387,
+   8.535129
+  ],
+  "lead at 0.5": [
+   5.042535,
+   -0.167732,
+   9.987047
+  ],
+  "lead at 1": [
+   6.432292,
+   -0.663793,
+   13.162686
+  ],
+  "more wrong than the rule": [
+   2.779513888888889,
+   -1.622017,
+   7.082138
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|several|notes": {
+  "lead at 0": [
+   3.652778,
+   -0.080082,
+   7.273897
+  ],
+  "lead at 0.25": [
+   3.948134,
+   -0.399726,
+   8.12954
+  ],
+  "lead at 0.5": [
+   4.24349,
+   -0.891352,
+   9.104008
+  ],
+  "lead at 1": [
+   4.834201,
+   -2.084136,
+   11.385382
+  ],
+  "more wrong than the rule": [
+   1.1814236111111107,
+   -2.957185,
+   5.12254
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "several|middle": {
+  "lead at 0": [
+   1.822049,
+   -0.318449,
+   4.018788
+  ],
+  "lead at 0.25": [
+   3.76671,
+   1.31676,
+   6.279398
+  ],
+  "lead at 0.5": [
+   5.711372,
+   2.881878,
+   8.630207
+  ],
+  "lead at 1": [
+   9.600694,
+   5.870155,
+   13.485657
+  ],
+  "more wrong than the rule": [
+   7.778645833333334,
+   5.489031,
+   10.164143
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": 0.0485,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|several|middle": {
+  "lead at 0": [
+   1.822049,
+   -0.318449,
+   4.018788
+  ],
+  "lead at 0.25": [
+   3.929905,
+   1.476597,
+   6.4488
+  ],
+  "lead at 0.5": [
+   6.03776,
+   3.198939,
+   8.977065
+  ],
+  "lead at 1": [
+   10.253472,
+   6.500826,
+   14.134365
+  ],
+  "more wrong than the rule": [
+   8.43142361111111,
+   6.188175,
+   10.822871
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": 0.0445,
+  "high end crosses zero at": null
+ },
+ "without the stretch|several|notes": [
+  3.652778,
+  0.169379,
+  7.031903
+ ],
+ "without the stretch|several|middle": [
+  1.822049,
+  -0.175403,
+  3.871984
+ ],
+ "share|one|rule|correct": [
+  50.378125,
+  43.124197,
+  57.531464
+ ],
+ "share|one|rule|refused": [
+  25.554688,
+  20.454741,
+  30.993121
+ ],
+ "share|one|rule|wrong": [
+  23.751562,
+  17.876101,
+  29.648926
+ ],
+ "share|one|rule|no time": [
+  0.315625,
+  -0.01569,
+  0.910253
+ ],
+ "below zero|one|rule": 2.1210446681139397,
+ "share|one|size|correct": [
+  48.189062,
+  40.830868,
+  55.214381
+ ],
+ "share|one|size|refused": [
+  29.142187,
+  23.825487,
+  34.796081
+ ],
+ "share|one|size|wrong": [
+  22.353125,
+  17.179545,
+  27.625637
+ ],
+ "share|one|size|no time": [
+  0.315625,
+  -0.01569,
+  0.910253
+ ],
+ "below zero|one|size": 2.1558087515727666,
+ "share|one|size two|correct": [
+  49.24375,
+  41.958849,
+  56.25818
+ ],
+ "share|one|size two|refused": [
+  26.417188,
+  21.241794,
+  31.906558
+ ],
+ "share|one|size two|wrong": [
+  24.023438,
+  18.427485,
+  29.576868
+ ],
+ "share|one|size two|no time": [
+  0.315625,
+  -0.01569,
+  0.910253
+ ],
+ "below zero|one|size two": 2.049821138211382,
+ "share|one|size three|correct": [
+  50.472656,
+  43.091333,
+  57.611528
+ ],
+ "share|one|size three|refused": [
+  25.68125,
+  20.540033,
+  31.224149
+ ],
+ "share|one|size three|wrong": [
+  23.530469,
+  17.726361,
+  29.303308
+ ],
+ "share|one|size three|no time": [
+  0.315625,
+  -0.01569,
+  0.910253
+ ],
+ "below zero|one|size three": 2.144991533583452,
+ "share|one|size three, as two|correct": [
+  49.821875,
+  42.604404,
+  56.887525
+ ],
+ "share|one|size three, as two|refused": [
+  25.909375,
+  20.84251,
+  31.366307
+ ],
+ "share|one|size three, as two|wrong": [
+  23.953125,
+  18.187854,
+  29.663162
+ ],
+ "share|one|size three, as two|no time": [
+  0.315625,
+  -0.01569,
+  0.910253
+ ],
+ "below zero|one|size three, as two": 2.079973907371167,
+ "share|one|size three, as four|correct": [
+  51.123438,
+  43.594982,
+  58.390426
+ ],
+ "share|one|size three, as four|refused": [
+  25.453125,
+  20.183796,
+  31.134638
+ ],
+ "share|one|size three, as four|wrong": [
+  23.107812,
+  17.231231,
+  29.011201
+ ],
+ "share|one|size three, as four|no time": [
+  0.315625,
+  -0.01569,
+  0.910253
+ ],
+ "below zero|one|size three, as four": 2.2123875853675035,
+ "share|one|notes|correct": [
+  42.642187,
+  35.227592,
+  50.282836
+ ],
+ "share|one|notes|refused": [
+  29.726562,
+  22.922643,
+  37.341794
+ ],
+ "share|one|notes|wrong": [
+  26.728125,
+  19.925705,
+  33.535994
+ ],
+ "share|one|notes|no time": [
+  0.903125,
+  0.243011,
+  1.698249
+ ],
+ "below zero|one|notes": 1.5954051210101716,
+ "share|one|middle|correct": [
+  49.653125,
+  42.440036,
+  56.917008
+ ],
+ "share|one|middle|refused": [
+  20.182813,
+  15.749201,
+  24.763762
+ ],
+ "share|one|middle|wrong": [
+  29.314063,
+  23.260596,
+  35.476405
+ ],
+ "share|one|middle|no time": [
+  0.85,
+  0.197598,
+  1.938834
+ ],
+ "below zero|one|middle": 1.6938329513352166,
+ "share|one|size eight|correct": [
+  49.859375,
+  43.096021,
+  56.697993
+ ],
+ "share|one|size eight|refused": [
+  25.007813,
+  20.335507,
+  30.13297
+ ],
+ "share|one|size eight|wrong": [
+  24.817188,
+  19.041037,
+  30.579692
+ ],
+ "share|one|size eight|no time": [
+  0.315625,
+  -0.01569,
+  0.910253
+ ],
+ "below zero|one|size eight": 2.009066297298999,
+ "one|size": {
+  "lead at 0": [
+   2.189063,
+   -0.465774,
+   4.715085
+  ],
+  "lead at 0.25": [
+   1.839453,
+   -1.049523,
+   4.621856
+  ],
+  "lead at 0.5": [
+   1.489844,
+   -1.758268,
+   4.618498
+  ],
+  "lead at 1": [
+   0.790625,
+   -3.273199,
+   4.81786
+  ],
+  "more wrong than the rule": [
+   -1.3984375000000002,
+   -3.631876,
+   0.869515
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|one|size": {
+  "lead at 0": [
+   2.189063,
+   -0.465774,
+   4.715085
+  ],
+  "lead at 0.25": [
+   1.897656,
+   -1.007073,
+   4.677305
+  ],
+  "lead at 0.5": [
+   1.60625,
+   -1.641148,
+   4.737209
+  ],
+  "lead at 1": [
+   1.023438,
+   -3.036805,
+   5.083873
+  ],
+  "more wrong than the rule": [
+   -1.1656250000000004,
+   -3.432437,
+   1.15174
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "one|size two": {
+  "lead at 0": [
+   1.134375,
+   -0.723528,
+   2.892423
+  ],
+  "lead at 0.25": [
+   1.202344,
+   -0.840988,
+   3.180807
+  ],
+  "lead at 0.5": [
+   1.270313,
+   -1.000065,
+   3.498771
+  ],
+  "lead at 1": [
+   1.40625,
+   -1.44685,
+   4.209703
+  ],
+  "more wrong than the rule": [
+   0.2718750000000001,
+   -1.230363,
+   1.812287
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|one|size two": {
+  "lead at 0": [
+   1.134375,
+   -0.723528,
+   2.892423
+  ],
+  "lead at 0.25": [
+   1.219531,
+   -0.833149,
+   3.199699
+  ],
+  "lead at 0.5": [
+   1.304688,
+   -0.97531,
+   3.544106
+  ],
+  "lead at 1": [
+   1.475,
+   -1.41753,
+   4.332491
+  ],
+  "more wrong than the rule": [
+   0.34062500000000007,
+   -1.200128,
+   1.91707
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "one|size three": {
+  "lead at 0": [
+   -0.094531,
+   -0.621534,
+   0.426773
+  ],
+  "lead at 0.25": [
+   -0.149805,
+   -0.728391,
+   0.420853
+  ],
+  "lead at 0.5": [
+   -0.205078,
+   -0.847024,
+   0.434714
+  ],
+  "lead at 1": [
+   -0.315625,
+   -1.130228,
+   0.508312
+  ],
+  "more wrong than the rule": [
+   -0.2210937500000002,
+   -0.703046,
+   0.282094
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|one|size three": {
+  "lead at 0": [
+   -0.094531,
+   -0.621534,
+   0.426773
+  ],
+  "lead at 0.25": [
+   -0.142773,
+   -0.728031,
+   0.437993
+  ],
+  "lead at 0.5": [
+   -0.191016,
+   -0.848744,
+   0.464387
+  ],
+  "lead at 1": [
+   -0.2875,
+   -1.132458,
+   0.570455
+  ],
+  "more wrong than the rule": [
+   -0.1929687500000003,
+   -0.702994,
+   0.332899
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "one|size three, as two": {
+  "lead at 0": [
+   0.55625,
+   -0.290501,
+   1.353951
+  ],
+  "lead at 0.25": [
+   0.606641,
+   -0.326457,
+   1.50201
+  ],
+  "lead at 0.5": [
+   0.657031,
+   -0.382909,
+   1.674862
+  ],
+  "lead at 1": [
+   0.757812,
+   -0.55551,
+   2.041502
+  ],
+  "more wrong than the rule": [
+   0.20156250000000006,
+   -0.501712,
+   0.927446
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|one|size three, as two": {
+  "lead at 0": [
+   0.55625,
+   -0.290501,
+   1.353951
+  ],
+  "lead at 0.25": [
+   0.600391,
+   -0.347555,
+   1.510038
+  ],
+  "lead at 0.5": [
+   0.644531,
+   -0.41553,
+   1.684763
+  ],
+  "lead at 1": [
+   0.732813,
+   -0.623922,
+   2.07519
+  ],
+  "more wrong than the rule": [
+   0.17656250000000004,
+   -0.551924,
+   0.925061
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "one|size three, as four": {
+  "lead at 0": [
+   -0.745312,
+   -1.310345,
+   -0.156502
+  ],
+  "lead at 0.25": [
+   -0.90625,
+   -1.527871,
+   -0.268205
+  ],
+  "lead at 0.5": [
+   -1.067188,
+   -1.766229,
+   -0.360628
+  ],
+  "lead at 1": [
+   -1.389063,
+   -2.281908,
+   -0.486003
+  ],
+  "more wrong than the rule": [
+   -0.6437500000000002,
+   -1.186911,
+   -0.083629
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|one|size three, as four": {
+  "lead at 0": [
+   -0.745312,
+   -1.310345,
+   -0.156502
+  ],
+  "lead at 0.25": [
+   -0.885938,
+   -1.506814,
+   -0.251067
+  ],
+  "lead at 0.5": [
+   -1.026563,
+   -1.729221,
+   -0.325136
+  ],
+  "lead at 1": [
+   -1.307813,
+   -2.204137,
+   -0.396906
+  ],
+  "more wrong than the rule": [
+   -0.5625000000000002,
+   -1.10381,
+   0.002971
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "one|notes": {
+  "lead at 0": [
+   7.735938,
+   1.541112,
+   13.620954
+  ],
+  "lead at 0.25": [
+   8.480078,
+   1.625315,
+   14.89832
+  ],
+  "lead at 0.5": [
+   9.224219,
+   1.597338,
+   16.390523
+  ],
+  "lead at 1": [
+   10.7125,
+   1.07239,
+   19.752749
+  ],
+  "more wrong than the rule": [
+   2.976562500000001,
+   -2.403469,
+   8.262043
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|one|notes": {
+  "lead at 0": [
+   7.735938,
+   1.541112,
+   13.620954
+  ],
+  "lead at 0.25": [
+   8.338672,
+   1.508782,
+   14.72457
+  ],
+  "lead at 0.5": [
+   8.941406,
+   1.36788,
+   16.094325
+  ],
+  "lead at 1": [
+   10.146875,
+   0.665694,
+   19.186388
+  ],
+  "more wrong than the rule": [
+   2.4109374999999997,
+   -2.917617,
+   7.705543
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "one|middle": {
+  "lead at 0": [
+   0.725,
+   -2.864456,
+   4.030818
+  ],
+  "lead at 0.25": [
+   2.115625,
+   -1.826633,
+   5.66854
+  ],
+  "lead at 0.5": [
+   3.50625,
+   -0.844519,
+   7.484268
+  ],
+  "lead at 1": [
+   6.2875,
+   0.930395,
+   11.372645
+  ],
+  "more wrong than the rule": [
+   5.562499999999999,
+   2.743034,
+   8.405777
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": 0.734,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|one|middle": {
+  "lead at 0": [
+   0.725,
+   -2.864456,
+   4.030818
+  ],
+  "lead at 0.25": [
+   2.182031,
+   -1.776118,
+   5.746607
+  ],
+  "lead at 0.5": [
+   3.639062,
+   -0.718958,
+   7.634922
+  ],
+  "lead at 1": [
+   6.553125,
+   1.136382,
+   11.61763
+  ],
+  "more wrong than the rule": [
+   5.828124999999999,
+   3.060548,
+   8.65214
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": 0.6845,
+  "high end crosses zero at": null
+ },
+ "without the stretch|one|notes": [
+  7.735938,
+  1.955103,
+  13.227668
+ ],
+ "without the stretch|one|middle": [
+  0.725,
+  -2.624578,
+  3.809895
+ ],
+ "share|both|rule|correct": [
+  38.640994,
+  33.944379,
+  43.371112
+ ],
+ "share|both|rule|refused": [
+  27.870101,
+  24.085797,
+  31.835897
+ ],
+ "share|both|rule|wrong": [
+  32.862875,
+  28.440533,
+  37.2285
+ ],
+ "share|both|rule|no time": [
+  0.626031,
+  0.170619,
+  1.214735
+ ],
+ "below zero|both|rule": 1.175825108879304,
+ "share|both|size|correct": [
+  36.060927,
+  31.500096,
+  40.602434
+ ],
+ "share|both|size|refused": [
+  32.961073,
+  28.963986,
+  37.036376
+ ],
+ "share|both|size|wrong": [
+  30.351969,
+  26.581484,
+  34.115764
+ ],
+ "share|both|size|no time": [
+  0.626031,
+  0.170619,
+  1.214735
+ ],
+ "below zero|both|size": 1.1880918689562558,
+ "share|both|size two|correct": [
+  37.537079,
+  32.924655,
+  42.086054
+ ],
+ "share|both|size two|refused": [
+  29.804506,
+  25.865938,
+  33.864303
+ ],
+ "share|both|size two|wrong": [
+  32.032384,
+  27.969442,
+  36.081736
+ ],
+ "share|both|size two|no time": [
+  0.626031,
+  0.170619,
+  1.214735
+ ],
+ "below zero|both|size two": 1.1718477897709993,
+ "share|both|size three|correct": [
+  38.717656,
+  34.013582,
+  43.436353
+ ],
+ "share|both|size three|refused": [
+  28.312459,
+  24.438647,
+  32.356949
+ ],
+ "share|both|size three|wrong": [
+  32.343854,
+  28.015658,
+  36.605233
+ ],
+ "share|both|size three|no time": [
+  0.626031,
+  0.170619,
+  1.214735
+ ],
+ "below zero|both|size three": 1.1970637854624189,
+ "share|both|size three, as two|correct": [
+  38.128398,
+  33.505183,
+  42.713866
+ ],
+ "share|both|size three, as two|refused": [
+  28.761382,
+  24.922567,
+  32.744224
+ ],
+ "share|both|size three, as two|wrong": [
+  32.48419,
+  28.245234,
+  36.664093
+ ],
+ "share|both|size three, as two|no time": [
+  0.626031,
+  0.170619,
+  1.214735
+ ],
+ "below zero|both|size three, as two": 1.173752480808345,
+ "share|both|size three, as four|correct": [
+  39.306914,
+  34.531379,
+  44.118876
+ ],
+ "share|both|size three, as four|refused": [
+  27.863537,
+  23.970008,
+  31.956996
+ ],
+ "share|both|size three, as four|wrong": [
+  32.203518,
+  27.760023,
+  36.580298
+ ],
+ "share|both|size three, as four|no time": [
+  0.626031,
+  0.170619,
+  1.214735
+ ],
+ "below zero|both|size three, as four": 1.2205782609670703,
+ "share|both|notes|correct": [
+  32.678296,
+  28.209598,
+  37.28642
+ ],
+ "share|both|notes|refused": [
+  30.498241,
+  25.725157,
+  35.660797
+ ],
+ "share|both|notes|wrong": [
+  35.753863,
+  30.571221,
+  40.875877
+ ],
+ "share|both|notes|no time": [
+  1.0696,
+  0.471183,
+  1.78169
+ ],
+ "below zero|both|notes": 0.9139794526624698,
+ "share|both|middle|correct": [
+  37.439566,
+  32.70922,
+  42.17368
+ ],
+ "share|both|middle|refused": [
+  22.014334,
+  18.684027,
+  25.411539
+ ],
+ "share|both|middle|wrong": [
+  39.387806,
+  35.075785,
+  43.734896
+ ],
+ "share|both|middle|no time": [
+  1.158295,
+  0.487573,
+  2.037643
+ ],
+ "below zero|both|middle": 0.9505369789801806,
+ "share|both|size eight|correct": [
+  37.977332,
+  33.509546,
+  42.379326
+ ],
+ "share|both|size eight|refused": [
+  26.878389,
+  23.342881,
+  30.58341
+ ],
+ "share|both|size eight|wrong": [
+  34.518248,
+  30.127403,
+  38.907116
+ ],
+ "share|both|size eight|no time": [
+  0.626031,
+  0.170619,
+  1.214735
+ ],
+ "below zero|both|size eight": 1.1002103104011853,
+ "both|size": {
+  "lead at 0": [
+   2.580066,
+   1.014335,
+   4.136927
+  ],
+  "lead at 0.25": [
+   1.95234,
+   0.20943,
+   3.702175
+  ],
+  "lead at 0.5": [
+   1.324613,
+   -0.664154,
+   3.326867
+  ],
+  "lead at 1": [
+   0.06916,
+   -2.471927,
+   2.688262
+  ],
+  "more wrong than the rule": [
+   -2.510906407464344,
+   -4.037521,
+   -0.962823
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": 0.312,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|both|size": {
+  "lead at 0": [
+   2.580066,
+   1.014335,
+   4.136927
+  ],
+  "lead at 0.25": [
+   2.031258,
+   0.27561,
+   3.792545
+  ],
+  "lead at 0.5": [
+   1.48245,
+   -0.511724,
+   3.494793
+  ],
+  "lead at 1": [
+   0.384833,
+   -2.17725,
+   3.036557
+  ],
+  "more wrong than the rule": [
+   -2.1952336343838077,
+   -3.749842,
+   -0.639569
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": 0.3395,
+  "high end crosses zero at": null
+ },
+ "both|size two": {
+  "lead at 0": [
+   1.103915,
+   -0.026248,
+   2.234979
+  ],
+  "lead at 0.25": [
+   0.896292,
+   -0.371291,
+   2.174211
+  ],
+  "lead at 0.5": [
+   0.68867,
+   -0.753843,
+   2.141015
+  ],
+  "lead at 1": [
+   0.273424,
+   -1.559306,
+   2.149843
+  ],
+  "more wrong than the rule": [
+   -0.8304908350414211,
+   -1.848842,
+   0.227473
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|both|size two": {
+  "lead at 0": [
+   1.103915,
+   -0.026248,
+   2.234979
+  ],
+  "lead at 0.25": [
+   0.939567,
+   -0.329145,
+   2.220391
+  ],
+  "lead at 0.5": [
+   0.775219,
+   -0.675043,
+   2.241358
+  ],
+  "lead at 1": [
+   0.446522,
+   -1.396129,
+   2.318713
+  ],
+  "more wrong than the rule": [
+   -0.6573926840464599,
+   -1.684882,
+   0.394778
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "both|size three": {
+  "lead at 0": [
+   -0.076662,
+   -0.41996,
+   0.277715
+  ],
+  "lead at 0.25": [
+   -0.206418,
+   -0.588027,
+   0.197211
+  ],
+  "lead at 0.5": [
+   -0.336173,
+   -0.778977,
+   0.128143
+  ],
+  "lead at 1": [
+   -0.595684,
+   -1.175533,
+   0.015142
+  ],
+  "more wrong than the rule": [
+   -0.5190212923819285,
+   -0.874809,
+   -0.148035
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|both|size three": {
+  "lead at 0": [
+   -0.076662,
+   -0.41996,
+   0.277715
+  ],
+  "lead at 0.25": [
+   -0.18689,
+   -0.573827,
+   0.221326
+  ],
+  "lead at 0.5": [
+   -0.297117,
+   -0.747373,
+   0.174408
+  ],
+  "lead at 1": [
+   -0.517571,
+   -1.114208,
+   0.108844
+  ],
+  "more wrong than the rule": [
+   -0.44090870270731936,
+   -0.806406,
+   -0.057873
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "both|size three, as two": {
+  "lead at 0": [
+   0.512596,
+   -0.004349,
+   1.035741
+  ],
+  "lead at 0.25": [
+   0.417924,
+   -0.16643,
+   1.010435
+  ],
+  "lead at 0.5": [
+   0.323253,
+   -0.355829,
+   1.020946
+  ],
+  "lead at 1": [
+   0.13391,
+   -0.75016,
+   1.036029
+  ],
+  "more wrong than the rule": [
+   -0.3786855997523273,
+   -0.875955,
+   0.140208
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|both|size three, as two": {
+  "lead at 0": [
+   0.512596,
+   -0.004349,
+   1.035741
+  ],
+  "lead at 0.25": [
+   0.428525,
+   -0.163271,
+   1.027553
+  ],
+  "lead at 0.5": [
+   0.344455,
+   -0.34141,
+   1.051897
+  ],
+  "lead at 1": [
+   0.176314,
+   -0.72368,
+   1.099145
+  ],
+  "more wrong than the rule": [
+   -0.33628151955760516,
+   -0.840355,
+   0.190946
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "both|size three, as four": {
+  "lead at 0": [
+   -0.66592,
+   -1.03277,
+   -0.280145
+  ],
+  "lead at 0.25": [
+   -0.83076,
+   -1.247145,
+   -0.401006
+  ],
+  "lead at 0.5": [
+   -0.995599,
+   -1.471999,
+   -0.508345
+  ],
+  "lead at 1": [
+   -1.325277,
+   -1.939505,
+   -0.702802
+  ],
+  "more wrong than the rule": [
+   -0.6593569850115296,
+   -1.030343,
+   -0.295439
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|both|size three, as four": {
+  "lead at 0": [
+   -0.66592,
+   -1.03277,
+   -0.280145
+  ],
+  "lead at 0.25": [
+   -0.802304,
+   -1.222662,
+   -0.371104
+  ],
+  "lead at 0.5": [
+   -0.938688,
+   -1.41715,
+   -0.444012
+  ],
+  "lead at 1": [
+   -1.211456,
+   -1.837497,
+   -0.575422
+  ],
+  "more wrong than the rule": [
+   -0.5455358858570334,
+   -0.918656,
+   -0.169762
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "both|notes": {
+  "lead at 0": [
+   5.962697,
+   2.281367,
+   9.670333
+  ],
+  "lead at 0.25": [
+   6.685444,
+   2.620501,
+   10.736933
+  ],
+  "lead at 0.5": [
+   7.408191,
+   2.832324,
+   11.941804
+  ],
+  "lead at 1": [
+   8.853685,
+   2.987254,
+   14.70892
+  ],
+  "more wrong than the rule": [
+   2.8909879686565896,
+   -0.846755,
+   6.544379
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|both|notes": {
+  "lead at 0": [
+   5.962697,
+   2.281367,
+   9.670333
+  ],
+  "lead at 0.25": [
+   6.431943,
+   2.399989,
+   10.454501
+  ],
+  "lead at 0.5": [
+   6.901189,
+   2.37409,
+   11.380213
+  ],
+  "lead at 1": [
+   7.83968,
+   2.029213,
+   13.571068
+  ],
+  "more wrong than the rule": [
+   1.8769825828422577,
+   -1.68959,
+   5.472229
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": null,
+  "high end crosses zero at": null
+ },
+ "both|middle": {
+  "lead at 0": [
+   1.201428,
+   -1.060261,
+   3.304459
+  ],
+  "lead at 0.25": [
+   2.83266,
+   0.349997,
+   5.192588
+  ],
+  "lead at 0.5": [
+   4.463893,
+   1.680045,
+   7.158789
+  ],
+  "lead at 1": [
+   7.726358,
+   4.196033,
+   11.201037
+  ],
+  "more wrong than the rule": [
+   6.5249307423776575,
+   4.584268,
+   8.563908
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": 0.1855,
+  "high end crosses zero at": null
+ },
+ "late refusals counted as refused|both|middle": {
+  "lead at 0": [
+   1.201428,
+   -1.060261,
+   3.304459
+  ],
+  "lead at 0.25": [
+   2.9411,
+   0.455996,
+   5.300201
+  ],
+  "lead at 0.5": [
+   4.680772,
+   1.881087,
+   7.403657
+  ],
+  "lead at 1": [
+   8.160117,
+   4.618354,
+   11.670393
+  ],
+  "more wrong than the rule": [
+   6.958688962550175,
+   5.023119,
+   8.963068
+  ],
+  "lead is gone at": null,
+  "low end crosses zero at": 0.17200000000000001,
+  "high end crosses zero at": null
+ },
+ "without the stretch|both|notes": [
+  5.962697,
+  2.527385,
+  9.422558
+ ],
+ "without the stretch|both|middle": [
+  1.201428,
+  -0.909116,
+  3.163917
+ ],
+ "largest difference from the sealed analysis at cost 0": 4.999999996257998e-07,
+ "largest difference from the sealed interval at cost 0.5": 3.477587844358254e-07
+}

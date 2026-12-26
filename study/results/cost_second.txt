@@ -1,0 +1,303 @@
+PASS several, rule: correct: here 23.347, first program 23.352
+PASS several, rule: wrong: here 44.729, first program 44.732
+PASS several, size: correct: here 20.266, first program 20.262
+PASS several, size: wrong: here 40.772, first program 40.772
+PASS several, size two: correct: here 22.288, first program 22.287
+PASS several, size two: wrong: here 42.466, first program 42.465
+PASS several, size three: correct: here 23.403, first program 23.405
+PASS several, size three: wrong: here 43.822, first program 43.825
+PASS several, notes: correct: here 19.696, first program 19.699
+PASS several, notes: wrong: here 47.514, first program 47.511
+PASS several, middle: correct: here 21.524, first program 21.530
+PASS several, middle: wrong: here 52.517, first program 52.510
+PASS several, size three, as two: correct: here 22.892, first program 22.896
+PASS several, size three, as two: wrong: here 43.597, first program 43.597
+PASS several, size three, as four: correct: here 23.914, first program 23.914
+PASS several, size three, as four: wrong: here 44.047, first program 44.052
+PASS several, rule against size, cost 0: here 3.081, first program 3.089
+PASS several, rule against size, cost 0, low end: here 1.673, first program 1.656
+PASS several, rule against size, cost 0, high end: here 4.512, first program 4.519
+PASS several, rule against size, cost 0.5: here 1.103, first program 1.109
+PASS several, rule against size, cost 0.5, low end: here -0.976, first program -1.033
+PASS several, rule against size, cost 0.5, high end: here 3.237, first program 3.253
+PASS several, rule against size, cost 1: here -0.875, first program -0.871
+PASS several, rule against size, cost 1, low end: here -3.806, first program -3.845
+PASS several, rule against size, cost 1, high end: here 2.137, first program 2.148
+PASS several, rule against size: the lead is gone at: here 0.779, first program 0.780
+PASS several, rule against size: the low end crosses zero at: here 0.320, first program 0.311
+PASS several, rule against size two, cost 0: here 1.060, first program 1.064
+PASS several, rule against size two, cost 0, low end: here 0.053, first program 0.050
+PASS several, rule against size two, cost 0, high end: here 2.073, first program 2.083
+PASS several, rule against size two, cost 0.5: here -0.072, first program -0.069
+PASS several, rule against size two, cost 0.5, low end: here -1.540, first program -1.559
+PASS several, rule against size two, cost 0.5, high end: here 1.414, first program 1.375
+PASS several, rule against size two, cost 1: here -1.203, first program -1.202
+PASS several, rule against size two, cost 1, low end: here -3.227, first program -3.251
+PASS several, rule against size two, cost 1, high end: here 0.869, first program 0.798
+PASS several, rule against size two: the lead is gone at: here 0.468, first program 0.470
+PASS several, rule against size two: the low end crosses zero at: here 0.020, first program 0.018
+PASS several, rule against size three, cost 0: here -0.056, first program -0.053
+PASS several, rule against size three, cost 0, low end: here -0.426, first program -0.427
+PASS several, rule against size three, cost 0, high end: here 0.326, first program 0.318
+PASS several, rule against size three, cost 0.5: here -0.509, first program -0.507
+PASS several, rule against size three, cost 0.5, low end: here -1.042, first program -1.042
+PASS several, rule against size three, cost 0.5, high end: here 0.036, first program 0.025
+PASS several, rule against size three, cost 1: here -0.962, first program -0.961
+PASS several, rule against size three, cost 1, low end: here -1.696, first program -1.695
+PASS several, rule against size three, cost 1, high end: here -0.237, first program -0.238
+PASS several, rule against size three: the lead is gone at: here no such cost, first program no such cost
+PASS several, rule against size three: the low end crosses zero at: here no such cost, first program no such cost
+PASS several, rule against notes, cost 0: here 3.651, first program 3.653
+PASS several, rule against notes, cost 0, low end: here -0.103, first program -0.080
+PASS several, rule against notes, cost 0, high end: here 7.409, first program 7.274
+PASS several, rule against notes, cost 0.5: here 5.044, first program 5.043
+PASS several, rule against notes, cost 0.5, low end: here -0.324, first program -0.168
+PASS several, rule against notes, cost 0.5, high end: here 10.268, first program 9.987
+PASS several, rule against notes, cost 1: here 6.437, first program 6.432
+PASS several, rule against notes, cost 1, low end: here -0.894, first program -0.664
+PASS several, rule against notes, cost 1, high end: here 13.359, first program 13.163
+PASS several, rule against notes: the lead is gone at: here no such cost, first program no such cost
+PASS several, rule against notes: the low end crosses zero at: here no such cost, first program no such cost
+PASS several, rule against middle, cost 0: here 1.823, first program 1.822
+PASS several, rule against middle, cost 0, low end: here -0.437, first program -0.318
+PASS several, rule against middle, cost 0, high end: here 3.980, first program 4.019
+PASS several, rule against middle, cost 0.5: here 5.717, first program 5.711
+PASS several, rule against middle, cost 0.5, low end: here 2.829, first program 2.882
+PASS several, rule against middle, cost 0.5, high end: here 8.706, first program 8.630
+PASS several, rule against middle, cost 1: here 9.611, first program 9.601
+PASS several, rule against middle, cost 1, low end: here 5.766, first program 5.870
+PASS several, rule against middle, cost 1, high end: here 13.612, first program 13.486
+PASS several, rule against middle: the lead is gone at: here no such cost, first program no such cost
+PASS several, rule against middle: the low end crosses zero at: here 0.070, first program 0.049
+PASS several, rule against size three, as two, cost 0: here 0.455, first program 0.456
+PASS several, rule against size three, as two, cost 0, low end: here -0.017, first program -0.023
+PASS several, rule against size three, as two, cost 0, high end: here 0.921, first program 0.926
+PASS several, rule against size three, as two, cost 0.5: here -0.111, first program -0.112
+PASS several, rule against size three, as two, cost 0.5, low end: here -0.813, first program -0.829
+PASS several, rule against size three, as two, cost 0.5, high end: here 0.596, first program 0.574
+PASS several, rule against size three, as two, cost 1: here -0.676, first program -0.679
+PASS several, rule against size three, as two, cost 1, low end: here -1.637, first program -1.680
+PASS several, rule against size three, as two, cost 1, high end: here 0.296, first program 0.263
+PASS several, rule against size three, as two: the lead is gone at: here 0.402, first program 0.402
+PASS several, rule against size three, as two: the low end crosses zero at: here no such cost, first program no such cost
+PASS several, rule against size three, as four, cost 0: here -0.566, first program -0.562
+PASS several, rule against size three, as four, cost 0, low end: here -1.000, first program -0.987
+PASS several, rule against size three, as four, cost 0, high end: here -0.135, first program -0.129
+PASS several, rule against size three, as four, cost 0.5: here -0.907, first program -0.902
+PASS several, rule against size three, as four, cost 0.5, low end: here -1.508, first program -1.484
+PASS several, rule against size three, as four, cost 0.5, high end: here -0.323, first program -0.320
+PASS several, rule against size three, as four, cost 1: here -1.248, first program -1.242
+PASS several, rule against size three, as four, cost 1, low end: here -2.043, first program -2.022
+PASS several, rule against size three, as four, cost 1, high end: here -0.477, first program -0.464
+PASS several, rule against size three, as four: the lead is gone at: here no such cost, first program no such cost
+PASS several, rule against size three, as four: the low end crosses zero at: here no such cost, first program no such cost
+PASS one, rule: correct: here 50.384, first program 50.378
+PASS one, rule: wrong: here 23.746, first program 23.752
+PASS one, size: correct: here 48.193, first program 48.189
+PASS one, size: wrong: here 22.355, first program 22.353
+PASS one, size two: correct: here 49.246, first program 49.244
+PASS one, size two: wrong: here 24.025, first program 24.023
+PASS one, size three: correct: here 50.478, first program 50.473
+PASS one, size three: wrong: here 23.527, first program 23.530
+PASS one, notes: correct: here 42.640, first program 42.642
+PASS one, notes: wrong: here 26.725, first program 26.728
+PASS one, middle: correct: here 49.655, first program 49.653
+PASS one, middle: wrong: here 29.312, first program 29.314
+PASS one, size three, as two: correct: here 49.827, first program 49.822
+PASS one, size three, as two: wrong: here 23.950, first program 23.953
+PASS one, size three, as four: correct: here 51.128, first program 51.123
+PASS one, size three, as four: wrong: here 23.104, first program 23.108
+PASS one, rule against size, cost 0: here 2.191, first program 2.189
+PASS one, rule against size, cost 0, low end: here -0.408, first program -0.466
+PASS one, rule against size, cost 0, high end: here 4.693, first program 4.715
+PASS one, rule against size, cost 0.5: here 1.495, first program 1.490
+PASS one, rule against size, cost 0.5, low end: here -1.591, first program -1.758
+PASS one, rule against size, cost 0.5, high end: here 4.641, first program 4.618
+PASS one, rule against size, cost 1: here 0.800, first program 0.791
+PASS one, rule against size, cost 1, low end: here -3.103, first program -3.273
+PASS one, rule against size, cost 1, high end: here 4.749, first program 4.818
+PASS one, rule against size: the lead is gone at: here no such cost, first program no such cost
+PASS one, rule against size: the low end crosses zero at: here no such cost, first program no such cost
+PASS one, rule against size two, cost 0: here 1.138, first program 1.134
+PASS one, rule against size two, cost 0, low end: here -0.627, first program -0.724
+PASS one, rule against size two, cost 0, high end: here 2.934, first program 2.892
+PASS one, rule against size two, cost 0.5: here 1.278, first program 1.270
+PASS one, rule against size two, cost 0.5, low end: here -0.889, first program -1.000
+PASS one, rule against size two, cost 0.5, high end: here 3.436, first program 3.499
+PASS one, rule against size two, cost 1: here 1.418, first program 1.406
+PASS one, rule against size two, cost 1, low end: here -1.241, first program -1.447
+PASS one, rule against size two, cost 1, high end: here 4.143, first program 4.210
+PASS one, rule against size two: the lead is gone at: here no such cost, first program no such cost
+PASS one, rule against size two: the low end crosses zero at: here no such cost, first program no such cost
+PASS one, rule against size three, cost 0: here -0.094, first program -0.095
+PASS one, rule against size three, cost 0, low end: here -0.619, first program -0.622
+PASS one, rule against size three, cost 0, high end: here 0.432, first program 0.427
+PASS one, rule against size three, cost 0.5: here -0.203, first program -0.205
+PASS one, rule against size three, cost 0.5, low end: here -0.821, first program -0.847
+PASS one, rule against size three, cost 0.5, high end: here 0.445, first program 0.435
+PASS one, rule against size three, cost 1: here -0.312, first program -0.316
+PASS one, rule against size three, cost 1, low end: here -1.098, first program -1.130
+PASS one, rule against size three, cost 1, high end: here 0.499, first program 0.508
+PASS one, rule against size three: the lead is gone at: here no such cost, first program no such cost
+PASS one, rule against size three: the low end crosses zero at: here no such cost, first program no such cost
+PASS one, rule against notes, cost 0: here 7.744, first program 7.736
+PASS one, rule against notes, cost 0, low end: here 1.498, first program 1.541
+PASS one, rule against notes, cost 0, high end: here 13.752, first program 13.621
+PASS one, rule against notes, cost 0.5: here 9.234, first program 9.224
+PASS one, rule against notes, cost 0.5, low end: here 1.645, first program 1.597
+PASS one, rule against notes, cost 0.5, high end: here 16.539, first program 16.391
+PASS one, rule against notes, cost 1: here 10.724, first program 10.713
+PASS one, rule against notes, cost 1, low end: here 1.250, first program 1.072
+PASS one, rule against notes, cost 1, high end: here 19.915, first program 19.753
+PASS one, rule against notes: the lead is gone at: here no such cost, first program no such cost
+PASS one, rule against notes: the low end crosses zero at: here no such cost, first program no such cost
+PASS one, rule against middle, cost 0: here 0.729, first program 0.725
+PASS one, rule against middle, cost 0, low end: here -2.805, first program -2.864
+PASS one, rule against middle, cost 0, high end: here 4.016, first program 4.031
+PASS one, rule against middle, cost 0.5: here 3.512, first program 3.506
+PASS one, rule against middle, cost 0.5, low end: here -0.782, first program -0.845
+PASS one, rule against middle, cost 0.5, high end: here 7.531, first program 7.484
+PASS one, rule against middle, cost 1: here 6.295, first program 6.287
+PASS one, rule against middle, cost 1, low end: here 1.045, first program 0.930
+PASS one, rule against middle, cost 1, high end: here 11.441, first program 11.373
+PASS one, rule against middle: the lead is gone at: here no such cost, first program no such cost
+PASS one, rule against middle: the low end crosses zero at: here 0.715, first program 0.734
+PASS one, rule against size three, as two, cost 0: here 0.557, first program 0.556
+PASS one, rule against size three, as two, cost 0, low end: here -0.241, first program -0.291
+PASS one, rule against size three, as two, cost 0, high end: here 1.362, first program 1.354
+PASS one, rule against size three, as two, cost 0.5: here 0.660, first program 0.657
+PASS one, rule against size three, as two, cost 0.5, low end: here -0.344, first program -0.383
+PASS one, rule against size three, as two, cost 0.5, high end: here 1.648, first program 1.675
+PASS one, rule against size three, as two, cost 1: here 0.762, first program 0.758
+PASS one, rule against size three, as two, cost 1, low end: here -0.499, first program -0.556
+PASS one, rule against size three, as two, cost 1, high end: here 2.012, first program 2.042
+PASS one, rule against size three, as two: the lead is gone at: here no such cost, first program no such cost
+PASS one, rule against size three, as two: the low end crosses zero at: here no such cost, first program no such cost
+PASS one, rule against size three, as four, cost 0: here -0.744, first program -0.745
+PASS one, rule against size three, as four, cost 0, low end: here -1.311, first program -1.310
+PASS one, rule against size three, as four, cost 0, high end: here -0.135, first program -0.157
+PASS one, rule against size three, as four, cost 0.5: here -1.065, first program -1.067
+PASS one, rule against size three, as four, cost 0.5, low end: here -1.762, first program -1.766
+PASS one, rule against size three, as four, cost 0.5, high end: here -0.335, first program -0.361
+PASS one, rule against size three, as four, cost 1: here -1.386, first program -1.389
+PASS one, rule against size three, as four, cost 1, low end: here -2.309, first program -2.282
+PASS one, rule against size three, as four, cost 1, high end: here -0.449, first program -0.486
+PASS one, rule against size three, as four: the lead is gone at: here no such cost, first program no such cost
+PASS one, rule against size three, as four: the low end crosses zero at: here no such cost, first program no such cost
+PASS both, rule: correct: here 38.643, first program 38.641
+PASS both, rule: wrong: here 32.858, first program 32.863
+PASS both, size: correct: here 36.065, first program 36.061
+PASS both, size: wrong: here 30.353, first program 30.352
+PASS both, size two: correct: here 37.538, first program 37.537
+PASS both, size two: wrong: here 32.033, first program 32.032
+PASS both, size three: correct: here 38.720, first program 38.718
+PASS both, size three: wrong: here 32.341, first program 32.344
+PASS both, notes: correct: here 32.676, first program 32.678
+PASS both, notes: wrong: here 35.754, first program 35.754
+PASS both, middle: correct: here 37.438, first program 37.440
+PASS both, middle: wrong: here 39.389, first program 39.388
+PASS both, size three, as two: correct: here 38.130, first program 38.128
+PASS both, size three, as two: wrong: here 32.483, first program 32.484
+PASS both, size three, as four: correct: here 39.310, first program 39.307
+PASS both, size three, as four: wrong: here 32.199, first program 32.204
+PASS both, rule against size, cost 0: here 2.577, first program 2.580
+PASS both, rule against size, cost 0, low end: here 0.999, first program 1.014
+PASS both, rule against size, cost 0, high end: here 4.140, first program 4.137
+PASS both, rule against size, cost 0.5: here 1.325, first program 1.325
+PASS both, rule against size, cost 0.5, low end: here -0.610, first program -0.664
+PASS both, rule against size, cost 0.5, high end: here 3.324, first program 3.327
+PASS both, rule against size, cost 1: here 0.073, first program 0.069
+PASS both, rule against size, cost 1, low end: here -2.407, first program -2.472
+PASS both, rule against size, cost 1, high end: here 2.674, first program 2.688
+PASS both, rule against size: the lead is gone at: here no such cost, first program no such cost
+PASS both, rule against size: the low end crosses zero at: here 0.320, first program 0.312
+PASS both, rule against size two, cost 0: here 1.104, first program 1.104
+PASS both, rule against size two, cost 0, low end: here -0.037, first program -0.026
+PASS both, rule against size two, cost 0, high end: here 2.216, first program 2.235
+PASS both, rule against size two, cost 0.5: here 0.692, first program 0.689
+PASS both, rule against size two, cost 0.5, low end: here -0.713, first program -0.754
+PASS both, rule against size two, cost 0.5, high end: here 2.081, first program 2.141
+PASS both, rule against size two, cost 1: here 0.280, first program 0.273
+PASS both, rule against size two, cost 1, low end: here -1.525, first program -1.559
+PASS both, rule against size two, cost 1, high end: here 2.078, first program 2.150
+PASS both, rule against size two: the lead is gone at: here no such cost, first program no such cost
+PASS both, rule against size two: the low end crosses zero at: here no such cost, first program no such cost
+PASS both, rule against size three, cost 0: here -0.077, first program -0.077
+PASS both, rule against size three, cost 0, low end: here -0.427, first program -0.420
+PASS both, rule against size three, cost 0, high end: here 0.282, first program 0.278
+PASS both, rule against size three, cost 0.5: here -0.336, first program -0.336
+PASS both, rule against size three, cost 0.5, low end: here -0.779, first program -0.779
+PASS both, rule against size three, cost 0.5, high end: here 0.120, first program 0.128
+PASS both, rule against size three, cost 1: here -0.594, first program -0.596
+PASS both, rule against size three, cost 1, low end: here -1.167, first program -1.176
+PASS both, rule against size three, cost 1, high end: here -0.020, first program 0.015
+PASS both, rule against size three: the lead is gone at: here no such cost, first program no such cost
+PASS both, rule against size three: the low end crosses zero at: here no such cost, first program no such cost
+PASS both, rule against notes, cost 0: here 5.966, first program 5.963
+PASS both, rule against notes, cost 0, low end: here 2.375, first program 2.281
+PASS both, rule against notes, cost 0, high end: here 9.565, first program 9.670
+PASS both, rule against notes, cost 0.5: here 7.414, first program 7.408
+PASS both, rule against notes, cost 0.5, low end: here 2.760, first program 2.832
+PASS both, rule against notes, cost 0.5, high end: here 11.873, first program 11.942
+PASS both, rule against notes, cost 1: here 8.862, first program 8.854
+PASS both, rule against notes, cost 1, low end: here 2.774, first program 2.987
+PASS both, rule against notes, cost 1, high end: here 14.606, first program 14.709
+PASS both, rule against notes: the lead is gone at: here no such cost, first program no such cost
+PASS both, rule against notes: the low end crosses zero at: here no such cost, first program no such cost
+PASS both, rule against middle, cost 0: here 1.204, first program 1.201
+PASS both, rule against middle, cost 0, low end: here -1.076, first program -1.060
+PASS both, rule against middle, cost 0, high end: here 3.376, first program 3.304
+PASS both, rule against middle, cost 0.5: here 4.470, first program 4.464
+PASS both, rule against middle, cost 0.5, low end: here 1.554, first program 1.680
+PASS both, rule against middle, cost 0.5, high end: here 7.235, first program 7.159
+PASS both, rule against middle, cost 1: here 7.735, first program 7.726
+PASS both, rule against middle, cost 1, low end: here 4.078, first program 4.196
+PASS both, rule against middle, cost 1, high end: here 11.266, first program 11.201
+PASS both, rule against middle: the lead is gone at: here no such cost, first program no such cost
+PASS both, rule against middle: the low end crosses zero at: here 0.200, first program 0.185
+PASS both, rule against size three, as two, cost 0: here 0.513, first program 0.513
+PASS both, rule against size three, as two, cost 0, low end: here -0.011, first program -0.004
+PASS both, rule against size three, as two, cost 0, high end: here 1.026, first program 1.036
+PASS both, rule against size three, as two, cost 0.5: here 0.325, first program 0.323
+PASS both, rule against size three, as two, cost 0.5, low end: here -0.347, first program -0.356
+PASS both, rule against size three, as two, cost 0.5, high end: here 0.980, first program 1.021
+PASS both, rule against size three, as two, cost 1: here 0.137, first program 0.134
+PASS both, rule against size three, as two, cost 1, low end: here -0.727, first program -0.750
+PASS both, rule against size three, as two, cost 1, high end: here 0.978, first program 1.036
+PASS both, rule against size three, as two: the lead is gone at: here no such cost, first program no such cost
+PASS both, rule against size three, as two: the low end crosses zero at: here no such cost, first program no such cost
+PASS both, rule against size three, as four, cost 0: here -0.667, first program -0.666
+PASS both, rule against size three, as four, cost 0, low end: here -1.029, first program -1.033
+PASS both, rule against size three, as four, cost 0, high end: here -0.278, first program -0.280
+PASS both, rule against size three, as four, cost 0.5: here -0.997, first program -0.996
+PASS both, rule against size three, as four, cost 0.5, low end: here -1.464, first program -1.472
+PASS both, rule against size three, as four, cost 0.5, high end: here -0.497, first program -0.508
+PASS both, rule against size three, as four, cost 1: here -1.326, first program -1.325
+PASS both, rule against size three, as four, cost 1, low end: here -1.933, first program -1.940
+PASS both, rule against size three, as four, cost 1, high end: here -0.682, first program -0.703
+PASS both, rule against size three, as four: the lead is gone at: here no such cost, first program no such cost
+PASS both, rule against size three, as four: the low end crosses zero at: here no such cost, first program no such cost
+PASS several, rule: as little as never answering, at: here 0.522, first program 0.522
+PASS several, size: as little as never answering, at: here 0.497, first program 0.497
+PASS several, notes: as little as never answering, at: here 0.415, first program 0.415
+PASS several, middle: as little as never answering, at: here 0.410, first program 0.410
+PASS several, rule against notes, not widened: here 3.651, first program 3.653
+PASS several, rule against notes, not widened, low end: here 0.148, first program 0.169
+PASS several, rule against notes, not widened, high end: here 7.158, first program 7.032
+PASS several, rule against middle, not widened: here 1.823, first program 1.822
+PASS several, rule against middle, not widened, low end: here -0.286, first program -0.175
+PASS several, rule against middle, not widened, high end: here 3.836, first program 3.872
+PASS one, rule: as little as never answering, at: here 2.122, first program 2.121
+PASS one, size: as little as never answering, at: here 2.156, first program 2.156
+PASS one, notes: as little as never answering, at: here 1.595, first program 1.595
+PASS one, middle: as little as never answering, at: here 1.694, first program 1.694
+PASS one, rule against notes, not widened: here 7.744, first program 7.736
+PASS one, rule against notes, not widened, low end: here 1.916, first program 1.955
+PASS one, rule against notes, not widened, high end: here 13.350, first program 13.228
+PASS one, rule against middle, not widened: here 0.729, first program 0.725
+PASS one, rule against middle, not widened, low end: here -2.569, first program -2.625
+PASS one, rule against middle, not widened, high end: here 3.797, first program 3.810
+estimate: 115 pairs, largest difference 0.012 (one, rule against size two, cost 1)
+end of an interval: 134 pairs, largest difference 0.281 (several, rule against notes, cost 0.5, high end)
+cost: 50 pairs, largest difference 0.022 (several, rule against middle: the low end crosses zero at)
+299 of 299 numbers agree

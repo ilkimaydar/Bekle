@@ -1,0 +1,7 @@
+kind,waits,rule,largest,largest_low,largest_high,small,small_low,small_high,middle,middle_low,middle_high
+several-day,up to 2.6 seconds,19.359,2.585,-0.239,5.431,0.328,-1.722,2.466,2.67,-0.171,5.514
+several-day,2.6 to 6.8 seconds,23.111,5.992,3.322,8.612,2.332,-2.326,6.986,0.955,-0.401,2.322
+several-day,6.8 seconds and more,26.589,0.359,-0.732,1.468,7.548,2.115,12.718,2.118,-2.587,6.64
+one-day,up to 2.6 seconds,43.09,0.737,-4.223,5.236,3.679,0.258,7.136,1.338,-3.647,5.805
+one-day,2.6 to 6.8 seconds,49.169,5.6,1.001,10.093,6.924,-0.368,14.012,-2.155,-5.315,0.578
+one-day,6.8 seconds and more,57.113,-0.379,-2.149,1.048,11.633,2.289,20.457,3.349,-2.791,9.078

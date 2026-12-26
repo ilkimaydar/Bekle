@@ -1,0 +1,78 @@
+{
+ "what": "the measuring part of the package, once with the three real files, alone on a machine of Google Colab; then the question of bekle.example() at three waits",
+ "date": "26 December 2026",
+ "processor": "AMD EPYC 7B12",
+ "threads": 8,
+ "python": "3.13.18",
+ "minutes to fetch and measure": 6.7,
+ "minutes in all": 7.2,
+ "speeds": {
+  "0.6B": {
+   "start": 0.0,
+   "read": 163.18,
+   "write": 0.03409,
+   "written": 12.21
+  },
+  "1.7B": {
+   "start": 0.0117,
+   "read": 94.02,
+   "write": 0.05389,
+   "written": 4.43
+  },
+  "4B": {
+   "start": 0.0,
+   "read": 40.75,
+   "write": 0.09525,
+   "written": 4.44
+  }
+ },
+ "times the speeds of the study": {
+  "0.6B": {
+   "read": 0.9,
+   "write": 1.03
+  },
+  "1.7B": {
+   "read": 0.94,
+   "write": 1.05
+  },
+  "4B": {
+   "read": 1.06,
+   "write": 0.69
+  }
+ },
+ "answers": [
+  {
+   "wait": 2.5,
+   "file": "1.7B",
+   "notes": 4,
+   "planned seconds": 2.34,
+   "planned seconds with counted tokens": 2.36,
+   "seconds by the clock": 3.38,
+   "tokens read, with the instruction": 241,
+   "tokens written": 12,
+   "answer": "18 + 27 = 45."
+  },
+  {
+   "wait": 6,
+   "file": "4B",
+   "notes": 4,
+   "planned seconds": 5.23,
+   "planned seconds with counted tokens": 5.28,
+   "seconds by the clock": 6.97,
+   "tokens read, with the instruction": 241,
+   "tokens written": 13,
+   "answer": "18 + 27 = 45 kilometres."
+  },
+  {
+   "wait": 14,
+   "file": "4B",
+   "notes": 8,
+   "planned seconds": 8.1,
+   "planned seconds with counted tokens": 8.18,
+   "seconds by the clock": 10.9,
+   "tokens read, with the instruction": 359,
+   "tokens written": 13,
+   "answer": "18 + 27 = 45 kilometres."
+  }
+ ]
+}

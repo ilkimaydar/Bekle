@@ -97,6 +97,16 @@ Written by `export_bekle_tables.py` from the files in this folder.
 |  | always the 0.6B file | 7.7 [1.5, 13.6] | 8.5 [1.6, 14.9] | 9.2 [1.6, 16.4] | 10.7 [1.1, 19.8] | always | – |
 |  | always the 1.7B file | 0.7 [-2.9, 4.0] | 2.1 [-1.8, 5.7] | 3.5 [-0.8, 7.5] | 6.3 [0.9, 11.4] | from 0.73 | – |
 
+**How many points the rule is ahead on several-day questions if a third note had been a step: a file with time for three then gets the mean of its answers with two and with four (an estimate, counted after the test), with 95 percent intervals** (`third.csv`)
+
+| The other way | As tested | The other way gets a third note | The rule gets one, too |
+|---|---|---|---|
+| the largest file that has time for one note | 3.1 [1.7, 4.5] | 2.7 [1.4, 4.1] | 3.0 [1.6, 4.4] |
+| the largest file that has time for two notes | 1.1 [0.1, 2.1] | 0.6 [-0.3, 1.5] | 0.8 [-0.1, 1.8] |
+| the largest file that has time for three notes (an estimate) | – | -0.1 [-0.4, 0.3] | 0.2 [-0.2, 0.6] |
+| always the 0.6B file | 3.7 [-0.1, 7.3] | 3.5 [-0.2, 7.2] | 3.8 [0.1, 7.4] |
+| always the 1.7B file | 1.8 [-0.3, 4.0] | 1.6 [-0.5, 3.8] | 1.8 [-0.3, 4.0] |
+
 **How often everything that a question needs is among the first notes of a search, percent (test: a note of every needed day; development: every needed note)** (`found.csv`)
 
 | First notes | Test, several-day | Test, one-day | Development, several-day: by words | Development, several-day: by a small embedding model | Development, several-day: both joined | Development, one-day: by words | Development, one-day: by a small embedding model | Development, one-day: both joined |

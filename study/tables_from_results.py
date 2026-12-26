@@ -79,6 +79,9 @@ def main(folder):
             turn, clear = z["low end crosses zero at"], z["lead at 0"][1] > 0
             out.append([kind, name_, *(x for p in ("0", "0.25", "0.5", "1") for x in z["lead at " + p]), ("always" if clear else "never") if turn is None else f"{'up to' if clear else 'from'} {turn:.2f}", z["lead is gone at"]])
     put(folder, "cost", ["kind", "way", *(f"cost{p}{x}" for p in ("0", "25", "50", "100") for x in ("", "_low", "_high")), "clear", "gone"], out)
+    H = load("third.json")                                               # the leads on several-day questions if three notes had been a step
+    put(folder, "third", ["way", *(f"{a}{x}" for a in ("tested", "rival", "both") for x in ("", "_low", "_high"))],
+        [[name_, *(C[f"several|{w}"]["lead at 0"] if w != "size three" else (None, None, None)), *(x for a in ("rule as tested", "both with a third note") for x in H[f"{a}|several|{w}"]["lead"])] for w, name_ in six.items()])
     put(folder, "slower_or_faster_by_15_percent", ["model", "seconds", *(f"{w}{x}" for w in ("largest", "small", "middle") for x in ("", "_low", "_high"))],
         [[m, f"{100 * (q - 1):+.0f} percent", *(100 * z for w in ("largest model that can answer", "more notes (always 0.6B)", "always 1.7B") for z in N[f"closed / seconds of {m} times {q}|rule ahead of|{SEVERAL}|{w}"])] for m in M.models for q in (0.85, 1.15)])
     n = len(np.unique([r["kind"] + r["way"] for r in R.values()]))

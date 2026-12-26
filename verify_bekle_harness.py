@@ -61,7 +61,7 @@ def main():
         check(f"programs of the experiments on made-up data: {t}", r.returncode == 0, last(r)[:300])
     with tempfile.TemporaryDirectory() as d:
         shutil.copytree(os.path.join(ROOT, "study"), os.path.join(d, "study"))
-        for name, what in (("after", "ranges, single waits, machines, refusals"), ("cost", "costs of a wrong answer, a minimum of two or three notes")):
+        for name, what in (("after", "ranges, single waits, machines, refusals"), ("cost", "costs of a wrong answer, a minimum of two or three notes"), ("third", "a third note by estimate, fewer independent conversations, answers by the clock")):
             r = run(f"added_later/{name}.py", cwd=os.path.join(d, "study"))
             kept = json.loads(text("study", "results", name + ".json"))
             same = r.returncode == 0 and close(json.load(open(os.path.join(d, "study", "results", name + ".json"), encoding="utf-8")), kept)

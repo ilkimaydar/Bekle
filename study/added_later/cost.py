@@ -21,7 +21,7 @@ KINDS = {"several": [(1.0, kind == E.SEVERAL)], "one": [(1.0, kind == E.ONE)], "
 
 
 def three(t: P.Table, two: float = .5) -> tuple[np.ndarray, np.ndarray]:
-    """size first with at least three notes: value of the table (right, or refused, or an answer at all) for every question and wait. A model with time for three but not for four notes gets the mean of its values with two and four
+    """size first with at least three notes: value of the table (right, or refused, or an answer at all) for every question and wait. A model that has time for three notes, but not for four, is given the mean of its values with two and four
     (two = 1: only what it did with two notes, two = 0: already what it did with four)."""
     mid = (tokens[2] + tokens[4]) / 2; g, who = np.zeros((t.n, len(t.T))), np.full((t.n, len(t.T)), -1); base, bw = t.largest_with(P.FOUR)
     for j, m in enumerate(P.MODELS):

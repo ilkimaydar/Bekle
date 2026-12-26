@@ -1,0 +1,537 @@
+{
+ "questions": 448,
+ "level|several|rule": [
+  23.3515625,
+  18.700017991810192,
+  27.999854315954376
+ ],
+ "level|several|rule, third note": [
+  23.57986111111111,
+  18.872090185290016,
+  28.283964607337474
+ ],
+ "level|several|size two, as tested": [
+  22.28732638888889,
+  17.925155190240822,
+  26.63623406406237
+ ],
+ "level|several|size, as tested": [
+  20.26215277777778,
+  16.182967536357403,
+  24.36517613835455
+ ],
+ "level|several|size": [
+  20.62890625,
+  16.487854056495976,
+  24.785117067197675
+ ],
+ "level|several|size two": [
+  22.74175347222222,
+  18.298893418135638,
+  27.170075247830926
+ ],
+ "level|several|size three": [
+  23.404947916666664,
+  18.797734679082073,
+  27.976581655860944
+ ],
+ "level|several|notes": [
+  19.8125,
+  14.988373510761171,
+  24.843148913322693
+ ],
+ "level|several|middle": [
+  21.744791666666664,
+  17.46812875418745,
+  26.08979284469386
+ ],
+ "rule as tested|several|size": {
+  "lead": [
+   2.72265625,
+   1.3661364130143825,
+   4.082839404901641
+  ],
+  "gone at a cost of": 0.7212002759255001,
+  "clear at these costs, in steps of 0.01": [
+   0.0,
+   0.27,
+   28
+  ]
+ },
+ "both with a third note|several|size": {
+  "lead": [
+   2.950954861111111,
+   1.5529642744055592,
+   4.358352844489556
+  ],
+  "gone at a cost of": 0.8217307227459509,
+  "clear at these costs, in steps of 0.01": [
+   0.0,
+   0.31,
+   32
+  ]
+ },
+ "rule as tested|several|size two": {
+  "lead": [
+   0.6098090277777777,
+   -0.3005009755914393,
+   1.5388774617092653
+  ],
+  "gone at a cost of": 0.2927693269431131,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "both with a third note|several|size two": {
+  "lead": [
+   0.8381076388888887,
+   -0.11843607228158408,
+   1.8084017055508814
+  ],
+  "gone at a cost of": 0.44137142857142847,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "rule as tested|several|size three": {
+  "lead": [
+   -0.05338541666666653,
+   -0.42729749420074914,
+   0.31774811464343594
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "both with a third note|several|size three": {
+  "lead": [
+   0.17491319444444461,
+   -0.2316396624023609,
+   0.5836434376346458
+  ],
+  "gone at a cost of": 0.24189675870348157,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "rule as tested|several|notes": {
+  "lead": [
+   3.5390625,
+   -0.20489820351652366,
+   7.177902162550234
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "both with a third note|several|notes": {
+  "lead": [
+   3.7673611111111116,
+   0.08467715705680473,
+   7.359593344789913
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": [
+   0.0,
+   0.82,
+   83
+  ]
+ },
+ "rule as tested|several|middle": {
+  "lead": [
+   1.6067708333333333,
+   -0.5058494952480688,
+   3.7799311208873627
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": [
+   0.08,
+   1.0,
+   93
+  ]
+ },
+ "both with a third note|several|middle": {
+  "lead": [
+   1.8350694444444444,
+   -0.3197126111869779,
+   4.033933471800019
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": [
+   0.05,
+   1.0,
+   96
+  ]
+ },
+ "level|one|rule": [
+  50.378125,
+  43.12419711194308,
+  57.53146378172615
+ ],
+ "level|one|rule, third note": [
+  50.264062499999994,
+  43.000281926044806,
+  57.40994279099275
+ ],
+ "level|one|size two, as tested": [
+  49.24375,
+  41.958849123061384,
+  56.25817968777127
+ ],
+ "level|one|size, as tested": [
+  48.1890625,
+  40.83086835843678,
+  55.214380615476564
+ ],
+ "level|one|size": [
+  48.81718749999999,
+  41.46475801887445,
+  55.87481489940317
+ ],
+ "level|one|size two": [
+  49.9109375,
+  42.596848175865794,
+  56.99501775417053
+ ],
+ "level|one|size three": [
+  50.47265624999999,
+  43.09133322051038,
+  57.61152802788797
+ ],
+ "level|one|notes": [
+  42.699999999999996,
+  35.25451056943985,
+  50.33864712722058
+ ],
+ "level|one|middle": [
+  49.935156250000006,
+  42.66590695761164,
+  57.21441614278964
+ ],
+ "rule as tested|one|size": {
+  "lead": [
+   1.5609375000000003,
+   -0.8533068160742593,
+   3.8296015197176465
+  ],
+  "gone at a cost of": 0.8891855807743659,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "both with a third note|one|size": {
+  "lead": [
+   1.446875,
+   -1.1852296355852503,
+   3.9093600636745123
+  ],
+  "gone at a cost of": 0.8585999072786277,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "rule as tested|one|size two": {
+  "lead": [
+   0.46718750000000026,
+   -1.0750339454647166,
+   1.9149733247686467
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "both with a third note|one|size two": {
+  "lead": [
+   0.35312499999999997,
+   -1.4407288827827478,
+   1.9840865207800393
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "rule as tested|one|size three": {
+  "lead": [
+   -0.09453125000000018,
+   -0.6215340184929256,
+   0.42677346296721075
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "both with a third note|one|size three": {
+  "lead": [
+   -0.2085937500000002,
+   -0.9906354975815483,
+   0.5026306248921041
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": []
+ },
+ "rule as tested|one|notes": {
+  "lead": [
+   7.678125,
+   1.5074288337100548,
+   13.60422080585171
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": [
+   0.0,
+   1.0,
+   101
+  ]
+ },
+ "both with a third note|one|notes": {
+  "lead": [
+   7.5640625,
+   1.3706309074278236,
+   13.409001842049145
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": [
+   0.0,
+   1.0,
+   101
+  ]
+ },
+ "rule as tested|one|middle": {
+  "lead": [
+   0.4429687499999998,
+   -3.07434210037288,
+   3.658974801762099
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": [
+   0.83,
+   1.0,
+   18
+  ]
+ },
+ "both with a third note|one|middle": {
+  "lead": [
+   0.32890625,
+   -3.4407124069491486,
+   3.7555022809620096
+  ],
+  "gone at a cost of": null,
+  "clear at these costs, in steps of 0.01": [
+   0.91,
+   1.0,
+   10
+  ]
+ },
+ "level|both|rule": [
+  38.64099370676403,
+  33.94437904674529,
+  43.371111596157284
+ ],
+ "level|both|rule, third note": [
+  38.67561224271927,
+  33.98963801300793,
+  43.392575015133495
+ ],
+ "level|both|size two, as tested": [
+  37.53707871615851,
+  32.924655414379366,
+  42.08605437419657
+ ],
+ "level|both|size, as tested": [
+  36.06092722478436,
+  31.50009570647353,
+  40.60243447757046
+ ],
+ "level|both|size": [
+  36.57554345215219,
+  31.981481581810133,
+  41.13653061417606
+ ],
+ "level|both|size two": [
+  38.11186834112649,
+  33.45555112895329,
+  42.72177614087387
+ ],
+ "level|both|size three": [
+  38.717656089866765,
+  34.01358246861832,
+  43.43635317718601
+ ],
+ "level|both|notes": [
+  32.760386241352805,
+  28.287762835406028,
+  37.36147813339633
+ ],
+ "level|both|middle": [
+  37.692607449397904,
+  32.907487444030934,
+  42.47707021586445
+ ],
+ "rule as tested|both|size": {
+  "lead": [
+   2.065450254611837,
+   0.6567022545378961,
+   3.469402893725287
+  ]
+ },
+ "both with a third note|both|size": {
+  "lead": [
+   2.100068790567085,
+   0.612863905613323,
+   3.5786808403839925
+  ]
+ },
+ "rule as tested|both|size two": {
+  "lead": [
+   0.529125365637544,
+   -0.41520574714677233,
+   1.4737810591624476
+  ]
+ },
+ "both with a third note|both|size two": {
+  "lead": [
+   0.5637439015927918,
+   -0.488005130729857,
+   1.605425467124526
+  ]
+ },
+ "rule as tested|both|size three": {
+  "lead": [
+   -0.07666238310274152,
+   -0.4199596061382991,
+   0.27771502115313695
+  ]
+ },
+ "both with a third note|both|size three": {
+  "lead": [
+   -0.04204384714749343,
+   -0.4875296105571133,
+   0.40237638044960955
+  ]
+ },
+ "rule as tested|both|notes": {
+  "lead": [
+   5.880607465411222,
+   2.183513466137655,
+   9.60039057740294
+  ]
+ },
+ "both with a third note|both|notes": {
+  "lead": [
+   5.915226001366471,
+   2.254565569996291,
+   9.6026175938974
+  ]
+ },
+ "rule as tested|both|middle": {
+  "lead": [
+   0.9483862573661285,
+   -1.281350492952971,
+   3.0105953270269556
+  ]
+ },
+ "both with a third note|both|middle": {
+  "lead": [
+   0.9830047933213767,
+   -1.3572941422927394,
+   3.1079837476294623
+  ]
+ },
+ "largest difference from the sealed analysis without the third note": 0.0,
+ "largest difference from results/cost.json, minimum of three notes": 4.942007491570699e-07,
+ "pairs where Size-First reads two notes but has time for three, percent": {
+  "several": 12.026041666666666,
+  "one": 12.246875
+ },
+ "as if 26 dialogues|several|size": [
+  3.0894097222222228,
+  0.5213128852867889,
+  5.747811448652559
+ ],
+ "as if 26 dialogues|several|size two": [
+  1.0642361111111114,
+  -0.7372796382630036,
+  2.9744542604291073
+ ],
+ "as if 26 dialogues|several|size with a third note": [
+  2.72265625,
+  0.31050934431608274,
+  5.216440123945741
+ ],
+ "as if 26 dialogues|several|notes": [
+  3.6527777777777777,
+  -3.1641191109395055,
+  10.238426338044492
+ ],
+ "as if 26 dialogues|several|middle": [
+  1.8220486111111112,
+  -2.197204496617763,
+  5.744355832580108
+ ],
+ "as if 26 dialogues|one|size": [
+  2.1890625000000004,
+  -2.669501488192373,
+  6.713479508023424
+ ],
+ "as if 26 dialogues|one|size two": [
+  1.1343750000000004,
+  -2.2016927557754165,
+  4.368859691739072
+ ],
+ "as if 26 dialogues|one|size with a third note": [
+  1.5609375000000003,
+  -2.867788201828373,
+  5.600357509565685
+ ],
+ "as if 26 dialogues|one|notes": [
+  7.7359375,
+  -3.727014113709122,
+  18.8587578160067
+ ],
+ "as if 26 dialogues|one|middle": [
+  0.7249999999999998,
+  -5.945975327140043,
+  6.66315830532636
+ ],
+ "as if 26 dialogues|both|size": [
+  2.5800664819796744,
+  -0.28190862524359905,
+  5.362231112074337
+ ],
+ "as if 26 dialogues|both|size two": [
+  1.1039149906055172,
+  -0.9606598466728279,
+  3.153116462771019
+ ],
+ "as if 26 dialogues|both|size with a third note": [
+  2.065450254611837,
+  -0.5345408911487406,
+  4.569244623544848
+ ],
+ "as if 26 dialogues|both|notes": [
+  5.96269749765138,
+  -0.7085879584604382,
+  12.640845936462567
+ ],
+ "as if 26 dialogues|both|middle": [
+  1.2014277211973696,
+  -3.121460102832275,
+  4.983922033540054
+ ],
+ "clocked": {
+  "0.6B": {
+   "questions": 40,
+   "slower than the formula": 23,
+   "slower by more than 10 percent of the formula": 16,
+   "slower by more than 20 percent of the formula": 4,
+   "largest excess over the formula, percent": 106.14345849788394,
+   "nine of ten end within this share of the formula": 1.1935906468775839,
+   "median of formula against clock, percent": -2.811282358720202,
+   "median size of the error, percent": 13.122514233903393
+  },
+  "1.7B": {
+   "questions": 40,
+   "slower than the formula": 22,
+   "slower by more than 10 percent of the formula": 5,
+   "slower by more than 20 percent of the formula": 3,
+   "largest excess over the formula, percent": 37.97708967781321,
+   "nine of ten end within this share of the formula": 1.1052032567493972,
+   "median of formula against clock, percent": -2.852116639362573,
+   "median size of the error, percent": 5.348041641595813
+  },
+  "4B": {
+   "questions": 40,
+   "slower than the formula": 24,
+   "slower by more than 10 percent of the formula": 14,
+   "slower by more than 20 percent of the formula": 6,
+   "largest excess over the formula, percent": 77.48861799739205,
+   "nine of ten end within this share of the formula": 1.2702402968907012,
+   "median of formula against clock, percent": -3.7631804839399985,
+   "median size of the error, percent": 10.66967324275368
+  }
+ }
+}

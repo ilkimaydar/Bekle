@@ -387,6 +387,44 @@
   ]
  },
  {
+  "name": "third",
+  "title": "How many points the rule is ahead on several-day questions if a third note had been a step: a file with time for three then gets the mean of its answers with two and with four (an estimate, counted after the test), with 95 percent intervals",
+  "source": "third.csv",
+  "columns": [
+   {
+    "field": "way",
+    "head": "The other way"
+   },
+   {
+    "field": "tested",
+    "head": "As tested",
+    "format": ".1f",
+    "interval": [
+     "tested_low",
+     "tested_high"
+    ]
+   },
+   {
+    "field": "rival",
+    "head": "The other way gets a third note",
+    "format": ".1f",
+    "interval": [
+     "rival_low",
+     "rival_high"
+    ]
+   },
+   {
+    "field": "both",
+    "head": "The rule gets one, too",
+    "format": ".1f",
+    "interval": [
+     "both_low",
+     "both_high"
+    ]
+   }
+  ]
+ },
+ {
   "name": "found",
   "title": "How often everything that a question needs is among the first notes of a search, percent (test: a note of every needed day; development: every needed note)",
   "source": "found.csv",

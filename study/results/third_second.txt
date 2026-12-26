@@ -1,0 +1,223 @@
+PASS level, several, rule: here 23.347, first program 23.352
+PASS level, several, rule, low end: here 18.816, first program 18.700
+PASS level, several, rule, high end: here 27.995, first program 28.000
+PASS level, several, rule, third note: here 23.575, first program 23.580
+PASS level, several, rule, third note, low end: here 18.988, first program 18.872
+PASS level, several, rule, third note, high end: here 28.293, first program 28.284
+PASS level, several, size two, as tested: here 22.288, first program 22.287
+PASS level, several, size two, as tested, low end: here 18.045, first program 17.925
+PASS level, several, size two, as tested, high end: here 26.657, first program 26.636
+PASS level, several, size, as tested: here 20.266, first program 20.262
+PASS level, several, size, as tested, low end: here 16.281, first program 16.183
+PASS level, several, size, as tested, high end: here 24.389, first program 24.365
+PASS level, several, size: here 20.634, first program 20.629
+PASS level, several, size, low end: here 16.586, first program 16.488
+PASS level, several, size, high end: here 24.837, first program 24.785
+PASS level, several, size two: here 22.743, first program 22.742
+PASS level, several, size two, low end: here 18.417, first program 18.299
+PASS level, several, size two, high end: here 27.206, first program 27.170
+PASS level, several, size three: here 23.403, first program 23.405
+PASS level, several, size three, low end: here 18.936, first program 18.798
+PASS level, several, size three, high end: here 28.015, first program 27.977
+PASS level, several, notes: here 19.810, first program 19.812
+PASS level, several, notes, low end: here 15.068, first program 14.988
+PASS level, several, notes, high end: here 24.755, first program 24.843
+PASS level, several, middle: here 21.741, first program 21.745
+PASS level, several, middle, low end: here 17.550, first program 17.468
+PASS level, several, middle, high end: here 26.001, first program 26.090
+PASS lead, rule as tested, several, size: here 2.713, first program 2.723
+PASS lead, rule as tested, several, size, low end: here 1.375, first program 1.366
+PASS lead, rule as tested, several, size, high end: here 4.069, first program 4.083
+PASS lead, rule as tested, several, size two: here 0.604, first program 0.610
+PASS lead, rule as tested, several, size two, low end: here -0.313, first program -0.301
+PASS lead, rule as tested, several, size two, high end: here 1.536, first program 1.539
+PASS lead, rule as tested, several, size three: here -0.056, first program -0.053
+PASS lead, rule as tested, several, size three, low end: here -0.424, first program -0.427
+PASS lead, rule as tested, several, size three, high end: here 0.318, first program 0.318
+PASS lead, rule as tested, several, notes: here 3.538, first program 3.539
+PASS lead, rule as tested, several, notes, low end: here -0.222, first program -0.205
+PASS lead, rule as tested, several, notes, high end: here 7.205, first program 7.178
+PASS lead, rule as tested, several, middle: here 1.606, first program 1.607
+PASS lead, rule as tested, several, middle, low end: here -0.558, first program -0.506
+PASS lead, rule as tested, several, middle, high end: here 3.776, first program 3.780
+PASS lead, both with a third note, several, size: here 2.941, first program 2.951
+PASS lead, both with a third note, several, size, low end: here 1.546, first program 1.553
+PASS lead, both with a third note, several, size, high end: here 4.344, first program 4.358
+PASS lead, both with a third note, several, size two: here 0.832, first program 0.838
+PASS lead, both with a third note, several, size two, low end: here -0.122, first program -0.118
+PASS lead, both with a third note, several, size two, high end: here 1.806, first program 1.808
+PASS lead, both with a third note, several, size three: here 0.172, first program 0.175
+PASS lead, both with a third note, several, size three, low end: here -0.225, first program -0.232
+PASS lead, both with a third note, several, size three, high end: here 0.574, first program 0.584
+PASS lead, both with a third note, several, notes: here 3.765, first program 3.767
+PASS lead, both with a third note, several, notes, low end: here 0.084, first program 0.085
+PASS lead, both with a third note, several, notes, high end: here 7.414, first program 7.360
+PASS lead, both with a third note, several, middle: here 1.834, first program 1.835
+PASS lead, both with a third note, several, middle, low end: here -0.367, first program -0.320
+PASS lead, both with a third note, several, middle, high end: here 4.042, first program 4.034
+PASS level, one, rule: here 50.384, first program 50.378
+PASS level, one, rule, low end: here 43.092, first program 43.124
+PASS level, one, rule, high end: here 57.497, first program 57.531
+PASS level, one, rule, third note: here 50.274, first program 50.264
+PASS level, one, rule, third note, low end: here 42.941, first program 43.000
+PASS level, one, rule, third note, high end: here 57.407, first program 57.410
+PASS level, one, size two, as tested: here 49.246, first program 49.244
+PASS level, one, size two, as tested, low end: here 41.990, first program 41.959
+PASS level, one, size two, as tested, high end: here 56.295, first program 56.258
+PASS level, one, size, as tested: here 48.193, first program 48.189
+PASS level, one, size, as tested, low end: here 40.919, first program 40.831
+PASS level, one, size, as tested, high end: here 55.259, first program 55.214
+PASS level, one, size: here 48.819, first program 48.817
+PASS level, one, size, low end: here 41.493, first program 41.465
+PASS level, one, size, high end: here 55.919, first program 55.875
+PASS level, one, size two: here 49.912, first program 49.911
+PASS level, one, size two, low end: here 42.592, first program 42.597
+PASS level, one, size two, high end: here 57.011, first program 56.995
+PASS level, one, size three: here 50.478, first program 50.473
+PASS level, one, size three, low end: here 43.156, first program 43.091
+PASS level, one, size three, high end: here 57.599, first program 57.612
+PASS level, one, notes: here 42.700, first program 42.700
+PASS level, one, notes, low end: here 35.230, first program 35.255
+PASS level, one, notes, high end: here 50.409, first program 50.339
+PASS level, one, middle: here 49.936, first program 49.935
+PASS level, one, middle, low end: here 42.616, first program 42.666
+PASS level, one, middle, high end: here 57.154, first program 57.214
+PASS lead, rule as tested, one, size: here 1.565, first program 1.561
+PASS lead, rule as tested, one, size, low end: here -0.847, first program -0.853
+PASS lead, rule as tested, one, size, high end: here 3.881, first program 3.830
+PASS lead, rule as tested, one, size two: here 0.472, first program 0.467
+PASS lead, rule as tested, one, size two, low end: here -1.069, first program -1.075
+PASS lead, rule as tested, one, size two, high end: here 1.978, first program 1.915
+PASS lead, rule as tested, one, size three: here -0.094, first program -0.095
+PASS lead, rule as tested, one, size three, low end: here -0.639, first program -0.622
+PASS lead, rule as tested, one, size three, high end: here 0.446, first program 0.427
+PASS lead, rule as tested, one, notes: here 7.684, first program 7.678
+PASS lead, rule as tested, one, notes, low end: here 1.505, first program 1.507
+PASS lead, rule as tested, one, notes, high end: here 13.759, first program 13.604
+PASS lead, rule as tested, one, middle: here 0.448, first program 0.443
+PASS lead, rule as tested, one, middle, low end: here -3.013, first program -3.074
+PASS lead, rule as tested, one, middle, high end: here 3.674, first program 3.659
+PASS lead, both with a third note, one, size: here 1.455, first program 1.447
+PASS lead, both with a third note, one, size, low end: here -1.139, first program -1.185
+PASS lead, both with a third note, one, size, high end: here 3.977, first program 3.909
+PASS lead, both with a third note, one, size two: here 0.362, first program 0.353
+PASS lead, both with a third note, one, size two, low end: here -1.429, first program -1.441
+PASS lead, both with a third note, one, size two, high end: here 2.089, first program 1.984
+PASS lead, both with a third note, one, size three: here -0.203, first program -0.209
+PASS lead, both with a third note, one, size three, low end: here -0.974, first program -0.991
+PASS lead, both with a third note, one, size three, high end: here 0.541, first program 0.503
+PASS lead, both with a third note, one, notes: here 7.574, first program 7.564
+PASS lead, both with a third note, one, notes, low end: here 1.462, first program 1.371
+PASS lead, both with a third note, one, notes, high end: here 13.565, first program 13.409
+PASS lead, both with a third note, one, middle: here 0.338, first program 0.329
+PASS lead, both with a third note, one, middle, low end: here -3.363, first program -3.441
+PASS lead, both with a third note, one, middle, high end: here 3.753, first program 3.756
+PASS level, both, rule: here 38.643, first program 38.641
+PASS level, both, rule, low end: here 33.968, first program 33.944
+PASS level, both, rule, high end: here 43.272, first program 43.371
+PASS level, both, rule, third note: here 38.679, first program 38.676
+PASS level, both, rule, third note, low end: here 33.986, first program 33.990
+PASS level, both, rule, third note, high end: here 43.318, first program 43.393
+PASS level, both, size two, as tested: here 37.538, first program 37.537
+PASS level, both, size two, as tested, low end: here 32.955, first program 32.925
+PASS level, both, size two, as tested, high end: here 42.045, first program 42.086
+PASS level, both, size, as tested: here 36.065, first program 36.061
+PASS level, both, size, as tested, low end: here 31.524, first program 31.500
+PASS level, both, size, as tested, high end: here 40.567, first program 40.602
+PASS level, both, size: here 36.579, first program 36.576
+PASS level, both, size, low end: here 31.988, first program 31.981
+PASS level, both, size, high end: here 41.124, first program 41.137
+PASS level, both, size two: here 38.113, first program 38.112
+PASS level, both, size two, low end: here 33.469, first program 33.456
+PASS level, both, size two, high end: here 42.678, first program 42.722
+PASS level, both, size three: here 38.720, first program 38.718
+PASS level, both, size three, low end: here 34.026, first program 34.014
+PASS level, both, size three, high end: here 43.348, first program 43.436
+PASS level, both, notes: here 32.759, first program 32.760
+PASS level, both, notes, low end: here 28.360, first program 28.288
+PASS level, both, notes, high end: here 37.341, first program 37.361
+PASS level, both, middle: here 37.692, first program 37.693
+PASS level, both, middle, low end: here 32.917, first program 32.907
+PASS level, both, middle, high end: here 42.488, first program 42.477
+PASS lead, rule as tested, both, size: here 2.064, first program 2.065
+PASS lead, rule as tested, both, size, low end: here 0.615, first program 0.657
+PASS lead, rule as tested, both, size, high end: here 3.468, first program 3.469
+PASS lead, rule as tested, both, size two: here 0.530, first program 0.529
+PASS lead, rule as tested, both, size two, low end: here -0.445, first program -0.415
+PASS lead, rule as tested, both, size two, high end: here 1.487, first program 1.474
+PASS lead, rule as tested, both, size three: here -0.077, first program -0.077
+PASS lead, rule as tested, both, size three, low end: here -0.435, first program -0.420
+PASS lead, rule as tested, both, size three, high end: here 0.281, first program 0.278
+PASS lead, rule as tested, both, notes: here 5.883, first program 5.881
+PASS lead, rule as tested, both, notes, low end: here 2.246, first program 2.184
+PASS lead, rule as tested, both, notes, high end: here 9.521, first program 9.600
+PASS lead, rule as tested, both, middle: here 0.951, first program 0.948
+PASS lead, rule as tested, both, middle, low end: here -1.274, first program -1.281
+PASS lead, rule as tested, both, middle, high end: here 3.059, first program 3.011
+PASS lead, both with a third note, both, size: here 2.100, first program 2.100
+PASS lead, both with a third note, both, size, low end: here 0.587, first program 0.613
+PASS lead, both with a third note, both, size, high end: here 3.588, first program 3.579
+PASS lead, both with a third note, both, size two: here 0.566, first program 0.564
+PASS lead, both with a third note, both, size two, low end: here -0.508, first program -0.488
+PASS lead, both with a third note, both, size two, high end: here 1.620, first program 1.605
+PASS lead, both with a third note, both, size three: here -0.040, first program -0.042
+PASS lead, both with a third note, both, size three, low end: here -0.498, first program -0.488
+PASS lead, both with a third note, both, size three, high end: here 0.408, first program 0.402
+PASS lead, both with a third note, both, notes: here 5.920, first program 5.915
+PASS lead, both with a third note, both, notes, low end: here 2.309, first program 2.255
+PASS lead, both with a third note, both, notes, high end: here 9.533, first program 9.603
+PASS lead, both with a third note, both, middle: here 0.988, first program 0.983
+PASS lead, both with a third note, both, middle, low end: here -1.337, first program -1.357
+PASS lead, both with a third note, both, middle, high end: here 3.181, first program 3.108
+PASS as if 26 dialogues, several, size: here 3.081, first program 3.089
+PASS as if 26 dialogues, several, size, low end: here 0.473, first program 0.521
+PASS as if 26 dialogues, several, size, high end: here 5.719, first program 5.748
+PASS as if 26 dialogues, several, size two: here 1.060, first program 1.064
+PASS as if 26 dialogues, several, size two, low end: here -0.783, first program -0.737
+PASS as if 26 dialogues, several, size two, high end: here 2.956, first program 2.974
+PASS as if 26 dialogues, several, size with a third note: here 2.713, first program 2.723
+PASS as if 26 dialogues, several, size with a third note, low end: here 0.273, first program 0.311
+PASS as if 26 dialogues, several, size with a third note, high end: here 5.220, first program 5.216
+PASS as if 26 dialogues, several, notes: here 3.651, first program 3.653
+PASS as if 26 dialogues, several, notes, low end: here -3.122, first program -3.164
+PASS as if 26 dialogues, several, notes, high end: here 10.265, first program 10.238
+PASS as if 26 dialogues, several, middle: here 1.823, first program 1.822
+PASS as if 26 dialogues, several, middle, low end: here -2.149, first program -2.197
+PASS as if 26 dialogues, several, middle, high end: here 5.870, first program 5.744
+PASS as if 26 dialogues, one, size: here 2.191, first program 2.189
+PASS as if 26 dialogues, one, size, low end: here -2.705, first program -2.670
+PASS as if 26 dialogues, one, size, high end: here 6.846, first program 6.713
+PASS as if 26 dialogues, one, size two: here 1.138, first program 1.134
+PASS as if 26 dialogues, one, size two, low end: here -2.255, first program -2.202
+PASS as if 26 dialogues, one, size two, high end: here 4.423, first program 4.369
+PASS as if 26 dialogues, one, size with a third note: here 1.565, first program 1.561
+PASS as if 26 dialogues, one, size with a third note, low end: here -2.860, first program -2.868
+PASS as if 26 dialogues, one, size with a third note, high end: here 5.750, first program 5.600
+PASS as if 26 dialogues, one, notes: here 7.744, first program 7.736
+PASS as if 26 dialogues, one, notes, low end: here -3.661, first program -3.727
+PASS as if 26 dialogues, one, notes, high end: here 18.731, first program 18.859
+PASS as if 26 dialogues, one, middle: here 0.729, first program 0.725
+PASS as if 26 dialogues, one, middle, low end: here -5.884, first program -5.946
+PASS as if 26 dialogues, one, middle, high end: here 6.564, first program 6.663
+PASS as if 26 dialogues, both, size: here 2.577, first program 2.580
+PASS as if 26 dialogues, both, size, low end: here -0.321, first program -0.282
+PASS as if 26 dialogues, both, size, high end: here 5.370, first program 5.362
+PASS as if 26 dialogues, both, size two: here 1.104, first program 1.104
+PASS as if 26 dialogues, both, size two, low end: here -0.986, first program -0.961
+PASS as if 26 dialogues, both, size two, high end: here 3.149, first program 3.153
+PASS as if 26 dialogues, both, size with a third note: here 2.064, first program 2.065
+PASS as if 26 dialogues, both, size with a third note, low end: here -0.571, first program -0.535
+PASS as if 26 dialogues, both, size with a third note, high end: here 4.590, first program 4.569
+PASS as if 26 dialogues, both, notes: here 5.966, first program 5.963
+PASS as if 26 dialogues, both, notes, low end: here -0.687, first program -0.709
+PASS as if 26 dialogues, both, notes, high end: here 12.591, first program 12.641
+PASS as if 26 dialogues, both, middle: here 1.204, first program 1.201
+PASS as if 26 dialogues, both, middle, low end: here -3.052, first program -3.121
+PASS as if 26 dialogues, both, middle, high end: here 5.005, first program 4.984
+estimate: 72 pairs, largest difference 0.010 (level, one, rule, third note)
+end of an interval: 144 pairs, largest difference 0.156 (lead, both with a third note, one, notes)
+clear in one count and open in the other: none
+PASS answers by the clock, 0.6B: 23 of 40 slower than the formula, 4 by more than 20 percent
+PASS answers by the clock, 1.7B: 22 of 40 slower than the formula, 3 by more than 20 percent
+PASS answers by the clock, 4B: 24 of 40 slower than the formula, 6 by more than 20 percent
+219 of 219 numbers agree

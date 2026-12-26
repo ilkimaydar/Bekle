@@ -1,0 +1,6 @@
+way,tested,tested_low,tested_high,rival,rival_low,rival_high,both,both_low,both_high
+the largest file that has time for one note,3.089,1.656,4.519,2.723,1.366,4.083,2.951,1.553,4.358
+the largest file that has time for two notes,1.064,0.05,2.083,0.61,-0.301,1.539,0.838,-0.118,1.808
+the largest file that has time for three notes (an estimate),,,,-0.053,-0.427,0.318,0.175,-0.232,0.584
+always the 0.6B file,3.653,-0.08,7.274,3.539,-0.205,7.178,3.767,0.085,7.36
+always the 1.7B file,1.822,-0.318,4.019,1.607,-0.506,3.78,1.835,-0.32,4.034

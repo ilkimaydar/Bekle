@@ -102,7 +102,7 @@ We let this part run once on Google Colab with the three real files (26 December
 
 ## What we measured
 
-Three sizes of Qwen3 answered. The files 1.7B and 4B are compressed to 4 bits and 0.6B to 8 bits, so the small one differs from the others in more than its size. Twenty-six people had written the notes, as parts of 85 long conversations. A question with its closing words has 61 tokens, a note 42. Rule, programs and the way of counting were sealed with checksums before any question of this collection was opened. Right answers in percent, averaged over all waits from 1.3 to 16.7 seconds:
+Three sizes of Qwen3 answered. The files 1.7B and 4B are compressed to 4 bits and 0.6B to 8 bits, so the small one differs from the others in more than its size. Twenty-six people had written the notes in Russian, as parts of 85 long conversations; we used their English machine translation, which people had checked. A question with its closing words has 61 tokens, a note 42. Rule, programs and the way of counting were sealed with checksums before a question of this collection was opened for this study; our group had used the collection before for another question. Right answers in percent, averaged over all waits from 1.3 to 16.7 seconds:
 
 | what the seconds are spent on | several-day questions | points behind | one-day questions | points behind |
 |---|---|---|---|---|
@@ -117,7 +117,7 @@ Three sizes of Qwen3 answered. The files 1.7B and 4B are compressed to 4 bits an
 
 In brackets: 95 percent intervals; a lead is clear if its whole interval lies above zero. We had asked for a clear lead over two habits at once on several-day questions, over the largest file and over more notes. One of the two is clear, so the test was **not passed**; what we had claimed does not hold as a whole. The rows with two and three notes show where the clear lead comes from. No file ever read three notes: the two rows with an estimate were made after the test, with the mean of two and four. With it the lead over the largest file stays clear (2.7 points, 1.4 to 4.1), and the one over a file with time for two notes does not. All tables: [`results_bekle/tables/tables.md`](results_bekle/tables/tables.md).
 
-**Where the habits lose.** The largest file loses at middle waits, when it has just enough time for one or two notes. The small file loses at long waits: it hardly gains from what comes after its first four notes. Above 6.8 seconds it was 7.5 points behind.
+**Where the habits lose.** The largest file loses at middle waits, when it has just enough time for one or two notes. The small file loses at long waits: it hardly gains from what comes after its first four notes. Above 6.8 seconds it was 7.5 points behind on questions over several days (counted after the test).
 
 **On other computers** (calculated: the same answers, every speed a third or three times as high). On a machine a third as fast the middle file falls clearly behind, by 1.7 points on several-day questions; on one three times as fast the small file does, by 7.5. If you keep one file for ever, you have to know which one fits your machine. That is what the rule reads off the speeds.
 
@@ -135,7 +135,7 @@ Often a file says that it does not know. The rule gave a wrong answer to 45 of 1
 ## Where it does not help
 
 * **It does not make the answers good.** Even the rule is right on 23 of 100 questions that need several days and on 50 of 100 that need one. Everything needed is among the first four notes for at most 45 and 79 of 100 (the collection names the days of the needed notes, not the notes): where reading is no trouble, show the notes themselves, that costs no wait.
-* **At some waits another way is better.** Between 2.6 and 6.8 seconds the middle file alone was two points ahead of the rule on one-day questions.
+* **At some waits another way may be better.** Between 2.6 and 6.8 seconds the middle file alone was two points ahead of the rule on one-day questions; that lead is open (counted after the test).
 * **One family, one server.** Three sizes of Qwen3 on eight threads of a rented AMD EPYC 7B12. Whether a phone or a laptop slows all three down alike has to be measured there. The seconds come from measured speeds; on 40 whole questions they missed the clock by 5 to 13 percent in the median. The error has a side: for 69 of 120 answers the clock showed more than the formula, and for 13 of these at least a fifth more (a count made after the test). The answers of the test were not clocked.
 * **Short notes.** With pages in place of notes of 42 tokens four of them cost far more time, and every limit moves: say `--note 300`. Four may also hold too little: in a third collection (LoCoMo, counted only) everything needed was among them for 6 of 100 several-day questions.
 * **Four was found by looking** at other questions and then tested. With two or with eight in its place the rule was right about a point less often on several-day questions; the first of these differences is just clear as tested and open with the estimated third note, the second is open. By the same estimate three would have done as well as four. For other models or languages another number may be right.

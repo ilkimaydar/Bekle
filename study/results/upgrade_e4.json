@@ -1,0 +1,310 @@
+{
+ "ratios": {
+  "0.6B": {
+   "n": 40,
+   "median": 1.0289,
+   "p90": 1.1936,
+   "most": 2.0614,
+   "share above 1": 57.5
+  },
+  "1.7B": {
+   "n": 40,
+   "median": 1.0294,
+   "p90": 1.1052,
+   "most": 1.3798,
+   "share above 1": 55.0
+  },
+  "4B": {
+   "n": 40,
+   "median": 1.0391,
+   "p90": 1.2702,
+   "most": 1.7749,
+   "share above 1": 60.0
+  }
+ },
+ "margin 0": {
+  "level": {
+   "rule": {
+    "several-day": 20.158,
+    "one-day": 43.4773,
+    "all": 33.3502
+   },
+   "Size-First": {
+    "several-day": 17.2241,
+    "one-day": 40.6979,
+    "all": 30.5037
+   },
+   "Notes-Only": {
+    "several-day": 17.8097,
+    "one-day": 38.5213,
+    "all": 29.5266
+   },
+   "Fixed-Middle": {
+    "several-day": 20.0053,
+    "one-day": 46.0818,
+    "all": 34.7573
+   }
+  },
+  "on time, percent of answers": {
+   "rule": {
+    "several-day": 86.0762,
+    "one-day": 86.1894
+   },
+   "Size-First": {
+    "several-day": 83.8738,
+    "one-day": 83.8265
+   },
+   "Notes-Only": {
+    "several-day": 90.3383,
+    "one-day": 90.3018
+   },
+   "Fixed-Middle": {
+    "several-day": 92.7468,
+    "one-day": 92.6632
+   }
+  },
+  "lead": {
+   "Size-First": {
+    "several-day": [
+     2.9339,
+     1.725,
+     4.1476
+    ],
+    "one-day": [
+     2.7794,
+     0.4845,
+     4.9316
+    ],
+    "all": [
+     2.8465,
+     1.4872,
+     4.1857
+    ]
+   },
+   "Notes-Only": {
+    "several-day": [
+     2.3483,
+     -1.086,
+     5.6669
+    ],
+    "one-day": [
+     4.956,
+     -0.6624,
+     10.3021
+    ],
+    "all": [
+     3.8235,
+     0.5081,
+     7.168
+    ]
+   },
+   "Fixed-Middle": {
+    "several-day": [
+     0.1527,
+     -1.7434,
+     2.0677
+    ],
+    "one-day": [
+     -2.6045,
+     -5.7962,
+     0.2917
+    ],
+    "all": [
+     -1.4071,
+     -3.4574,
+     0.4644
+    ]
+   }
+  }
+ },
+ "margin 0.1": {
+  "level": {
+   "rule": {
+    "several-day": 21.4468,
+    "one-day": 46.3022,
+    "all": 35.508
+   },
+   "Size-First": {
+    "several-day": 18.2377,
+    "one-day": 43.7097,
+    "all": 32.6477
+   },
+   "Notes-Only": {
+    "several-day": 18.6105,
+    "one-day": 40.0361,
+    "all": 30.7314
+   },
+   "Fixed-Middle": {
+    "several-day": 20.3969,
+    "one-day": 47.1686,
+    "all": 35.5422
+   }
+  },
+  "on time, percent of answers": {
+   "rule": {
+    "several-day": 93.7803,
+    "one-day": 93.8241
+   },
+   "Size-First": {
+    "several-day": 92.6203,
+    "one-day": 92.5954
+   },
+   "Notes-Only": {
+    "several-day": 95.1546,
+    "one-day": 95.1396
+   },
+   "Fixed-Middle": {
+    "several-day": 97.5644,
+    "one-day": 97.5489
+   }
+  },
+  "lead": {
+   "Size-First": {
+    "several-day": [
+     3.2091,
+     1.8373,
+     4.5768
+    ],
+    "one-day": [
+     2.5925,
+     0.056,
+     5.0118
+    ],
+    "all": [
+     2.8603,
+     1.3623,
+     4.3289
+    ]
+   },
+   "Notes-Only": {
+    "several-day": [
+     2.8364,
+     -0.6172,
+     6.1811
+    ],
+    "one-day": [
+     6.2661,
+     0.6421,
+     11.6201
+    ],
+    "all": [
+     4.7766,
+     1.4323,
+     8.1379
+    ]
+   },
+   "Fixed-Middle": {
+    "several-day": [
+     1.0499,
+     -0.8545,
+     2.9919
+    ],
+    "one-day": [
+     -0.8664,
+     -4.1883,
+     2.1267
+    ],
+    "all": [
+     -0.0342,
+     -2.1271,
+     1.881
+    ]
+   }
+  }
+ },
+ "margin 0.25": {
+  "level": {
+   "rule": {
+    "several-day": 21.5238,
+    "one-day": 46.3945,
+    "all": 35.5936
+   },
+   "Size-First": {
+    "several-day": 18.1332,
+    "one-day": 43.8861,
+    "all": 32.7021
+   },
+   "Notes-Only": {
+    "several-day": 18.793,
+    "one-day": 40.1352,
+    "all": 30.8667
+   },
+   "Fixed-Middle": {
+    "several-day": 19.6076,
+    "one-day": 45.5368,
+    "all": 34.2762
+   }
+  },
+  "on time, percent of answers": {
+   "rule": {
+    "several-day": 97.9151,
+    "one-day": 97.9
+   },
+   "Size-First": {
+    "several-day": 97.2992,
+    "one-day": 97.2769
+   },
+   "Notes-Only": {
+    "several-day": 98.3784,
+    "one-day": 98.3612
+   },
+   "Fixed-Middle": {
+    "several-day": 99.2949,
+    "one-day": 99.2933
+   }
+  },
+  "lead": {
+   "Size-First": {
+    "several-day": [
+     3.3906,
+     1.9449,
+     4.8244
+    ],
+    "one-day": [
+     2.5084,
+     -0.1703,
+     5.0613
+    ],
+    "all": [
+     2.8915,
+     1.3253,
+     4.439
+    ]
+   },
+   "Notes-Only": {
+    "several-day": [
+     2.7308,
+     -0.5787,
+     5.9634
+    ],
+    "one-day": [
+     6.2593,
+     0.8833,
+     11.3935
+    ],
+    "all": [
+     4.7269,
+     1.5448,
+     7.9361
+    ]
+   },
+   "Fixed-Middle": {
+    "several-day": [
+     1.9162,
+     0.0962,
+     3.8145
+    ],
+    "one-day": [
+     0.8577,
+     -2.3945,
+     3.8172
+    ],
+    "all": [
+     1.3174,
+     -0.7143,
+     3.2004
+    ]
+   }
+  }
+ }
+}

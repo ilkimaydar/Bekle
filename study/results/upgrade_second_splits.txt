@@ -1,0 +1,50 @@
+notes of the dialogue | at most the median | Size-First | questions 149 | lead 3.0672 [0.7765, 5.3713] | first 3.0705 [0.7675, 5.4178] | clear True / True
+notes of the dialogue | at most the median | Notes-Only | questions 149 | lead 5.3504 [-0.6183, 11.3249] | first 5.3456 [-0.5218, 11.1461] | clear False / False
+notes of the dialogue | at most the median | Fixed-Middle | questions 149 | lead 1.8975 [-1.1390, 4.7243] | first 1.8926 [-1.0255, 4.7444] | clear False / False
+notes of the dialogue | above the median | Size-First | questions 139 | lead 3.0962 [1.3462, 4.9590] | first 3.1097 [1.3491, 4.9771] | clear True / True
+notes of the dialogue | above the median | Notes-Only | questions 139 | lead 1.8296 [-2.6038, 6.2801] | first 1.8381 [-2.6627, 6.0645] | clear False / False
+notes of the dialogue | above the median | Fixed-Middle | questions 139 | lead 1.7432 [-1.4791, 5.2271] | first 1.7464 [-1.4571, 5.3235] | clear False / False
+length of the sixteen best notes | at most the median | Size-First | questions 150 | lead 2.6135 [0.6741, 4.6216] | first 2.6250 [0.6995, 4.6234] | clear True / True
+length of the sixteen best notes | at most the median | Notes-Only | questions 150 | lead 3.1455 [-1.2158, 7.6018] | first 3.1483 [-1.0944, 7.6292] | clear False / False
+length of the sixteen best notes | at most the median | Fixed-Middle | questions 150 | lead 2.1842 [-1.0628, 5.5716] | first 2.1867 [-1.0047, 5.7038] | clear False / False
+length of the sixteen best notes | above the median | Size-First | questions 138 | lead 3.5895 [1.6342, 5.7886] | first 3.5942 [1.6466, 5.7021] | clear True / True
+length of the sixteen best notes | above the median | Notes-Only | questions 138 | lead 4.2007 [-1.9634, 10.1606] | first 4.2011 [-1.9710, 9.9257] | clear False / False
+length of the sixteen best notes | above the median | Fixed-Middle | questions 138 | lead 1.4304 [-1.7275, 4.3120] | first 1.4257 [-1.7214, 4.2402] | clear False / False
+ok lead | notes of the dialogue | at most the median | Size-First | 0 | here 3.0672 first 3.0705
+ok interval end | notes of the dialogue | at most the median | Size-First | 1 | here 0.7765 first 0.7675
+ok interval end | notes of the dialogue | at most the median | Size-First | 2 | here 5.3713 first 5.4178
+ok lead | notes of the dialogue | at most the median | Notes-Only | 0 | here 5.3504 first 5.3456
+ok interval end | notes of the dialogue | at most the median | Notes-Only | 1 | here -0.6183 first -0.5218
+ok interval end | notes of the dialogue | at most the median | Notes-Only | 2 | here 11.3249 first 11.1461
+ok lead | notes of the dialogue | at most the median | Fixed-Middle | 0 | here 1.8975 first 1.8926
+ok interval end | notes of the dialogue | at most the median | Fixed-Middle | 1 | here -1.1390 first -1.0255
+ok interval end | notes of the dialogue | at most the median | Fixed-Middle | 2 | here 4.7243 first 4.7444
+ok lead | notes of the dialogue | above the median | Size-First | 0 | here 3.0962 first 3.1097
+ok interval end | notes of the dialogue | above the median | Size-First | 1 | here 1.3462 first 1.3491
+ok interval end | notes of the dialogue | above the median | Size-First | 2 | here 4.9590 first 4.9771
+ok lead | notes of the dialogue | above the median | Notes-Only | 0 | here 1.8296 first 1.8381
+ok interval end | notes of the dialogue | above the median | Notes-Only | 1 | here -2.6038 first -2.6627
+ok interval end | notes of the dialogue | above the median | Notes-Only | 2 | here 6.2801 first 6.0645
+ok lead | notes of the dialogue | above the median | Fixed-Middle | 0 | here 1.7432 first 1.7464
+ok interval end | notes of the dialogue | above the median | Fixed-Middle | 1 | here -1.4791 first -1.4571
+ok interval end | notes of the dialogue | above the median | Fixed-Middle | 2 | here 5.2271 first 5.3235
+ok lead | length of the sixteen best notes | at most the median | Size-First | 0 | here 2.6135 first 2.6250
+ok interval end | length of the sixteen best notes | at most the median | Size-First | 1 | here 0.6741 first 0.6995
+ok interval end | length of the sixteen best notes | at most the median | Size-First | 2 | here 4.6216 first 4.6234
+ok lead | length of the sixteen best notes | at most the median | Notes-Only | 0 | here 3.1455 first 3.1483
+ok interval end | length of the sixteen best notes | at most the median | Notes-Only | 1 | here -1.2158 first -1.0944
+ok interval end | length of the sixteen best notes | at most the median | Notes-Only | 2 | here 7.6018 first 7.6292
+ok lead | length of the sixteen best notes | at most the median | Fixed-Middle | 0 | here 2.1842 first 2.1867
+ok interval end | length of the sixteen best notes | at most the median | Fixed-Middle | 1 | here -1.0628 first -1.0047
+ok interval end | length of the sixteen best notes | at most the median | Fixed-Middle | 2 | here 5.5716 first 5.7038
+ok lead | length of the sixteen best notes | above the median | Size-First | 0 | here 3.5895 first 3.5942
+ok interval end | length of the sixteen best notes | above the median | Size-First | 1 | here 1.6342 first 1.6466
+ok interval end | length of the sixteen best notes | above the median | Size-First | 2 | here 5.7886 first 5.7021
+ok lead | length of the sixteen best notes | above the median | Notes-Only | 0 | here 4.2007 first 4.2011
+ok interval end | length of the sixteen best notes | above the median | Notes-Only | 1 | here -1.9634 first -1.9710
+ok interval end | length of the sixteen best notes | above the median | Notes-Only | 2 | here 10.1606 first 9.9257
+ok lead | length of the sixteen best notes | above the median | Fixed-Middle | 0 | here 1.4304 first 1.4257
+ok interval end | length of the sixteen best notes | above the median | Fixed-Middle | 1 | here -1.7275 first -1.7214
+ok interval end | length of the sixteen best notes | above the median | Fixed-Middle | 2 | here 4.3120 first 4.2402
+largest difference by group: {'lead': 0.0135, 'interval end': 0.2349}
+lines: 36 | DIFFERENT: 0

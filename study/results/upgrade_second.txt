@@ -1,0 +1,511 @@
+ok check | several-day Size-First 0 | here 3.0812 first 3.0894
+ok interval | several-day Size-First 1 | here 1.6711 first 1.6560
+ok interval | several-day Size-First 2 | here 4.5196 first 4.5194
+ok check | several-day Notes-Only 0 | here 3.6511 first 3.6528
+ok interval | several-day Notes-Only 1 | here -0.0579 first -0.0801
+ok interval | several-day Notes-Only 2 | here 7.2467 first 7.2739
+ok check | several-day Fixed-Middle 0 | here 1.8230 first 1.8220
+ok interval | several-day Fixed-Middle 1 | here -0.3532 first -0.3184
+ok interval | several-day Fixed-Middle 2 | here 4.0446 first 4.0188
+ok check | one-day Size-First 0 | here 2.1906 first 2.1891
+ok interval | one-day Size-First 1 | here -0.4809 first -0.4658
+ok interval | one-day Size-First 2 | here 4.7568 first 4.7151
+ok check | one-day Notes-Only 0 | here 7.7439 first 7.7359
+ok interval | one-day Notes-Only 1 | here 1.4846 first 1.5411
+ok interval | one-day Notes-Only 2 | here 13.8051 first 13.6210
+ok check | one-day Fixed-Middle 0 | here 0.7293 first 0.7250
+ok interval | one-day Fixed-Middle 1 | here -2.7989 first -2.8645
+ok interval | one-day Fixed-Middle 2 | here 3.9377 first 4.0308
+ok check | all Size-First 0 | here 2.5774 first 2.5801
+ok interval | all Size-First 1 | here 1.0118 first 1.0143
+ok interval | all Size-First 2 | here 4.1447 first 4.1369
+ok check | all Notes-Only 0 | here 5.9664 first 5.9627
+ok interval | all Notes-Only 1 | here 2.2658 first 2.2814
+ok interval | all Notes-Only 2 | here 9.5580 first 9.6703
+ok check | all Fixed-Middle 0 | here 1.2043 first 1.2014
+ok interval | all Fixed-Middle 1 | here -1.1000 first -1.0603
+ok interval | all Fixed-Middle 2 | here 3.3096 first 3.3045
+ok E1 | rule several-day correct, every day read | here 19.5468 first 19.5512
+ok E1 | rule several-day correct although a day is missing | here 3.8006 first 3.8003
+ok E1 | rule several-day refused, a day missing | here 26.2467 first 26.2396
+ok E1 | rule several-day refused, every day read | here 4.6479 first 4.6467
+ok E1 | rule several-day wrong, a day missing | here 21.4247 first 21.4253
+ok E1 | rule several-day wrong, every day read | here 23.3039 first 23.3064
+ok E1 | rule several-day no plan fits | here 1.0292 first 1.0304
+ok E1 | rule one-day correct, every day read | here 49.4904 first 49.4844
+ok E1 | rule one-day correct although a day is missing | here 0.8937 first 0.8937
+ok E1 | rule one-day refused, a day missing | here 12.3277 first 12.3297
+ok E1 | rule one-day refused, every day read | here 13.2271 first 13.2250
+ok E1 | rule one-day wrong, a day missing | here 5.3076 first 5.3078
+ok E1 | rule one-day wrong, every day read | here 18.4379 first 18.4438
+ok E1 | rule one-day no plan fits | here 0.3155 first 0.3156
+ok E1 | Size-First several-day correct, every day read | here 15.8349 first 15.8307
+ok E1 | Size-First several-day correct although a day is missing | here 4.4313 first 4.4314
+ok E1 | Size-First several-day refused, a day missing | here 34.1812 first 34.1858
+ok E1 | Size-First several-day refused, every day read | here 3.7511 first 3.7500
+ok E1 | Size-First several-day wrong, a day missing | here 25.9142 first 25.9141
+ok E1 | Size-First several-day wrong, every day read | here 14.8581 first 14.8576
+ok E1 | Size-First several-day no plan fits | here 1.0292 first 1.0304
+ok E1 | Size-First one-day correct, every day read | here 47.4637 first 47.4594
+ok E1 | Size-First one-day correct although a day is missing | here 0.7297 first 0.7297
+ok E1 | Size-First one-day refused, a day missing | here 16.1335 first 16.1359
+ok E1 | Size-First one-day refused, every day read | here 13.0024 first 13.0062
+ok E1 | Size-First one-day wrong, a day missing | here 5.4830 first 5.4875
+ok E1 | Size-First one-day wrong, every day read | here 16.8721 first 16.8656
+ok E1 | Size-First one-day no plan fits | here 0.3155 first 0.3156
+ok E1 | Notes-Only several-day correct, every day read | here 16.1010 first 16.1016
+ok E1 | Notes-Only several-day correct although a day is missing | here 3.5954 first 3.5972
+ok E1 | Notes-Only several-day refused, a day missing | here 21.1348 first 21.1363
+ok E1 | Notes-Only several-day refused, every day read | here 10.3684 first 10.3672
+ok E1 | Notes-Only several-day wrong, a day missing | here 19.3639 first 19.3594
+ok E1 | Notes-Only several-day wrong, every day read | here 28.1502 first 28.1519
+ok E1 | Notes-Only several-day no plan fits | here 1.2863 first 1.2865
+ok E1 | Notes-Only one-day correct, every day read | here 42.0342 first 42.0359
+ok E1 | Notes-Only one-day correct although a day is missing | here 0.6061 first 0.6063
+ok E1 | Notes-Only one-day refused, a day missing | here 7.5474 first 7.5484
+ok E1 | Notes-Only one-day refused, every day read | here 22.1844 first 22.1781
+ok E1 | Notes-Only one-day wrong, a day missing | here 6.8328 first 6.8344
+ok E1 | Notes-Only one-day wrong, every day read | here 19.8926 first 19.8937
+ok E1 | Notes-Only one-day no plan fits | here 0.9026 first 0.9031
+ok E1 | Fixed-Middle several-day correct, every day read | here 17.2996 first 17.3047
+ok E1 | Fixed-Middle several-day correct although a day is missing | here 4.2248 first 4.2248
+ok E1 | Fixed-Middle several-day refused, a day missing | here 21.4666 first 21.4688
+ok E1 | Fixed-Middle several-day refused, every day read | here 2.9315 first 2.9314
+ok E1 | Fixed-Middle several-day wrong, a day missing | here 25.6188 first 25.6215
+ok E1 | Fixed-Middle several-day wrong, every day read | here 26.8980 first 26.8889
+ok E1 | Fixed-Middle several-day no plan fits | here 1.5607 first 1.5599
+ok E1 | Fixed-Middle one-day correct, every day read | here 49.2613 first 49.2594
+ok E1 | Fixed-Middle one-day correct although a day is missing | here 0.3936 first 0.3937
+ok E1 | Fixed-Middle one-day refused, a day missing | here 11.8737 first 11.8781
+ok E1 | Fixed-Middle one-day refused, every day read | here 8.3060 first 8.3047
+ok E1 | Fixed-Middle one-day wrong, a day missing | here 5.4843 first 5.4859
+ok E1 | Fixed-Middle one-day wrong, every day read | here 23.8273 first 23.8281
+ok E1 | Fixed-Middle one-day no plan fits | here 0.8539 first 0.8500
+ok E1 | split Size-First several-day missed | here 3.6311 first 3.6372
+ok E1 | split Size-First several-day had | here -0.5499 first -0.5477
+ok E1 | split Size-First one-day missed | here 1.9844 first 1.9828
+ok E1 | split Size-First one-day had | here 0.2062 first 0.2063
+ok E1 | split Notes-Only several-day missed | here -0.5334 first -0.5347
+ok E1 | split Notes-Only several-day had | here 4.1844 first 4.1875
+ok E1 | split Notes-Only one-day missed | here 0.2109 first 0.2109
+ok E1 | split Notes-Only one-day had | here 7.5329 first 7.5250
+ok E1 | split Fixed-Middle several-day missed | here 0.5036 first 0.5052
+ok E1 | split Fixed-Middle several-day had | here 1.3194 first 1.3168
+ok E1 | split Fixed-Middle one-day missed | here 0.9468 first 0.9422
+ok E1 | split Fixed-Middle one-day had | here -0.2176 first -0.2172
+ok E2 | log 1.3-8 Size-First several-day | here 4.2347 first 4.2335
+ok interval | E2 log 1.3-8 Size-First several-day low | here 2.3251 first 2.2813
+ok E2 | log 1.3-8 Size-First one-day | here 3.1261 first 3.1234
+ok interval | E2 log 1.3-8 Size-First one-day low | here -0.3236 first -0.3732
+ok E2 | log 1.3-8 Size-First all | here 3.6076 first 3.6055
+ok interval | E2 log 1.3-8 Size-First all low | here 1.5742 first 1.5811
+ok E2 | log 1.3-8 Notes-Only several-day | here 1.8438 first 1.8438
+ok interval | E2 log 1.3-8 Notes-Only several-day low | here -1.6079 first -1.6194
+ok E2 | log 1.3-8 Notes-Only one-day | here 5.8756 first 5.8656
+ok interval | E2 log 1.3-8 Notes-Only one-day low | here 0.3061 first 0.4093
+ok E2 | log 1.3-8 Notes-Only all | here 4.1246 first 4.1190
+ok interval | E2 log 1.3-8 Notes-Only all low | here 0.8391 first 0.8667
+ok E2 | log 1.3-8 Fixed-Middle several-day | here 1.6258 first 1.6250
+ok interval | E2 log 1.3-8 Fixed-Middle several-day low | here 0.1137 first 0.1326
+ok E2 | log 1.3-8 Fixed-Middle one-day | here -0.6503 first -0.6625
+ok interval | E2 log 1.3-8 Fixed-Middle one-day low | here -3.7908 first -3.8478
+ok E2 | log 1.3-8 Fixed-Middle all | here 0.3381 first 0.3309
+ok interval | E2 log 1.3-8 Fixed-Middle all low | here -1.5936 first -1.5549
+ok E2 | log 1.3-16.7 Size-First several-day | here 3.0812 first 3.0894
+ok interval | E2 log 1.3-16.7 Size-First several-day low | here 1.6711 first 1.6560
+ok E2 | log 1.3-16.7 Size-First one-day | here 2.1906 first 2.1891
+ok interval | E2 log 1.3-16.7 Size-First one-day low | here -0.4809 first -0.4658
+ok E2 | log 1.3-16.7 Size-First all | here 2.5774 first 2.5801
+ok interval | E2 log 1.3-16.7 Size-First all low | here 1.0118 first 1.0143
+ok E2 | log 1.3-16.7 Notes-Only several-day | here 3.6511 first 3.6528
+ok interval | E2 log 1.3-16.7 Notes-Only several-day low | here -0.0579 first -0.0801
+ok E2 | log 1.3-16.7 Notes-Only one-day | here 7.7439 first 7.7359
+ok interval | E2 log 1.3-16.7 Notes-Only one-day low | here 1.4846 first 1.5411
+ok E2 | log 1.3-16.7 Notes-Only all | here 5.9664 first 5.9627
+ok interval | E2 log 1.3-16.7 Notes-Only all low | here 2.2658 first 2.2814
+ok E2 | log 1.3-16.7 Fixed-Middle several-day | here 1.8230 first 1.8220
+ok interval | E2 log 1.3-16.7 Fixed-Middle several-day low | here -0.3532 first -0.3184
+ok E2 | log 1.3-16.7 Fixed-Middle one-day | here 0.7293 first 0.7250
+ok interval | E2 log 1.3-16.7 Fixed-Middle one-day low | here -2.7989 first -2.8645
+ok E2 | log 1.3-16.7 Fixed-Middle all | here 1.2043 first 1.2014
+ok interval | E2 log 1.3-16.7 Fixed-Middle all low | here -1.1000 first -1.0603
+ok E2 | log 1.3-30 Size-First several-day | here 2.5093 first 2.5122
+ok interval | E2 log 1.3-30 Size-First several-day low | here 1.3573 first 1.3447
+ok E2 | log 1.3-30 Size-First one-day | here 1.8059 first 1.8063
+ok interval | E2 log 1.3-30 Size-First one-day low | here -0.3423 first -0.3556
+ok E2 | log 1.3-30 Size-First all | here 2.1114 first 2.1128
+ok interval | E2 log 1.3-30 Size-First all low | here 0.8370 first 0.8482
+ok E2 | log 1.3-30 Notes-Only several-day | here 4.7564 first 4.7595
+ok interval | E2 log 1.3-30 Notes-Only several-day low | here 0.9694 first 0.8372
+ok E2 | log 1.3-30 Notes-Only one-day | here 8.8778 first 8.8891
+ok interval | E2 log 1.3-30 Notes-Only one-day low | here 2.1534 first 2.2366
+ok E2 | log 1.3-30 Notes-Only all | here 7.0880 first 7.0957
+ok interval | E2 log 1.3-30 Notes-Only all low | here 3.0657 first 3.1320
+ok E2 | log 1.3-30 Fixed-Middle several-day | here 2.0822 first 2.0790
+ok interval | E2 log 1.3-30 Fixed-Middle several-day low | here -0.5335 first -0.5001
+ok E2 | log 1.3-30 Fixed-Middle one-day | here 1.6213 first 1.6234
+ok interval | E2 log 1.3-30 Fixed-Middle one-day low | here -2.2800 first -2.3327
+ok E2 | log 1.3-30 Fixed-Middle all | here 1.8215 first 1.8213
+ok interval | E2 log 1.3-30 Fixed-Middle all low | here -0.7140 first -0.7026
+ok E2 | log 2-8 Size-First several-day | here 4.1869 first 4.1866
+ok interval | E2 log 2-8 Size-First several-day low | here 2.2034 first 2.1989
+ok E2 | log 2-8 Size-First one-day | here 3.4913 first 3.4844
+ok interval | E2 log 2-8 Size-First one-day low | here 0.0260 first -0.0124
+ok E2 | log 2-8 Size-First all | here 3.7934 first 3.7894
+ok interval | E2 log 2-8 Size-First all low | here 1.7237 first 1.7439
+ok E2 | log 2-8 Notes-Only several-day | here 2.4528 first 2.4488
+ok interval | E2 log 2-8 Notes-Only several-day low | here -1.9080 first -1.9650
+ok E2 | log 2-8 Notes-Only one-day | here 7.1034 first 7.0922
+ok interval | E2 log 2-8 Notes-Only one-day low | here 0.1254 first 0.2595
+ok E2 | log 2-8 Notes-Only all | here 5.0837 first 5.0756
+ok interval | E2 log 2-8 Notes-Only all low | here 0.9640 first 0.9512
+ok E2 | log 2-8 Fixed-Middle several-day | here 0.7402 first 0.7405
+ok interval | E2 log 2-8 Fixed-Middle several-day low | here -0.6423 first -0.6145
+ok E2 | log 2-8 Fixed-Middle one-day | here -1.6654 first -1.6672
+ok interval | E2 log 2-8 Fixed-Middle one-day low | here -4.6333 first -4.6682
+ok E2 | log 2-8 Fixed-Middle all | here -0.6207 first -0.6216
+ok interval | E2 log 2-8 Fixed-Middle all low | here -2.4956 first -2.4780
+ok E2 | log 2-16.7 Size-First several-day | here 2.8199 first 2.8238
+ok interval | E2 log 2-16.7 Size-First several-day low | here 1.4135 first 1.3994
+ok E2 | log 2-16.7 Size-First one-day | here 2.2424 first 2.2500
+ok interval | E2 log 2-16.7 Size-First one-day low | here -0.3891 first -0.4039
+ok E2 | log 2-16.7 Size-First all | here 2.4932 first 2.4992
+ok interval | E2 log 2-16.7 Size-First all low | here 0.9297 first 0.9738
+ok E2 | log 2-16.7 Notes-Only several-day | here 4.4091 first 4.4123
+ok interval | E2 log 2-16.7 Notes-Only several-day low | here 0.0366 first -0.0149
+ok E2 | log 2-16.7 Notes-Only one-day | here 8.9180 first 8.9250
+ok interval | E2 log 2-16.7 Notes-Only one-day low | here 1.6445 first 1.6135
+ok E2 | log 2-16.7 Notes-Only all | here 6.9599 first 6.9652
+ok interval | E2 log 2-16.7 Notes-Only all low | here 2.6161 first 2.6514
+ok E2 | log 2-16.7 Fixed-Middle several-day | here 1.2843 first 1.2865
+ok interval | E2 log 2-16.7 Fixed-Middle several-day low | here -1.1546 first -1.0952
+ok E2 | log 2-16.7 Fixed-Middle one-day | here 0.3419 first 0.3453
+ok interval | E2 log 2-16.7 Fixed-Middle one-day low | here -3.3514 first -3.3507
+ok E2 | log 2-16.7 Fixed-Middle all | here 0.7512 first 0.7540
+ok interval | E2 log 2-16.7 Fixed-Middle all low | here -1.6185 first -1.6343
+ok E2 | log 2-30 Size-First several-day | here 2.2149 first 2.2109
+ok interval | E2 log 2-30 Size-First several-day low | here 1.1084 first 1.0883
+ok E2 | log 2-30 Size-First one-day | here 1.7863 first 1.7891
+ok interval | E2 log 2-30 Size-First one-day low | here -0.2613 first -0.2637
+ok E2 | log 2-30 Size-First all | here 1.9725 first 1.9723
+ok interval | E2 log 2-30 Size-First all low | here 0.7502 first 0.7789
+ok E2 | log 2-30 Notes-Only several-day | here 5.5238 first 5.5234
+ok interval | E2 log 2-30 Notes-Only several-day low | here 1.1828 first 1.0372
+ok E2 | log 2-30 Notes-Only one-day | here 9.9760 first 9.9797
+ok interval | E2 log 2-30 Notes-Only one-day low | here 2.3568 first 2.4438
+ok E2 | log 2-30 Notes-Only all | here 8.0425 first 8.0444
+ok interval | E2 log 2-30 Notes-Only all low | here 3.4812 first 3.5037
+ok E2 | log 2-30 Fixed-Middle several-day | here 1.7002 first 1.6997
+ok interval | E2 log 2-30 Fixed-Middle several-day low | here -1.1709 first -1.1165
+ok E2 | log 2-30 Fixed-Middle one-day | here 1.4571 first 1.4578
+ok interval | E2 log 2-30 Fixed-Middle one-day low | here -2.7034 first -2.6550
+ok E2 | log 2-30 Fixed-Middle all | here 1.5627 first 1.5628
+ok interval | E2 log 2-30 Fixed-Middle all low | here -1.1369 first -1.1196
+ok E2 | log 3-8 Size-First several-day | here 5.8821 first 5.8828
+ok interval | E2 log 3-8 Size-First several-day low | here 3.2960 first 3.2515
+ok E2 | log 3-8 Size-First one-day | here 4.9968 first 5.0062
+ok interval | E2 log 3-8 Size-First one-day low | here 0.6873 first 0.6435
+ok E2 | log 3-8 Size-First all | here 5.3813 first 5.3869
+ok interval | E2 log 3-8 Size-First all low | here 2.7409 first 2.7751
+ok E2 | log 3-8 Notes-Only several-day | here 2.9303 first 2.9253
+ok interval | E2 log 3-8 Notes-Only several-day low | here -1.9880 first -2.0590
+ok E2 | log 3-8 Notes-Only one-day | here 7.0476 first 7.0453
+ok interval | E2 log 3-8 Notes-Only one-day low | here -0.6918 first -0.5309
+ok E2 | log 3-8 Notes-Only all | here 5.2595 first 5.2561
+ok interval | E2 log 3-8 Notes-Only all low | here 0.6540 first 0.7357
+ok E2 | log 3-8 Fixed-Middle several-day | here 1.2017 first 1.2005
+ok interval | E2 log 3-8 Fixed-Middle several-day low | here -0.7329 first -0.6548
+ok E2 | log 3-8 Fixed-Middle one-day | here -1.9920 first -1.9922
+ok interval | E2 log 3-8 Fixed-Middle one-day low | here -5.6477 first -5.6787
+ok E2 | log 3-8 Fixed-Middle all | here -0.6050 first -0.6057
+ok interval | E2 log 3-8 Fixed-Middle all low | here -2.9269 first -2.9819
+ok E2 | log 3-16.7 Size-First several-day | here 3.4651 first 3.4644
+ok interval | E2 log 3-16.7 Size-First several-day low | here 1.8158 first 1.7980
+ok E2 | log 3-16.7 Size-First one-day | here 2.8071 first 2.8125
+ok interval | E2 log 3-16.7 Size-First one-day low | here -0.0938 first -0.1089
+ok E2 | log 3-16.7 Size-First all | here 3.0928 first 3.0956
+ok interval | E2 log 3-16.7 Size-First all low | here 1.3465 first 1.3827
+ok E2 | log 3-16.7 Notes-Only several-day | here 5.1433 first 5.1415
+ok interval | E2 log 3-16.7 Notes-Only several-day low | here 0.3754 first 0.2122
+ok E2 | log 3-16.7 Notes-Only one-day | here 9.3143 first 9.3172
+ok interval | E2 log 3-16.7 Notes-Only one-day low | here 1.3476 first 1.3372
+ok E2 | log 3-16.7 Notes-Only all | here 7.5029 first 7.5038
+ok interval | E2 log 3-16.7 Notes-Only all low | here 2.6784 first 2.7142
+ok E2 | log 3-16.7 Fixed-Middle several-day | here 1.6762 first 1.6788
+ok interval | E2 log 3-16.7 Fixed-Middle several-day low | here -1.3515 first -1.3099
+ok E2 | log 3-16.7 Fixed-Middle one-day | here 0.6291 first 0.6297
+ok interval | E2 log 3-16.7 Fixed-Middle one-day low | here -3.7476 first -3.7193
+ok E2 | log 3-16.7 Fixed-Middle all | here 1.0838 first 1.0853
+ok interval | E2 log 3-16.7 Fixed-Middle all low | here -1.7368 first -1.7620
+ok E2 | log 3-30 Size-First several-day | here 2.5898 first 2.5885
+ok interval | E2 log 3-30 Size-First several-day low | here 1.3524 first 1.3382
+ok E2 | log 3-30 Size-First one-day | here 2.1274 first 2.1281
+ok interval | E2 log 3-30 Size-First one-day low | here -0.0194 first -0.0525
+ok E2 | log 3-30 Size-First all | here 2.3282 first 2.3281
+ok interval | E2 log 3-30 Size-First all low | here 1.0324 first 1.0453
+ok E2 | log 3-30 Notes-Only several-day | here 6.2680 first 6.2630
+ok interval | E2 log 3-30 Notes-Only several-day low | here 1.5729 first 1.3892
+ok E2 | log 3-30 Notes-Only one-day | here 10.4580 first 10.4500
+ok interval | E2 log 3-30 Notes-Only one-day low | here 2.2319 first 2.3166
+ok E2 | log 3-30 Notes-Only all | here 8.6384 first 8.6317
+ok interval | E2 log 3-30 Notes-Only all low | here 3.5983 first 3.6758
+ok E2 | log 3-30 Fixed-Middle several-day | here 2.0659 first 2.0651
+ok interval | E2 log 3-30 Fixed-Middle several-day low | here -1.3328 first -1.2820
+ok E2 | log 3-30 Fixed-Middle one-day | here 1.8678 first 1.8656
+ok interval | E2 log 3-30 Fixed-Middle one-day low | here -2.9273 first -2.8793
+ok E2 | log 3-30 Fixed-Middle all | here 1.9538 first 1.9523
+ok interval | E2 log 3-30 Fixed-Middle all low | here -1.1723 first -1.1482
+ok E2 | seconds evenly 1.3-16.7 Size-First several-day | here 1.8628 first 1.8620
+ok interval | E2 seconds evenly 1.3-16.7 Size-First several-day low | here 0.7591 first 0.7603
+ok E2 | seconds evenly 1.3-16.7 Size-First one-day | here 1.1559 first 1.1359
+ok interval | E2 seconds evenly 1.3-16.7 Size-First one-day low | here -0.9267 first -0.9298
+ok E2 | seconds evenly 1.3-16.7 Size-First all | here 1.4629 first 1.4512
+ok interval | E2 seconds evenly 1.3-16.7 Size-First all low | here 0.2494 first 0.2197
+ok E2 | seconds evenly 1.3-16.7 Notes-Only several-day | here 5.8771 first 5.8802
+ok interval | E2 seconds evenly 1.3-16.7 Notes-Only several-day low | here 1.3452 first 1.2251
+ok E2 | seconds evenly 1.3-16.7 Notes-Only one-day | here 10.0183 first 10.0141
+ok interval | E2 seconds evenly 1.3-16.7 Notes-Only one-day low | here 2.0399 first 2.1040
+ok E2 | seconds evenly 1.3-16.7 Notes-Only all | here 8.2199 first 8.2188
+ok interval | E2 seconds evenly 1.3-16.7 Notes-Only all low | here 3.4696 first 3.4637
+ok E2 | seconds evenly 1.3-16.7 Fixed-Middle several-day | here 2.0339 first 2.0391
+ok interval | E2 seconds evenly 1.3-16.7 Fixed-Middle several-day low | here -1.3530 first -1.3757
+ok E2 | seconds evenly 1.3-16.7 Fixed-Middle one-day | here 1.8277 first 1.8172
+ok interval | E2 seconds evenly 1.3-16.7 Fixed-Middle one-day low | here -2.9086 first -2.8860
+ok E2 | seconds evenly 1.3-16.7 Fixed-Middle all | here 1.9173 first 1.9135
+ok interval | E2 seconds evenly 1.3-16.7 Fixed-Middle all low | here -1.1600 first -1.1639
+ok E3 share | own Size-First above zero | here 98.7500 first 97.5000
+ok E3 median | own Size-First median | here 2.5082 first 2.4940
+ok E3 share | own Notes-Only above zero | here 100.0000 first 100.0000
+ok E3 median | own Notes-Only median | here 4.7076 first 4.8190
+ok E3 share | own Fixed-Middle above zero | here 90.0000 first 89.6000
+ok E3 median | own Fixed-Middle median | here 2.0500 first 2.0890
+ok E3 share | common and own Size-First above zero | here 100.0000 first 100.0000
+ok E3 median | common and own Size-First median | here 2.5571 first 2.5520
+ok E3 share | common and own Notes-Only above zero | here 100.0000 first 100.0000
+ok E3 median | common and own Notes-Only median | here 4.2398 first 4.1650
+ok E3 share | common and own Fixed-Middle above zero | here 99.5000 first 99.0500
+ok E3 median | common and own Fixed-Middle median | here 1.7850 first 1.9590
+ok E4 | ratio 0.6B median | here 1.0289 first 1.0289
+ok E4 | ratio 0.6B share above 1 | here 57.5000 first 57.5000
+ok E4 | ratio 1.7B median | here 1.0294 first 1.0294
+ok E4 | ratio 1.7B share above 1 | here 55.0000 first 55.0000
+ok E4 | ratio 4B median | here 1.0391 first 1.0391
+ok E4 | ratio 4B share above 1 | here 60.0000 first 60.0000
+ok E4 | margin 0 level rule several-day | here 20.1532 first 20.1580
+ok E4 | margin 0 level rule one-day | here 43.4857 first 43.4773
+ok E4 | margin 0 level rule all | here 33.3528 first 33.3502
+ok E4 | margin 0 level Size-First several-day | here 17.2204 first 17.2241
+ok E4 | margin 0 level Size-First one-day | here 40.6991 first 40.6979
+ok E4 | margin 0 level Size-First all | here 30.5027 first 30.5037
+ok E4 | margin 0 level Notes-Only several-day | here 17.8106 first 17.8097
+ok E4 | margin 0 level Notes-Only one-day | here 38.5234 first 38.5213
+ok E4 | margin 0 level Notes-Only all | here 29.5282 first 29.5266
+ok E4 | margin 0 level Fixed-Middle several-day | here 19.9994 first 20.0053
+ok E4 | margin 0 level Fixed-Middle one-day | here 46.0768 first 46.0818
+ok E4 | margin 0 level Fixed-Middle all | here 34.7518 first 34.7573
+ok E4 | margin 0 lead Size-First several-day | here 2.9328 first 2.9339
+ok interval | E4 0 Size-First several-day low | here 1.7370 first 1.7250
+ok E4 | margin 0 lead Size-First one-day | here 2.7866 first 2.7794
+ok interval | E4 0 Size-First one-day low | here 0.4803 first 0.4845
+ok E4 | margin 0 lead Size-First all | here 2.8501 first 2.8465
+ok interval | E4 0 Size-First all low | here 1.4828 first 1.4872
+ok E4 | margin 0 lead Notes-Only several-day | here 2.3425 first 2.3483
+ok interval | E4 0 Notes-Only several-day low | here -1.0620 first -1.0860
+ok E4 | margin 0 lead Notes-Only one-day | here 4.9623 first 4.9560
+ok interval | E4 0 Notes-Only one-day low | here -0.7133 first -0.6624
+ok E4 | margin 0 lead Notes-Only all | here 3.8246 first 3.8235
+ok interval | E4 0 Notes-Only all low | here 0.4767 first 0.5081
+ok E4 | margin 0 lead Fixed-Middle several-day | here 0.1538 first 0.1527
+ok interval | E4 0 Fixed-Middle several-day low | here -1.7972 first -1.7434
+ok E4 | margin 0 lead Fixed-Middle one-day | here -2.5911 first -2.6045
+ok interval | E4 0 Fixed-Middle one-day low | here -5.7236 first -5.7962
+ok E4 | margin 0 lead Fixed-Middle all | here -1.3990 first -1.4071
+ok interval | E4 0 Fixed-Middle all low | here -3.4718 first -3.4574
+ok E4 | margin 0.1 level rule several-day | here 21.4416 first 21.4468
+ok E4 | margin 0.1 level rule one-day | here 46.3023 first 46.3022
+ok E4 | margin 0.1 level rule all | here 35.5058 first 35.5080
+ok E4 | margin 0.1 level Size-First several-day | here 18.2367 first 18.2377
+ok E4 | margin 0.1 level Size-First one-day | here 43.7122 first 43.7097
+ok E4 | margin 0.1 level Size-First all | here 32.6487 first 32.6477
+ok E4 | margin 0.1 level Notes-Only several-day | here 18.6071 first 18.6105
+ok E4 | margin 0.1 level Notes-Only one-day | here 40.0358 first 40.0361
+ok E4 | margin 0.1 level Notes-Only all | here 30.7297 first 30.7314
+ok E4 | margin 0.1 level Fixed-Middle several-day | here 20.3926 first 20.3969
+ok E4 | margin 0.1 level Fixed-Middle one-day | here 47.1687 first 47.1686
+ok E4 | margin 0.1 level Fixed-Middle all | here 35.5403 first 35.5422
+ok E4 | margin 0.1 lead Size-First several-day | here 3.2049 first 3.2091
+ok interval | E4 0.1 Size-First several-day low | here 1.8466 first 1.8373
+ok E4 | margin 0.1 lead Size-First one-day | here 2.5900 first 2.5925
+ok interval | E4 0.1 Size-First one-day low | here 0.0376 first 0.0560
+ok E4 | margin 0.1 lead Size-First all | here 2.8571 first 2.8603
+ok interval | E4 0.1 Size-First all low | here 1.3624 first 1.3623
+ok E4 | margin 0.1 lead Notes-Only several-day | here 2.8345 first 2.8364
+ok interval | E4 0.1 Notes-Only several-day low | here -0.5930 first -0.6172
+ok E4 | margin 0.1 lead Notes-Only one-day | here 6.2665 first 6.2661
+ok interval | E4 0.1 Notes-Only one-day low | here 0.5735 first 0.6421
+ok E4 | margin 0.1 lead Notes-Only all | here 4.7760 first 4.7766
+ok interval | E4 0.1 Notes-Only all low | here 1.4242 first 1.4323
+ok E4 | margin 0.1 lead Fixed-Middle several-day | here 1.0490 first 1.0499
+ok interval | E4 0.1 Fixed-Middle several-day low | here -0.9105 first -0.8545
+ok E4 | margin 0.1 lead Fixed-Middle one-day | here -0.8664 first -0.8664
+ok interval | E4 0.1 Fixed-Middle one-day low | here -4.0901 first -4.1883
+ok E4 | margin 0.1 lead Fixed-Middle all | here -0.0346 first -0.0342
+ok interval | E4 0.1 Fixed-Middle all low | here -2.1419 first -2.1271
+ok E4 | margin 0.25 level rule several-day | here 21.5156 first 21.5238
+ok E4 | margin 0.25 level rule one-day | here 46.3951 first 46.3945
+ok E4 | margin 0.25 level rule all | here 35.5904 first 35.5936
+ok E4 | margin 0.25 level Size-First several-day | here 18.1340 first 18.1332
+ok E4 | margin 0.25 level Size-First one-day | here 43.8805 first 43.8861
+ok E4 | margin 0.25 level Size-First all | here 32.6993 first 32.7021
+ok E4 | margin 0.25 level Notes-Only several-day | here 18.7895 first 18.7930
+ok E4 | margin 0.25 level Notes-Only one-day | here 40.1318 first 40.1352
+ok E4 | margin 0.25 level Notes-Only all | here 30.8632 first 30.8667
+ok E4 | margin 0.25 level Fixed-Middle several-day | here 19.6036 first 19.6076
+ok E4 | margin 0.25 level Fixed-Middle one-day | here 45.5360 first 45.5368
+ok E4 | margin 0.25 level Fixed-Middle all | here 34.2740 first 34.2762
+ok E4 | margin 0.25 lead Size-First several-day | here 3.3816 first 3.3906
+ok interval | E4 0.25 Size-First several-day low | here 1.9856 first 1.9449
+ok E4 | margin 0.25 lead Size-First one-day | here 2.5146 first 2.5084
+ok interval | E4 0.25 Size-First one-day low | here -0.1697 first -0.1703
+ok E4 | margin 0.25 lead Size-First all | here 2.8911 first 2.8915
+ok interval | E4 0.25 Size-First all low | here 1.3094 first 1.3253
+ok E4 | margin 0.25 lead Notes-Only several-day | here 2.7261 first 2.7308
+ok interval | E4 0.25 Notes-Only several-day low | here -0.5547 first -0.5787
+ok E4 | margin 0.25 lead Notes-Only one-day | here 6.2633 first 6.2593
+ok interval | E4 0.25 Notes-Only one-day low | here 0.8119 first 0.8833
+ok E4 | margin 0.25 lead Notes-Only all | here 4.7272 first 4.7269
+ok interval | E4 0.25 Notes-Only all low | here 1.5327 first 1.5448
+ok E4 | margin 0.25 lead Fixed-Middle several-day | here 1.9120 first 1.9162
+ok interval | E4 0.25 Fixed-Middle several-day low | here 0.0260 first 0.0962
+ok E4 | margin 0.25 lead Fixed-Middle one-day | here 0.8591 first 0.8577
+ok interval | E4 0.25 Fixed-Middle one-day low | here -2.3234 first -2.3945
+ok E4 | margin 0.25 lead Fixed-Middle all | here 1.3164 first 1.3174
+ok interval | E4 0.25 Fixed-Middle all low | here -0.7349 first -0.7143
+ok E4b | Size-First several-day at 0 | here 2.9328 first 2.9339
+ok interval | E4b Size-First several-day 0 low | here 1.7370 first 1.7250
+ok E4b | Size-First several-day at 0.25 | here 1.8954 first 1.8974
+ok interval | E4b Size-First several-day 0.25 low | here 0.4113 first 0.3966
+ok E4b | Size-First several-day at 0.5 | here 0.8579 first 0.8610
+ok interval | E4b Size-First several-day 0.5 low | here -0.9518 first -0.9630
+ok E4b | Size-First several-day at 1 | here -1.2170 first -1.2119
+ok interval | E4b Size-First several-day 1 low | here -3.7149 first -3.7747
+ok E4b | Notes-Only several-day at 0 | here 2.3425 first 2.3483
+ok interval | E4b Notes-Only several-day 0 low | here -1.0620 first -1.0860
+ok E4b | Notes-Only several-day at 0.25 | here 3.4123 first 3.4169
+ok interval | E4b Notes-Only several-day 0.25 low | here -0.6673 first -0.6355
+ok E4b | Notes-Only several-day at 0.5 | here 4.4821 first 4.4855
+ok interval | E4b Notes-Only several-day 0.5 low | here -0.3578 first -0.3365
+ok E4b | Notes-Only several-day at 1 | here 6.6217 first 6.6228
+ok interval | E4b Notes-Only several-day 1 low | here 0.0337 first 0.1260
+ok E4b | Fixed-Middle several-day at 0 | here 0.1538 first 0.1527
+ok interval | E4b Fixed-Middle several-day 0 low | here -1.7972 first -1.7434
+ok E4b | Fixed-Middle several-day at 0.25 | here 2.6624 first 2.6610
+ok interval | E4b Fixed-Middle several-day 0.25 low | here 0.4541 first 0.4857
+ok E4b | Fixed-Middle several-day at 0.5 | here 5.1709 first 5.1694
+ok interval | E4b Fixed-Middle several-day 0.5 low | here 2.5848 first 2.6511
+ok E4b | Fixed-Middle several-day at 1 | here 10.1880 first 10.1862
+ok interval | E4b Fixed-Middle several-day 1 low | here 6.8161 first 6.8566
+ok E4b | Size-First one-day at 0 | here 2.7866 first 2.7794
+ok interval | E4b Size-First one-day 0 low | here 0.4803 first 0.4845
+ok E4b | Size-First one-day at 0.25 | here 2.3604 first 2.3515
+ok interval | E4b Size-First one-day 0.25 low | here -0.1422 first -0.1623
+ok E4b | Size-First one-day at 0.5 | here 1.9342 first 1.9236
+ok interval | E4b Size-First one-day 0.5 low | here -0.8225 first -0.8786
+ok E4b | Size-First one-day at 1 | here 1.0817 first 1.0677
+ok interval | E4b Size-First one-day 1 low | here -2.3792 first -2.4385
+ok E4b | Notes-Only one-day at 0 | here 4.9623 first 4.9560
+ok interval | E4b Notes-Only one-day 0 low | here -0.7133 first -0.6624
+ok E4b | Notes-Only one-day at 0.25 | here 5.8560 first 5.8483
+ok interval | E4b Notes-Only one-day 0.25 low | here -0.4127 first -0.3827
+ok E4b | Notes-Only one-day at 0.5 | here 6.7496 first 6.7406
+ok interval | E4b Notes-Only one-day 0.5 low | here -0.2054 first -0.2464
+ok E4b | Notes-Only one-day at 1 | here 8.5369 first 8.5252
+ok interval | E4b Notes-Only one-day 1 low | here -0.3124 first -0.2916
+ok E4b | Fixed-Middle one-day at 0 | here -2.5911 first -2.6045
+ok interval | E4b Fixed-Middle one-day 0 low | here -5.7236 first -5.7962
+ok E4b | Fixed-Middle one-day at 0.25 | here -0.9684 first -0.9813
+ok interval | E4b Fixed-Middle one-day 0.25 low | here -4.4094 first -4.5278
+ok E4b | Fixed-Middle one-day at 0.5 | here 0.6543 first 0.6420
+ok interval | E4b Fixed-Middle one-day 0.5 low | here -3.1843 first -3.2956
+ok E4b | Fixed-Middle one-day at 1 | here 3.8997 first 3.8886
+ok interval | E4b Fixed-Middle one-day 1 low | here -0.9165 first -1.0353
+ok E4b | Size-First all at 0 | here 2.8501 first 2.8465
+ok interval | E4b Size-First all 0 low | here 1.4828 first 1.4872
+ok E4b | Size-First all at 0.25 | here 2.1584 first 2.1543
+ok interval | E4b Size-First all 0.25 low | here 0.6247 first 0.6329
+ok E4b | Size-First all at 0.5 | here 1.4668 first 1.4621
+ok interval | E4b Size-First all 0.5 low | here -0.2795 first -0.2663
+ok E4b | Size-First all at 1 | here 0.0835 first 0.0777
+ok interval | E4b Size-First all 1 low | here -2.1488 first -2.1424
+ok E4b | Notes-Only all at 0 | here 3.8246 first 3.8235
+ok interval | E4b Notes-Only all 0 low | here 0.4767 first 0.5081
+ok E4b | Notes-Only all at 0.25 | here 4.7947 first 4.7924
+ok interval | E4b Notes-Only all 0.25 low | here 1.0934 first 1.1404
+ok E4b | Notes-Only all at 0.5 | here 5.7649 first 5.7612
+ok interval | E4b Notes-Only all 0.5 low | here 1.5549 first 1.6016
+ok E4b | Notes-Only all at 1 | here 7.7052 first 7.6990
+ok interval | E4b Notes-Only all 1 low | here 2.1093 first 2.3433
+ok E4b | Fixed-Middle all at 0 | here -1.3990 first -1.4071
+ok interval | E4b Fixed-Middle all 0 low | here -3.4718 first -3.4574
+ok E4b | Fixed-Middle all at 0.25 | here 0.6084 first 0.6005
+ok interval | E4b Fixed-Middle all 0.25 low | here -1.6943 first -1.6648
+ok E4b | Fixed-Middle all at 0.5 | here 2.6158 first 2.6082
+ok interval | E4b Fixed-Middle all 0.5 low | here 0.0327 first 0.0341
+ok E4b | Fixed-Middle all at 1 | here 6.6306 first 6.6235
+ok interval | E4b Fixed-Middle all 1 low | here 3.3297 first 3.3385
+ok E5 | look-up 0.6B 2 | here 35.9796 first 35.9800
+ok E5 | look-up 0.6B 4 | here 38.4613 first 38.4610
+ok E5 | look-up 0.6B 8 | here 32.5061 first 32.5060
+ok E5 | look-up 0.6B 16 | here 34.7388 first 34.7390
+ok E5 | look-up 1.7B 1 | here 33.4980 first 33.4980
+ok E5 | look-up 1.7B 2 | here 34.7388 first 34.7390
+ok E5 | look-up 1.7B 4 | here 46.8980 first 46.8980
+ok E5 | look-up 1.7B 8 | here 49.1307 first 49.1310
+ok E5 | look-up 1.7B 16 | here 41.9348 first 41.9350
+ok E5 | look-up 4B 1 | here 29.7756 first 29.7760
+ok E5 | look-up 4B 2 | here 38.4613 first 38.4610
+ok E5 | look-up 4B 4 | here 55.0858 first 55.0860
+ok E5 | look-up 4B 8 | here 51.6123 first 51.6120
+ok E5 | rule ahead of look-up several-day | here -0.1692 first -0.1675
+ok E5 | rule ahead of look-up one-day | here 0.1149 first 0.1141
+ok E5 | rule ahead of look-up all | here -0.0085 first -0.0082
+ok E5 | gradient of the fitted law at the stored coefficients | here 0.0005 first 0.0000
+ok E5 | rule ahead of fitted law several-day | here 0.1503 first 0.1510
+ok E5 | rule ahead of fitted law one-day | here -0.1621 first -0.1656
+ok E5 | rule ahead of fitted law all | here -0.0264 first -0.0281
+ok E6 | n 1 several-day earlier plan higher | here 25.0000 first 25.0000
+ok E6 clear | n 1 several-day clearly higher | here 14.0000 first 14.0000
+ok E6 | n 1 one-day earlier plan higher | here 19.0000 first 19.0000
+ok E6 clear | n 1 one-day clearly higher | here 9.0000 first 10.0000
+ok E6 | n 2 several-day earlier plan higher | here 13.0000 first 13.0000
+ok E6 clear | n 2 several-day clearly higher | here 2.0000 first 2.0000
+ok E6 | n 2 one-day earlier plan higher | here 11.0000 first 11.0000
+ok E6 clear | n 2 one-day clearly higher | here 3.0000 first 3.0000
+ok E6 | n 4 several-day earlier plan higher | here 5.0000 first 5.0000
+ok E6 clear | n 4 several-day clearly higher | here 1.0000 first 1.0000
+ok E6 | n 4 one-day earlier plan higher | here 5.0000 first 5.0000
+ok E6 clear | n 4 one-day clearly higher | here 0.0000 first 0.0000
+ok E6 | n 8 several-day earlier plan higher | here 9.0000 first 9.0000
+ok E6 clear | n 8 several-day clearly higher | here 1.0000 first 1.0000
+ok E6 | n 8 one-day earlier plan higher | here 9.0000 first 9.0000
+ok E6 clear | n 8 one-day clearly higher | here 0.0000 first 1.0000
+ok E7 | leave one out Size-First several-day least | here 2.8835 first 2.8916
+ok E7 | leave one out Size-First several-day most | here 3.3221 first 3.3313
+ok E7 | leave one out Size-First one-day least | here 1.8280 first 1.8264
+ok E7 | leave one out Size-First one-day most | here 2.7620 first 2.7595
+ok E7 | leave one out Size-First all least | here 2.3729 first 2.3760
+ok E7 | leave one out Size-First all most | here 2.9053 first 2.9074
+ok E7 | leave one out Notes-Only several-day least | here 3.1347 first 3.1364
+ok E7 | leave one out Notes-Only several-day most | here 4.3693 first 4.3701
+ok E7 | leave one out Notes-Only one-day least | here 6.6165 first 6.6083
+ok E7 | leave one out Notes-Only one-day most | here 8.5282 first 8.5190
+ok E7 | leave one out Notes-Only all least | here 5.2220 first 5.2179
+ok E7 | leave one out Notes-Only all most | here 6.2847 first 6.2807
+ok E7 | leave one out Fixed-Middle several-day least | here 1.3484 first 1.3477
+ok E7 | leave one out Fixed-Middle several-day most | here 2.1358 first 2.1347
+ok E7 | leave one out Fixed-Middle one-day least | here 0.2929 first 0.2887
+ok E7 | leave one out Fixed-Middle one-day most | here 1.3456 first 1.3408
+ok E7 | leave one out Fixed-Middle all least | here 0.9308 first 0.9287
+ok E7 | leave one out Fixed-Middle all most | here 1.5529 first 1.5498
+largest difference by group: {'check': np.float64(0.0082), 'interval': np.float64(0.234), 'E1': 0.0091, 'E2': np.float64(0.02), 'E3 share': 1.25, 'E3 median': 0.174, 'E4': np.float64(0.0134), 'E4b': np.float64(0.014), 'E5': np.float64(0.0035), 'E6': 0.0, 'E6 clear': 1, 'E7': np.float64(0.0092)}
+lines: 509 | DIFFERENT: 0
